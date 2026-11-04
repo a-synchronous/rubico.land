@@ -2109,7 +2109,7 @@ export default [
       '\n' +
       'transform(numbers, compose(\n' +
       '  Transducer.map(number => number ** 2),\n' +
-      '  Transducer.forEach(console.log),\n' +
+      '  Transducer.forEach(console.log)\n' +
       '), null)\n' +
       '```\n' +
       '\n' +
@@ -2279,11 +2279,11 @@ export default [
               '\n' +
               'transform(numbers, compose(\n' +
               '  Transducer.map(number => number ** 2),\n' +
-              '  Transducer.forEach(console.log),\n' +
+              '  Transducer.forEach(console.log)\n' +
               '), null)',
             position: {
               start: { line: 3, column: 1, offset: 398 },
-              end: { line: 10, column: 4, offset: 574 }
+              end: { line: 10, column: 4, offset: 573 }
             }
           },
           {
@@ -2293,14 +2293,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 12, column: 1, offset: 576 },
-                  end: { line: 12, column: 10, offset: 585 }
+                  start: { line: 12, column: 1, offset: 575 },
+                  end: { line: 12, column: 10, offset: 584 }
                 }
               }
             ],
             position: {
-              start: { line: 12, column: 1, offset: 576 },
-              end: { line: 12, column: 10, offset: 585 }
+              start: { line: 12, column: 1, offset: 575 },
+              end: { line: 12, column: 10, offset: 584 }
             }
           },
           {
@@ -2326,26 +2326,26 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 13, column: 5, offset: 590 },
-                              end: { line: 13, column: 13, offset: 598 }
+                              start: { line: 13, column: 5, offset: 589 },
+                              end: { line: 13, column: 13, offset: 597 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 13, column: 4, offset: 589 },
-                          end: { line: 13, column: 30, offset: 615 }
+                          start: { line: 13, column: 4, offset: 588 },
+                          end: { line: 13, column: 30, offset: 614 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 13, column: 4, offset: 589 },
-                      end: { line: 13, column: 30, offset: 615 }
+                      start: { line: 13, column: 4, offset: 588 },
+                      end: { line: 13, column: 30, offset: 614 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 13, column: 2, offset: 587 },
-                  end: { line: 13, column: 30, offset: 615 }
+                  start: { line: 13, column: 2, offset: 586 },
+                  end: { line: 13, column: 30, offset: 614 }
                 }
               },
               {
@@ -2365,26 +2365,26 @@ export default [
                             type: 'text',
                             value: 'Transducer.map',
                             position: {
-                              start: { line: 14, column: 5, offset: 620 },
-                              end: { line: 14, column: 19, offset: 634 }
+                              start: { line: 14, column: 5, offset: 619 },
+                              end: { line: 14, column: 19, offset: 633 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 14, column: 4, offset: 619 },
-                          end: { line: 14, column: 42, offset: 657 }
+                          start: { line: 14, column: 4, offset: 618 },
+                          end: { line: 14, column: 42, offset: 656 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 14, column: 4, offset: 619 },
-                      end: { line: 14, column: 42, offset: 657 }
+                      start: { line: 14, column: 4, offset: 618 },
+                      end: { line: 14, column: 42, offset: 656 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 14, column: 2, offset: 617 },
-                  end: { line: 14, column: 42, offset: 657 }
+                  start: { line: 14, column: 2, offset: 616 },
+                  end: { line: 14, column: 42, offset: 656 }
                 }
               },
               {
@@ -2404,26 +2404,26 @@ export default [
                             type: 'text',
                             value: 'Transducer.filter',
                             position: {
-                              start: { line: 15, column: 5, offset: 662 },
-                              end: { line: 15, column: 22, offset: 679 }
+                              start: { line: 15, column: 5, offset: 661 },
+                              end: { line: 15, column: 22, offset: 678 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 15, column: 4, offset: 661 },
-                          end: { line: 15, column: 48, offset: 705 }
+                          start: { line: 15, column: 4, offset: 660 },
+                          end: { line: 15, column: 48, offset: 704 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 15, column: 4, offset: 661 },
-                      end: { line: 15, column: 48, offset: 705 }
+                      start: { line: 15, column: 4, offset: 660 },
+                      end: { line: 15, column: 48, offset: 704 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 15, column: 2, offset: 659 },
-                  end: { line: 15, column: 48, offset: 705 }
+                  start: { line: 15, column: 2, offset: 658 },
+                  end: { line: 15, column: 48, offset: 704 }
                 }
               },
               {
@@ -2443,26 +2443,26 @@ export default [
                             type: 'text',
                             value: 'Transducer.flatMap',
                             position: {
-                              start: { line: 16, column: 5, offset: 710 },
-                              end: { line: 16, column: 23, offset: 728 }
+                              start: { line: 16, column: 5, offset: 709 },
+                              end: { line: 16, column: 23, offset: 727 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 16, column: 4, offset: 709 },
-                          end: { line: 16, column: 50, offset: 755 }
+                          start: { line: 16, column: 4, offset: 708 },
+                          end: { line: 16, column: 50, offset: 754 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 16, column: 4, offset: 709 },
-                      end: { line: 16, column: 50, offset: 755 }
+                      start: { line: 16, column: 4, offset: 708 },
+                      end: { line: 16, column: 50, offset: 754 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 16, column: 2, offset: 707 },
-                  end: { line: 16, column: 50, offset: 755 }
+                  start: { line: 16, column: 2, offset: 706 },
+                  end: { line: 16, column: 50, offset: 754 }
                 }
               },
               {
@@ -2482,26 +2482,26 @@ export default [
                             type: 'text',
                             value: 'Transducer.passthrough',
                             position: {
-                              start: { line: 17, column: 5, offset: 760 },
-                              end: { line: 17, column: 27, offset: 782 }
+                              start: { line: 17, column: 5, offset: 759 },
+                              end: { line: 17, column: 27, offset: 781 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 17, column: 4, offset: 759 },
-                          end: { line: 17, column: 58, offset: 813 }
+                          start: { line: 17, column: 4, offset: 758 },
+                          end: { line: 17, column: 58, offset: 812 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 17, column: 4, offset: 759 },
-                      end: { line: 17, column: 58, offset: 813 }
+                      start: { line: 17, column: 4, offset: 758 },
+                      end: { line: 17, column: 58, offset: 812 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 17, column: 2, offset: 757 },
-                  end: { line: 17, column: 58, offset: 813 }
+                  start: { line: 17, column: 2, offset: 756 },
+                  end: { line: 17, column: 58, offset: 812 }
                 }
               },
               {
@@ -2521,38 +2521,38 @@ export default [
                             type: 'text',
                             value: 'Transducer.tryCatch',
                             position: {
-                              start: { line: 18, column: 5, offset: 818 },
-                              end: { line: 18, column: 24, offset: 837 }
+                              start: { line: 18, column: 5, offset: 817 },
+                              end: { line: 18, column: 24, offset: 836 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 18, column: 4, offset: 817 },
-                          end: { line: 18, column: 52, offset: 865 }
+                          start: { line: 18, column: 4, offset: 816 },
+                          end: { line: 18, column: 52, offset: 864 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 18, column: 4, offset: 817 },
-                      end: { line: 18, column: 52, offset: 865 }
+                      start: { line: 18, column: 4, offset: 816 },
+                      end: { line: 18, column: 52, offset: 864 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 18, column: 2, offset: 815 },
-                  end: { line: 18, column: 52, offset: 865 }
+                  start: { line: 18, column: 2, offset: 814 },
+                  end: { line: 18, column: 52, offset: 864 }
                 }
               }
             ],
             position: {
-              start: { line: 13, column: 2, offset: 587 },
-              end: { line: 18, column: 52, offset: 865 }
+              start: { line: 13, column: 2, offset: 586 },
+              end: { line: 18, column: 52, offset: 864 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 18, column: 52, offset: 865 }
+          end: { line: 18, column: 52, offset: 864 }
         }
       }
     },
@@ -3491,12 +3491,14 @@ export default [
   {
     name: '__',
     synopsis: '```coffeescript [specscript]\n__ Symbol(placeholder)\n```',
-    description: 'A special placeholder value `__` (two underscores) that denotes the position of an argument in a curried function.\n' +
+    description: 'A special placeholder value `__` (two underscores) that denotes the position of an argument in a curried function. Doubles as the identity function.\n' +
       '\n' +
       '```javascript [playground]\n' +
       'const curriedFunction = curry.arity(3, Array.of, __, 2, 3)\n' +
       '\n' +
       'console.log(curriedFunction(1))\n' +
+      '\n' +
+      'console.log(__(1))\n' +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -3576,16 +3578,16 @@ export default [
               },
               {
                 type: 'text',
-                value: ' (two underscores) that denotes the position of an argument in a curried function.',
+                value: ' (two underscores) that denotes the position of an argument in a curried function. Doubles as the identity function.',
                 position: {
                   start: { line: 1, column: 33, offset: 32 },
-                  end: { line: 1, column: 115, offset: 114 }
+                  end: { line: 1, column: 149, offset: 148 }
                 }
               }
             ],
             position: {
               start: { line: 1, column: 1, offset: 0 },
-              end: { line: 1, column: 115, offset: 114 }
+              end: { line: 1, column: 149, offset: 148 }
             }
           },
           {
@@ -3594,10 +3596,12 @@ export default [
             meta: '[playground]',
             value: 'const curriedFunction = curry.arity(3, Array.of, __, 2, 3)\n' +
               '\n' +
-              'console.log(curriedFunction(1))',
+              'console.log(curriedFunction(1))\n' +
+              '\n' +
+              'console.log(__(1))',
             position: {
-              start: { line: 3, column: 1, offset: 116 },
-              end: { line: 7, column: 4, offset: 238 }
+              start: { line: 3, column: 1, offset: 150 },
+              end: { line: 9, column: 4, offset: 292 }
             }
           },
           {
@@ -3607,14 +3611,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 9, column: 1, offset: 240 },
-                  end: { line: 9, column: 10, offset: 249 }
+                  start: { line: 11, column: 1, offset: 294 },
+                  end: { line: 11, column: 10, offset: 303 }
                 }
               }
             ],
             position: {
-              start: { line: 9, column: 1, offset: 240 },
-              end: { line: 9, column: 10, offset: 249 }
+              start: { line: 11, column: 1, offset: 294 },
+              end: { line: 11, column: 10, offset: 303 }
             }
           },
           {
@@ -3640,26 +3644,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 10, column: 5, offset: 254 },
-                              end: { line: 10, column: 7, offset: 256 }
+                              start: { line: 12, column: 5, offset: 308 },
+                              end: { line: 12, column: 7, offset: 310 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 10, column: 4, offset: 253 },
-                          end: { line: 10, column: 18, offset: 267 }
+                          start: { line: 12, column: 4, offset: 307 },
+                          end: { line: 12, column: 18, offset: 321 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 10, column: 4, offset: 253 },
-                      end: { line: 10, column: 18, offset: 267 }
+                      start: { line: 12, column: 4, offset: 307 },
+                      end: { line: 12, column: 18, offset: 321 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 10, column: 2, offset: 251 },
-                  end: { line: 10, column: 18, offset: 267 }
+                  start: { line: 12, column: 2, offset: 305 },
+                  end: { line: 12, column: 18, offset: 321 }
                 }
               },
               {
@@ -3679,26 +3683,26 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 11, column: 5, offset: 272 },
-                              end: { line: 11, column: 13, offset: 280 }
+                              start: { line: 13, column: 5, offset: 326 },
+                              end: { line: 13, column: 13, offset: 334 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 11, column: 4, offset: 271 },
-                          end: { line: 11, column: 30, offset: 297 }
+                          start: { line: 13, column: 4, offset: 325 },
+                          end: { line: 13, column: 30, offset: 351 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 11, column: 4, offset: 271 },
-                      end: { line: 11, column: 30, offset: 297 }
+                      start: { line: 13, column: 4, offset: 325 },
+                      end: { line: 13, column: 30, offset: 351 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 11, column: 2, offset: 269 },
-                  end: { line: 11, column: 30, offset: 297 }
+                  start: { line: 13, column: 2, offset: 323 },
+                  end: { line: 13, column: 30, offset: 351 }
                 }
               },
               {
@@ -3718,26 +3722,26 @@ export default [
                             type: 'text',
                             value: 'always',
                             position: {
-                              start: { line: 12, column: 5, offset: 302 },
-                              end: { line: 12, column: 11, offset: 308 }
+                              start: { line: 14, column: 5, offset: 356 },
+                              end: { line: 14, column: 11, offset: 362 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 12, column: 4, offset: 301 },
-                          end: { line: 12, column: 26, offset: 323 }
+                          start: { line: 14, column: 4, offset: 355 },
+                          end: { line: 14, column: 26, offset: 377 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 12, column: 4, offset: 301 },
-                      end: { line: 12, column: 26, offset: 323 }
+                      start: { line: 14, column: 4, offset: 355 },
+                      end: { line: 14, column: 26, offset: 377 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 12, column: 2, offset: 299 },
-                  end: { line: 12, column: 26, offset: 323 }
+                  start: { line: 14, column: 2, offset: 353 },
+                  end: { line: 14, column: 26, offset: 377 }
                 }
               },
               {
@@ -3757,26 +3761,26 @@ export default [
                             type: 'text',
                             value: 'curry',
                             position: {
-                              start: { line: 13, column: 5, offset: 328 },
-                              end: { line: 13, column: 10, offset: 333 }
+                              start: { line: 15, column: 5, offset: 382 },
+                              end: { line: 15, column: 10, offset: 387 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 13, column: 4, offset: 327 },
-                          end: { line: 13, column: 24, offset: 347 }
+                          start: { line: 15, column: 4, offset: 381 },
+                          end: { line: 15, column: 24, offset: 401 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 13, column: 4, offset: 327 },
-                      end: { line: 13, column: 24, offset: 347 }
+                      start: { line: 15, column: 4, offset: 381 },
+                      end: { line: 15, column: 24, offset: 401 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 13, column: 2, offset: 325 },
-                  end: { line: 13, column: 24, offset: 347 }
+                  start: { line: 15, column: 2, offset: 379 },
+                  end: { line: 15, column: 24, offset: 401 }
                 }
               },
               {
@@ -3796,26 +3800,26 @@ export default [
                             type: 'text',
                             value: 'curry.arity',
                             position: {
-                              start: { line: 14, column: 5, offset: 352 },
-                              end: { line: 14, column: 16, offset: 363 }
+                              start: { line: 16, column: 5, offset: 406 },
+                              end: { line: 16, column: 16, offset: 417 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 14, column: 4, offset: 351 },
-                          end: { line: 14, column: 36, offset: 383 }
+                          start: { line: 16, column: 4, offset: 405 },
+                          end: { line: 16, column: 36, offset: 437 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 14, column: 4, offset: 351 },
-                      end: { line: 14, column: 36, offset: 383 }
+                      start: { line: 16, column: 4, offset: 405 },
+                      end: { line: 16, column: 36, offset: 437 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 14, column: 2, offset: 349 },
-                  end: { line: 14, column: 36, offset: 383 }
+                  start: { line: 16, column: 2, offset: 403 },
+                  end: { line: 16, column: 36, offset: 437 }
                 }
               },
               {
@@ -3835,38 +3839,38 @@ export default [
                             type: 'text',
                             value: 'Transducer.map',
                             position: {
-                              start: { line: 15, column: 5, offset: 388 },
-                              end: { line: 15, column: 19, offset: 402 }
+                              start: { line: 17, column: 5, offset: 442 },
+                              end: { line: 17, column: 19, offset: 456 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 15, column: 4, offset: 387 },
-                          end: { line: 15, column: 42, offset: 425 }
+                          start: { line: 17, column: 4, offset: 441 },
+                          end: { line: 17, column: 42, offset: 479 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 15, column: 4, offset: 387 },
-                      end: { line: 15, column: 42, offset: 425 }
+                      start: { line: 17, column: 4, offset: 441 },
+                      end: { line: 17, column: 42, offset: 479 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 15, column: 2, offset: 385 },
-                  end: { line: 15, column: 42, offset: 425 }
+                  start: { line: 17, column: 2, offset: 439 },
+                  end: { line: 17, column: 42, offset: 479 }
                 }
               }
             ],
             position: {
-              start: { line: 10, column: 2, offset: 251 },
-              end: { line: 15, column: 42, offset: 425 }
+              start: { line: 12, column: 2, offset: 305 },
+              end: { line: 17, column: 42, offset: 479 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 15, column: 42, offset: 425 }
+          end: { line: 17, column: 42, offset: 479 }
         }
       }
     },
@@ -24406,14 +24410,15 @@ export default [
       'and(...arguments, predicatesOrValues Array<Predicate|Promise|boolean|any>) -> booleanResult Promise|boolean\n' +
       'and(argument, ...predicatesOrValues Arguments<Predicate|Promise|boolean|any>) -> booleanResult Promise|boolean\n' +
       'and(predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean\n' +
+      'and(...predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean\n' +
       '```',
     description: 'Logical operator. Tests an array of predicate functions, promises, or values, returning true if all predicates test true and all values are truthy.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'const isOddAndGreaterThan3 = and([\n' +
+      'const isOddAndGreaterThan3 = and(\n' +
       '  n => n % 2 == 1,\n' +
-      '  n => n > 3,\n' +
-      '])\n' +
+      '  n => n > 3\n' +
+      ')\n' +
       '\n' +
       'console.log(isOddAndGreaterThan3(5))\n' +
       'console.log(isOddAndGreaterThan3(3))\n' +
@@ -24427,12 +24432,11 @@ export default [
       'const isPositive = number => number > 0\n' +
       'const asyncIsLessThan3 = async number => number < 3\n' +
       '\n' +
-      'const aggregatePredicate = and([\n' +
-      '  true,\n' +
+      'const aggregatePredicate = and(\n' +
       '  isOdd,\n' +
       '  isPositive,\n' +
       '  asyncIsLessThan3,\n' +
-      '])\n' +
+      ')\n' +
       '\n' +
       'const booleanResult = await aggregatePredicate(1)\n' +
       '\n' +
@@ -24446,35 +24450,52 @@ export default [
       'const twoIsGreaterThanOne = 2 > 1\n' +
       'const threeIsEqualToThree = 3 === 3\n' +
       '\n' +
-      'const booleanResult = and([\n' +
+      'const booleanResult = and(\n' +
       '  oneIsLessThanThree,\n' +
       '  twoIsGreaterThanOne,\n' +
       '  threeIsEqualToThree\n' +
-      '])\n' +
+      ')\n' +
       '\n' +
       'console.log(booleanResult)\n' +
       '```\n' +
       '\n' +
-      'A single argument and one or more predicate functions passed to `and` executes immediately.\n' +
+      'An argument may be passed to `and` for immediate execution.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'const bool = and(\n' +
-      '  3,\n' +
+      'const isOdd = number => number % 2 == 1\n' +
+      'const isPositive = number => number > 0\n' +
+      'const asyncIsLessThan3 = async number => number < 3\n' +
+      '\n' +
+      'const booleanResult = and(\n' +
+      '  1,\n' +
+      '  isOdd,\n' +
+      '  isPositive,\n' +
+      '  asyncIsLessThan3,\n' +
+      ')\n' +
+      '\n' +
+      'booleanResult.then(console.log)\n' +
+      '```\n' +
+      '\n' +
+      'Predicates may be passed to `and` as an array.\n' +
+      '\n' +
+      '```javascript [playground]\n' +
+      'const test = and([\n' +
       '  n => n > 1,\n' +
       '  n => n % 2 == 1,\n' +
       '  n => n / 3 == 1,\n' +
-      ')\n' +
+      '])\n' +
       '\n' +
-      'console.log(bool)\n' +
+      'console.log(test(3))\n' +
       '```\n' +
       '\n' +
       'Any promises in the array are resolved for their values before further execution.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'and(Promise.resolve(5), [\n' +
+      'and(\n' +
+      '  Promise.resolve(5),\n' +
       '  n => n > 0,\n' +
-      '  n => n < 10,\n' +
-      ']).then(console.log)\n' +
+      '  n => n < 10\n' +
+      ').then(console.log)\n' +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -24523,16 +24544,17 @@ export default [
               'and(values Array<Promise|boolean|any>) -> booleanResult boolean\n' +
               'and(...arguments, predicatesOrValues Array<Predicate|Promise|boolean|any>) -> booleanResult Promise|boolean\n' +
               'and(argument, ...predicatesOrValues Arguments<Predicate|Promise|boolean|any>) -> booleanResult Promise|boolean\n' +
-              'and(predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean',
+              'and(predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean\n' +
+              'and(...predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean',
             position: {
               start: { line: 1, column: 1, offset: 0 },
-              end: { line: 8, column: 4, offset: 477 }
+              end: { line: 9, column: 4, offset: 588 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 8, column: 4, offset: 477 }
+          end: { line: 9, column: 4, offset: 588 }
         }
       },
       description: {
@@ -24559,17 +24581,17 @@ export default [
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'const isOddAndGreaterThan3 = and([\n' +
+            value: 'const isOddAndGreaterThan3 = and(\n' +
               '  n => n % 2 == 1,\n' +
-              '  n => n > 3,\n' +
-              '])\n' +
+              '  n => n > 3\n' +
+              ')\n' +
               '\n' +
               'console.log(isOddAndGreaterThan3(5))\n' +
               'console.log(isOddAndGreaterThan3(3))\n' +
               'console.log(isOddAndGreaterThan3(6))',
             position: {
               start: { line: 3, column: 1, offset: 149 },
-              end: { line: 12, column: 4, offset: 362 }
+              end: { line: 12, column: 4, offset: 359 }
             }
           },
           {
@@ -24579,30 +24601,30 @@ export default [
                 type: 'text',
                 value: 'If the array contains predicate functions, ',
                 position: {
-                  start: { line: 14, column: 1, offset: 364 },
-                  end: { line: 14, column: 44, offset: 407 }
+                  start: { line: 14, column: 1, offset: 361 },
+                  end: { line: 14, column: 44, offset: 404 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'and',
                 position: {
-                  start: { line: 14, column: 44, offset: 407 },
-                  end: { line: 14, column: 49, offset: 412 }
+                  start: { line: 14, column: 44, offset: 404 },
+                  end: { line: 14, column: 49, offset: 409 }
                 }
               },
               {
                 type: 'text',
                 value: ' returns an aggregate predicate function that returns true if all predicate functions test true. If any predicate function is asynchronous, the aggregate predicate function is asynchronous.',
                 position: {
-                  start: { line: 14, column: 49, offset: 412 },
-                  end: { line: 14, column: 238, offset: 601 }
+                  start: { line: 14, column: 49, offset: 409 },
+                  end: { line: 14, column: 238, offset: 598 }
                 }
               }
             ],
             position: {
-              start: { line: 14, column: 1, offset: 364 },
-              end: { line: 14, column: 238, offset: 601 }
+              start: { line: 14, column: 1, offset: 361 },
+              end: { line: 14, column: 238, offset: 598 }
             }
           },
           {
@@ -24613,19 +24635,18 @@ export default [
               'const isPositive = number => number > 0\n' +
               'const asyncIsLessThan3 = async number => number < 3\n' +
               '\n' +
-              'const aggregatePredicate = and([\n' +
-              '  true,\n' +
+              'const aggregatePredicate = and(\n' +
               '  isOdd,\n' +
               '  isPositive,\n' +
               '  asyncIsLessThan3,\n' +
-              '])\n' +
+              ')\n' +
               '\n' +
               'const booleanResult = await aggregatePredicate(1)\n' +
               '\n' +
               'console.log(booleanResult)',
             position: {
-              start: { line: 16, column: 1, offset: 603 },
-              end: { line: 31, column: 4, offset: 932 }
+              start: { line: 16, column: 1, offset: 600 },
+              end: { line: 30, column: 4, offset: 919 }
             }
           },
           {
@@ -24635,30 +24656,30 @@ export default [
                 type: 'text',
                 value: 'If the array contains only values, ',
                 position: {
-                  start: { line: 33, column: 1, offset: 934 },
-                  end: { line: 33, column: 36, offset: 969 }
+                  start: { line: 32, column: 1, offset: 921 },
+                  end: { line: 32, column: 36, offset: 956 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'and',
                 position: {
-                  start: { line: 33, column: 36, offset: 969 },
-                  end: { line: 33, column: 41, offset: 974 }
+                  start: { line: 32, column: 36, offset: 956 },
+                  end: { line: 32, column: 41, offset: 961 }
                 }
               },
               {
                 type: 'text',
                 value: ' returns a boolean value.',
                 position: {
-                  start: { line: 33, column: 41, offset: 974 },
-                  end: { line: 33, column: 66, offset: 999 }
+                  start: { line: 32, column: 41, offset: 961 },
+                  end: { line: 32, column: 66, offset: 986 }
                 }
               }
             ],
             position: {
-              start: { line: 33, column: 1, offset: 934 },
-              end: { line: 33, column: 66, offset: 999 }
+              start: { line: 32, column: 1, offset: 921 },
+              end: { line: 32, column: 66, offset: 986 }
             }
           },
           {
@@ -24669,16 +24690,16 @@ export default [
               'const twoIsGreaterThanOne = 2 > 1\n' +
               'const threeIsEqualToThree = 3 === 3\n' +
               '\n' +
-              'const booleanResult = and([\n' +
+              'const booleanResult = and(\n' +
               '  oneIsLessThanThree,\n' +
               '  twoIsGreaterThanOne,\n' +
               '  threeIsEqualToThree\n' +
-              '])\n' +
+              ')\n' +
               '\n' +
               'console.log(booleanResult)',
             position: {
-              start: { line: 35, column: 1, offset: 1001 },
-              end: { line: 47, column: 4, offset: 1261 }
+              start: { line: 34, column: 1, offset: 988 },
+              end: { line: 46, column: 4, offset: 1246 }
             }
           },
           {
@@ -24686,49 +24707,102 @@ export default [
             children: [
               {
                 type: 'text',
-                value: 'A single argument and one or more predicate functions passed to ',
+                value: 'An argument may be passed to ',
                 position: {
-                  start: { line: 49, column: 1, offset: 1263 },
-                  end: { line: 49, column: 65, offset: 1327 }
+                  start: { line: 48, column: 1, offset: 1248 },
+                  end: { line: 48, column: 30, offset: 1277 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'and',
                 position: {
-                  start: { line: 49, column: 65, offset: 1327 },
-                  end: { line: 49, column: 70, offset: 1332 }
+                  start: { line: 48, column: 30, offset: 1277 },
+                  end: { line: 48, column: 35, offset: 1282 }
                 }
               },
               {
                 type: 'text',
-                value: ' executes immediately.',
+                value: ' for immediate execution.',
                 position: {
-                  start: { line: 49, column: 70, offset: 1332 },
-                  end: { line: 49, column: 92, offset: 1354 }
+                  start: { line: 48, column: 35, offset: 1282 },
+                  end: { line: 48, column: 60, offset: 1307 }
                 }
               }
             ],
             position: {
-              start: { line: 49, column: 1, offset: 1263 },
-              end: { line: 49, column: 92, offset: 1354 }
+              start: { line: 48, column: 1, offset: 1248 },
+              end: { line: 48, column: 60, offset: 1307 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'const bool = and(\n' +
-              '  3,\n' +
+            value: 'const isOdd = number => number % 2 == 1\n' +
+              'const isPositive = number => number > 0\n' +
+              'const asyncIsLessThan3 = async number => number < 3\n' +
+              '\n' +
+              'const booleanResult = and(\n' +
+              '  1,\n' +
+              '  isOdd,\n' +
+              '  isPositive,\n' +
+              '  asyncIsLessThan3,\n' +
+              ')\n' +
+              '\n' +
+              'booleanResult.then(console.log)',
+            position: {
+              start: { line: 50, column: 1, offset: 1309 },
+              end: { line: 63, column: 4, offset: 1582 }
+            }
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: 'Predicates may be passed to ',
+                position: {
+                  start: { line: 65, column: 1, offset: 1584 },
+                  end: { line: 65, column: 29, offset: 1612 }
+                }
+              },
+              {
+                type: 'inlineCode',
+                value: 'and',
+                position: {
+                  start: { line: 65, column: 29, offset: 1612 },
+                  end: { line: 65, column: 34, offset: 1617 }
+                }
+              },
+              {
+                type: 'text',
+                value: ' as an array.',
+                position: {
+                  start: { line: 65, column: 34, offset: 1617 },
+                  end: { line: 65, column: 47, offset: 1630 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 65, column: 1, offset: 1584 },
+              end: { line: 65, column: 47, offset: 1630 }
+            }
+          },
+          {
+            type: 'code',
+            lang: 'javascript',
+            meta: '[playground]',
+            value: 'const test = and([\n' +
               '  n => n > 1,\n' +
               '  n => n % 2 == 1,\n' +
               '  n => n / 3 == 1,\n' +
-              ')\n' +
+              '])\n' +
               '\n' +
-              'console.log(bool)',
+              'console.log(test(3))',
             position: {
-              start: { line: 51, column: 1, offset: 1356 },
-              end: { line: 60, column: 4, offset: 1482 }
+              start: { line: 67, column: 1, offset: 1632 },
+              end: { line: 75, column: 4, offset: 1758 }
             }
           },
           {
@@ -24738,27 +24812,28 @@ export default [
                 type: 'text',
                 value: 'Any promises in the array are resolved for their values before further execution.',
                 position: {
-                  start: { line: 62, column: 1, offset: 1484 },
-                  end: { line: 62, column: 82, offset: 1565 }
+                  start: { line: 77, column: 1, offset: 1760 },
+                  end: { line: 77, column: 82, offset: 1841 }
                 }
               }
             ],
             position: {
-              start: { line: 62, column: 1, offset: 1484 },
-              end: { line: 62, column: 82, offset: 1565 }
+              start: { line: 77, column: 1, offset: 1760 },
+              end: { line: 77, column: 82, offset: 1841 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'and(Promise.resolve(5), [\n' +
+            value: 'and(\n' +
+              '  Promise.resolve(5),\n' +
               '  n => n > 0,\n' +
-              '  n => n < 10,\n' +
-              ']).then(console.log)',
+              '  n => n < 10\n' +
+              ').then(console.log)',
             position: {
-              start: { line: 64, column: 1, offset: 1567 },
-              end: { line: 69, column: 4, offset: 1673 }
+              start: { line: 79, column: 1, offset: 1843 },
+              end: { line: 85, column: 4, offset: 1948 }
             }
           },
           {
@@ -24768,14 +24843,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 71, column: 1, offset: 1675 },
-                  end: { line: 71, column: 10, offset: 1684 }
+                  start: { line: 87, column: 1, offset: 1950 },
+                  end: { line: 87, column: 10, offset: 1959 }
                 }
               }
             ],
             position: {
-              start: { line: 71, column: 1, offset: 1675 },
-              end: { line: 71, column: 10, offset: 1684 }
+              start: { line: 87, column: 1, offset: 1950 },
+              end: { line: 87, column: 10, offset: 1959 }
             }
           },
           {
@@ -24801,26 +24876,26 @@ export default [
                             type: 'text',
                             value: 'some',
                             position: {
-                              start: { line: 72, column: 5, offset: 1689 },
-                              end: { line: 72, column: 9, offset: 1693 }
+                              start: { line: 88, column: 5, offset: 1964 },
+                              end: { line: 88, column: 9, offset: 1968 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 72, column: 4, offset: 1688 },
-                          end: { line: 72, column: 22, offset: 1706 }
+                          start: { line: 88, column: 4, offset: 1963 },
+                          end: { line: 88, column: 22, offset: 1981 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 72, column: 4, offset: 1688 },
-                      end: { line: 72, column: 22, offset: 1706 }
+                      start: { line: 88, column: 4, offset: 1963 },
+                      end: { line: 88, column: 22, offset: 1981 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 72, column: 2, offset: 1686 },
-                  end: { line: 72, column: 22, offset: 1706 }
+                  start: { line: 88, column: 2, offset: 1961 },
+                  end: { line: 88, column: 22, offset: 1981 }
                 }
               },
               {
@@ -24840,26 +24915,26 @@ export default [
                             type: 'text',
                             value: 'or',
                             position: {
-                              start: { line: 73, column: 5, offset: 1711 },
-                              end: { line: 73, column: 7, offset: 1713 }
+                              start: { line: 89, column: 5, offset: 1986 },
+                              end: { line: 89, column: 7, offset: 1988 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 73, column: 4, offset: 1710 },
-                          end: { line: 73, column: 18, offset: 1724 }
+                          start: { line: 89, column: 4, offset: 1985 },
+                          end: { line: 89, column: 18, offset: 1999 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 73, column: 4, offset: 1710 },
-                      end: { line: 73, column: 18, offset: 1724 }
+                      start: { line: 89, column: 4, offset: 1985 },
+                      end: { line: 89, column: 18, offset: 1999 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 73, column: 2, offset: 1708 },
-                  end: { line: 73, column: 18, offset: 1724 }
+                  start: { line: 89, column: 2, offset: 1983 },
+                  end: { line: 89, column: 18, offset: 1999 }
                 }
               },
               {
@@ -24879,26 +24954,26 @@ export default [
                             type: 'text',
                             value: 'not',
                             position: {
-                              start: { line: 74, column: 5, offset: 1729 },
-                              end: { line: 74, column: 8, offset: 1732 }
+                              start: { line: 90, column: 5, offset: 2004 },
+                              end: { line: 90, column: 8, offset: 2007 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 74, column: 4, offset: 1728 },
-                          end: { line: 74, column: 20, offset: 1744 }
+                          start: { line: 90, column: 4, offset: 2003 },
+                          end: { line: 90, column: 20, offset: 2019 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 74, column: 4, offset: 1728 },
-                      end: { line: 74, column: 20, offset: 1744 }
+                      start: { line: 90, column: 4, offset: 2003 },
+                      end: { line: 90, column: 20, offset: 2019 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 74, column: 2, offset: 1726 },
-                  end: { line: 74, column: 20, offset: 1744 }
+                  start: { line: 90, column: 2, offset: 2001 },
+                  end: { line: 90, column: 20, offset: 2019 }
                 }
               },
               {
@@ -24918,38 +24993,38 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 75, column: 5, offset: 1749 },
-                              end: { line: 75, column: 7, offset: 1751 }
+                              start: { line: 91, column: 5, offset: 2024 },
+                              end: { line: 91, column: 7, offset: 2026 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 75, column: 4, offset: 1748 },
-                          end: { line: 75, column: 18, offset: 1762 }
+                          start: { line: 91, column: 4, offset: 2023 },
+                          end: { line: 91, column: 18, offset: 2037 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 75, column: 4, offset: 1748 },
-                      end: { line: 75, column: 18, offset: 1762 }
+                      start: { line: 91, column: 4, offset: 2023 },
+                      end: { line: 91, column: 18, offset: 2037 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 75, column: 2, offset: 1746 },
-                  end: { line: 75, column: 18, offset: 1762 }
+                  start: { line: 91, column: 2, offset: 2021 },
+                  end: { line: 91, column: 18, offset: 2037 }
                 }
               }
             ],
             position: {
-              start: { line: 72, column: 2, offset: 1686 },
-              end: { line: 75, column: 18, offset: 1762 }
+              start: { line: 88, column: 2, offset: 1961 },
+              end: { line: 91, column: 18, offset: 2037 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 75, column: 18, offset: 1762 }
+          end: { line: 91, column: 18, offset: 2037 }
         }
       },
       execution: {
@@ -25658,7 +25733,7 @@ export default [
       'const f = x => x * 2\n' +
       'const g = x => x + 3\n' +
       '\n' +
-      'const result = compose(5, [f, g])\n' +
+      'const result = compose(5, f, g)\n' +
       '\n' +
       'console.log(result)\n' +
       '```\n' +
@@ -25672,17 +25747,6 @@ export default [
       'const composition = compose(f, g)\n' +
       '\n' +
       'console.log(composition(1))\n' +
-      '```\n' +
-      '\n' +
-      'A single argument and one or more functions passed to `compose` executes immediately.\n' +
-      '\n' +
-      '```javascript [playground]\n' +
-      'const f = x => x * 2\n' +
-      'const g = x => x + 1\n' +
-      '\n' +
-      'const result = compose(1, f, g)\n' +
-      '\n' +
-      'console.log(result)\n' +
       '```\n' +
       '\n' +
       'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
@@ -25796,12 +25860,12 @@ export default [
             value: 'const f = x => x * 2\n' +
               'const g = x => x + 3\n' +
               '\n' +
-              'const result = compose(5, [f, g])\n' +
+              'const result = compose(5, f, g)\n' +
               '\n' +
               'console.log(result)',
             position: {
               start: { line: 5, column: 1, offset: 701 },
-              end: { line: 12, column: 4, offset: 829 }
+              end: { line: 12, column: 4, offset: 827 }
             }
           },
           {
@@ -25811,30 +25875,30 @@ export default [
                 type: 'text',
                 value: 'Functions may be passed to ',
                 position: {
-                  start: { line: 14, column: 1, offset: 831 },
-                  end: { line: 14, column: 28, offset: 858 }
+                  start: { line: 14, column: 1, offset: 829 },
+                  end: { line: 14, column: 28, offset: 856 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'compose',
                 position: {
-                  start: { line: 14, column: 28, offset: 858 },
-                  end: { line: 14, column: 37, offset: 867 }
+                  start: { line: 14, column: 28, offset: 856 },
+                  end: { line: 14, column: 37, offset: 865 }
                 }
               },
               {
                 type: 'text',
                 value: ' as arguments instead of as items of an array.',
                 position: {
-                  start: { line: 14, column: 37, offset: 867 },
-                  end: { line: 14, column: 83, offset: 913 }
+                  start: { line: 14, column: 37, offset: 865 },
+                  end: { line: 14, column: 83, offset: 911 }
                 }
               }
             ],
             position: {
-              start: { line: 14, column: 1, offset: 831 },
-              end: { line: 14, column: 83, offset: 913 }
+              start: { line: 14, column: 1, offset: 829 },
+              end: { line: 14, column: 83, offset: 911 }
             }
           },
           {
@@ -25848,56 +25912,8 @@ export default [
               '\n' +
               'console.log(composition(1))',
             position: {
-              start: { line: 16, column: 1, offset: 915 },
-              end: { line: 23, column: 4, offset: 1051 }
-            }
-          },
-          {
-            type: 'paragraph',
-            children: [
-              {
-                type: 'text',
-                value: 'A single argument and one or more functions passed to ',
-                position: {
-                  start: { line: 25, column: 1, offset: 1053 },
-                  end: { line: 25, column: 55, offset: 1107 }
-                }
-              },
-              {
-                type: 'inlineCode',
-                value: 'compose',
-                position: {
-                  start: { line: 25, column: 55, offset: 1107 },
-                  end: { line: 25, column: 64, offset: 1116 }
-                }
-              },
-              {
-                type: 'text',
-                value: ' executes immediately.',
-                position: {
-                  start: { line: 25, column: 64, offset: 1116 },
-                  end: { line: 25, column: 86, offset: 1138 }
-                }
-              }
-            ],
-            position: {
-              start: { line: 25, column: 1, offset: 1053 },
-              end: { line: 25, column: 86, offset: 1138 }
-            }
-          },
-          {
-            type: 'code',
-            lang: 'javascript',
-            meta: '[playground]',
-            value: 'const f = x => x * 2\n' +
-              'const g = x => x + 1\n' +
-              '\n' +
-              'const result = compose(1, f, g)\n' +
-              '\n' +
-              'console.log(result)',
-            position: {
-              start: { line: 27, column: 1, offset: 1140 },
-              end: { line: 34, column: 4, offset: 1266 }
+              start: { line: 16, column: 1, offset: 913 },
+              end: { line: 23, column: 4, offset: 1049 }
             }
           },
           {
@@ -25907,30 +25923,30 @@ export default [
                 type: 'text',
                 value: 'Any promises in ',
                 position: {
-                  start: { line: 36, column: 1, offset: 1268 },
-                  end: { line: 36, column: 17, offset: 1284 }
+                  start: { line: 25, column: 1, offset: 1051 },
+                  end: { line: 25, column: 17, offset: 1067 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'arguments',
                 position: {
-                  start: { line: 36, column: 17, offset: 1284 },
-                  end: { line: 36, column: 28, offset: 1295 }
+                  start: { line: 25, column: 17, offset: 1067 },
+                  end: { line: 25, column: 28, offset: 1078 }
                 }
               },
               {
                 type: 'text',
                 value: ' are resolved for their values before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 36, column: 28, offset: 1295 },
-                  end: { line: 36, column: 117, offset: 1384 }
+                  start: { line: 25, column: 28, offset: 1078 },
+                  end: { line: 25, column: 117, offset: 1167 }
                 }
               }
             ],
             position: {
-              start: { line: 36, column: 1, offset: 1268 },
-              end: { line: 36, column: 117, offset: 1384 }
+              start: { line: 25, column: 1, offset: 1051 },
+              end: { line: 25, column: 117, offset: 1167 }
             }
           },
           {
@@ -25941,8 +25957,8 @@ export default [
               '  console.log,\n' +
               '])',
             position: {
-              start: { line: 38, column: 1, offset: 1386 },
-              end: { line: 42, column: 4, offset: 1487 }
+              start: { line: 27, column: 1, offset: 1169 },
+              end: { line: 31, column: 4, offset: 1270 }
             }
           },
           {
@@ -25952,14 +25968,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 44, column: 1, offset: 1489 },
-                  end: { line: 44, column: 10, offset: 1498 }
+                  start: { line: 33, column: 1, offset: 1272 },
+                  end: { line: 33, column: 10, offset: 1281 }
                 }
               }
             ],
             position: {
-              start: { line: 44, column: 1, offset: 1489 },
-              end: { line: 44, column: 10, offset: 1498 }
+              start: { line: 33, column: 1, offset: 1272 },
+              end: { line: 33, column: 10, offset: 1281 }
             }
           },
           {
@@ -25985,26 +26001,26 @@ export default [
                             type: 'text',
                             value: 'pipe',
                             position: {
-                              start: { line: 45, column: 5, offset: 1503 },
-                              end: { line: 45, column: 9, offset: 1507 }
+                              start: { line: 34, column: 5, offset: 1286 },
+                              end: { line: 34, column: 9, offset: 1290 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 45, column: 4, offset: 1502 },
-                          end: { line: 45, column: 22, offset: 1520 }
+                          start: { line: 34, column: 4, offset: 1285 },
+                          end: { line: 34, column: 22, offset: 1303 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 45, column: 4, offset: 1502 },
-                      end: { line: 45, column: 22, offset: 1520 }
+                      start: { line: 34, column: 4, offset: 1285 },
+                      end: { line: 34, column: 22, offset: 1303 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 45, column: 2, offset: 1500 },
-                  end: { line: 45, column: 22, offset: 1520 }
+                  start: { line: 34, column: 2, offset: 1283 },
+                  end: { line: 34, column: 22, offset: 1303 }
                 }
               },
               {
@@ -26024,26 +26040,26 @@ export default [
                             type: 'text',
                             value: 'tap',
                             position: {
-                              start: { line: 46, column: 5, offset: 1525 },
-                              end: { line: 46, column: 8, offset: 1528 }
+                              start: { line: 35, column: 5, offset: 1308 },
+                              end: { line: 35, column: 8, offset: 1311 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 46, column: 4, offset: 1524 },
-                          end: { line: 46, column: 20, offset: 1540 }
+                          start: { line: 35, column: 4, offset: 1307 },
+                          end: { line: 35, column: 20, offset: 1323 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 46, column: 4, offset: 1524 },
-                      end: { line: 46, column: 20, offset: 1540 }
+                      start: { line: 35, column: 4, offset: 1307 },
+                      end: { line: 35, column: 20, offset: 1323 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 46, column: 2, offset: 1522 },
-                  end: { line: 46, column: 20, offset: 1540 }
+                  start: { line: 35, column: 2, offset: 1305 },
+                  end: { line: 35, column: 20, offset: 1323 }
                 }
               },
               {
@@ -26063,26 +26079,26 @@ export default [
                             type: 'text',
                             value: 'switchCase',
                             position: {
-                              start: { line: 47, column: 5, offset: 1545 },
-                              end: { line: 47, column: 15, offset: 1555 }
+                              start: { line: 36, column: 5, offset: 1328 },
+                              end: { line: 36, column: 15, offset: 1338 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 47, column: 4, offset: 1544 },
-                          end: { line: 47, column: 34, offset: 1574 }
+                          start: { line: 36, column: 4, offset: 1327 },
+                          end: { line: 36, column: 34, offset: 1357 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 47, column: 4, offset: 1544 },
-                      end: { line: 47, column: 34, offset: 1574 }
+                      start: { line: 36, column: 4, offset: 1327 },
+                      end: { line: 36, column: 34, offset: 1357 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 47, column: 2, offset: 1542 },
-                  end: { line: 47, column: 34, offset: 1574 }
+                  start: { line: 36, column: 2, offset: 1325 },
+                  end: { line: 36, column: 34, offset: 1357 }
                 }
               },
               {
@@ -26102,38 +26118,38 @@ export default [
                             type: 'text',
                             value: 'tryCatch',
                             position: {
-                              start: { line: 48, column: 5, offset: 1579 },
-                              end: { line: 48, column: 13, offset: 1587 }
+                              start: { line: 37, column: 5, offset: 1362 },
+                              end: { line: 37, column: 13, offset: 1370 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 48, column: 4, offset: 1578 },
-                          end: { line: 48, column: 30, offset: 1604 }
+                          start: { line: 37, column: 4, offset: 1361 },
+                          end: { line: 37, column: 30, offset: 1387 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 48, column: 4, offset: 1578 },
-                      end: { line: 48, column: 30, offset: 1604 }
+                      start: { line: 37, column: 4, offset: 1361 },
+                      end: { line: 37, column: 30, offset: 1387 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 48, column: 2, offset: 1576 },
-                  end: { line: 48, column: 30, offset: 1604 }
+                  start: { line: 37, column: 2, offset: 1359 },
+                  end: { line: 37, column: 30, offset: 1387 }
                 }
               }
             ],
             position: {
-              start: { line: 45, column: 2, offset: 1500 },
-              end: { line: 48, column: 30, offset: 1604 }
+              start: { line: 34, column: 2, offset: 1283 },
+              end: { line: 37, column: 30, offset: 1387 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 48, column: 30, offset: 1604 }
+          end: { line: 37, column: 30, offset: 1387 }
         }
       }
     },
@@ -28815,21 +28831,30 @@ export default [
     description: 'Comparison operator. Tests for equality (`==`) between two values.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "const areNamesEqual = eq('Ted', 'John')\n" +
+      'const myVar = "z"\n' +
       '\n' +
-      'console.log(areNamesEqual)\n' +
+      'const log = x => thunkify(console.log, x)\n' +
+      '\n' +
+      'switchCase(\n' +
+      '  myVar,\n' +
+      '  eq("a"), log("first"),\n' +
+      '  eq("b"), log("second"),\n' +
+      '  eq("c"), log("third"),\n' +
+      '  eq("z"), log("last"),\n' +
+      '  log("unknown"),\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'If either of the two values are resolver functions, `eq` returns a function that resolves the values to compare.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "const personIsJohn = eq(get('name'), 'John')\n" +
+      "const personIsJohn = eq(get('name'), 'Jim')\n" +
       "const personLikesBananas = eq(get('likes'), 'bananas')\n" +
       '\n' +
-      "const person = { name: 'John', likes: 'bananas' }\n" +
+      "const person = { name: 'Jim', likes: 'bananas' }\n" +
       '\n' +
       'if (personIsJohn(person) && personLikesBananas(person)) {\n' +
-      "  console.log('John likes bananas.')\n" +
+      "  console.log('Jim likes bananas.')\n" +
       '}\n' +
       '```\n' +
       '\n' +
@@ -28838,7 +28863,7 @@ export default [
       '```javascript [playground]\n' +
       'const profilebase = new Map()\n' +
       '\n' +
-      "profilebase.set('example-id', { name: 'John', likes: 'bananas' })\n" +
+      "profilebase.set('example-id', { name: 'Jim', likes: 'bananas' })\n" +
       '\n' +
       'async function getProfileNameById(id) {\n' +
       '  const profile = profilebase.get(id)\n' +
@@ -28848,7 +28873,7 @@ export default [
       '  return undefined\n' +
       '}\n' +
       '\n' +
-      "const booleanResult = await eq('example-id', getProfileNameById, 'John')\n" +
+      "const booleanResult = await eq('example-id', getProfileNameById, 'Jim')\n" +
       '\n' +
       'console.log(booleanResult)\n' +
       '```\n' +
@@ -28859,10 +28884,11 @@ export default [
       'const bool = eq(1)(1)\n' +
       'console.log(bool)\n' +
       '\n' +
-      "pipe({ name: 'John' }, [\n" +
-      "  eq('John', get('name')),\n" +
-      '  console.log,\n' +
-      '])\n' +
+      'pipe(\n' +
+      "  { name: 'Jim' },\n" +
+      "  eq('Jim', get('name')),\n" +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
@@ -28975,12 +29001,21 @@ export default [
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "const areNamesEqual = eq('Ted', 'John')\n" +
+            value: 'const myVar = "z"\n' +
               '\n' +
-              'console.log(areNamesEqual)',
+              'const log = x => thunkify(console.log, x)\n' +
+              '\n' +
+              'switchCase(\n' +
+              '  myVar,\n' +
+              '  eq("a"), log("first"),\n' +
+              '  eq("b"), log("second"),\n' +
+              '  eq("c"), log("third"),\n' +
+              '  eq("z"), log("last"),\n' +
+              '  log("unknown"),\n' +
+              ')',
             position: {
               start: { line: 3, column: 1, offset: 68 },
-              end: { line: 7, column: 4, offset: 166 }
+              end: { line: 16, column: 4, offset: 301 }
             }
           },
           {
@@ -28990,47 +29025,47 @@ export default [
                 type: 'text',
                 value: 'If either of the two values are resolver functions, ',
                 position: {
-                  start: { line: 9, column: 1, offset: 168 },
-                  end: { line: 9, column: 53, offset: 220 }
+                  start: { line: 18, column: 1, offset: 303 },
+                  end: { line: 18, column: 53, offset: 355 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'eq',
                 position: {
-                  start: { line: 9, column: 53, offset: 220 },
-                  end: { line: 9, column: 57, offset: 224 }
+                  start: { line: 18, column: 53, offset: 355 },
+                  end: { line: 18, column: 57, offset: 359 }
                 }
               },
               {
                 type: 'text',
                 value: ' returns a function that resolves the values to compare.',
                 position: {
-                  start: { line: 9, column: 57, offset: 224 },
-                  end: { line: 9, column: 113, offset: 280 }
+                  start: { line: 18, column: 57, offset: 359 },
+                  end: { line: 18, column: 113, offset: 415 }
                 }
               }
             ],
             position: {
-              start: { line: 9, column: 1, offset: 168 },
-              end: { line: 9, column: 113, offset: 280 }
+              start: { line: 18, column: 1, offset: 303 },
+              end: { line: 18, column: 113, offset: 415 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "const personIsJohn = eq(get('name'), 'John')\n" +
+            value: "const personIsJohn = eq(get('name'), 'Jim')\n" +
               "const personLikesBananas = eq(get('likes'), 'bananas')\n" +
               '\n' +
-              "const person = { name: 'John', likes: 'bananas' }\n" +
+              "const person = { name: 'Jim', likes: 'bananas' }\n" +
               '\n' +
               'if (personIsJohn(person) && personLikesBananas(person)) {\n' +
-              "  console.log('John likes bananas.')\n" +
+              "  console.log('Jim likes bananas.')\n" +
               '}',
             position: {
-              start: { line: 11, column: 1, offset: 282 },
-              end: { line: 20, column: 4, offset: 561 }
+              start: { line: 20, column: 1, offset: 417 },
+              end: { line: 29, column: 4, offset: 693 }
             }
           },
           {
@@ -29040,30 +29075,30 @@ export default [
                 type: 'text',
                 value: 'If either of the two resolver functions is asynchronous, ',
                 position: {
-                  start: { line: 22, column: 1, offset: 563 },
-                  end: { line: 22, column: 58, offset: 620 }
+                  start: { line: 31, column: 1, offset: 695 },
+                  end: { line: 31, column: 58, offset: 752 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'eq',
                 position: {
-                  start: { line: 22, column: 58, offset: 620 },
-                  end: { line: 22, column: 62, offset: 624 }
+                  start: { line: 31, column: 58, offset: 752 },
+                  end: { line: 31, column: 62, offset: 756 }
                 }
               },
               {
                 type: 'text',
                 value: ' returns an asynchronous function.',
                 position: {
-                  start: { line: 22, column: 62, offset: 624 },
-                  end: { line: 22, column: 96, offset: 658 }
+                  start: { line: 31, column: 62, offset: 756 },
+                  end: { line: 31, column: 96, offset: 790 }
                 }
               }
             ],
             position: {
-              start: { line: 22, column: 1, offset: 563 },
-              end: { line: 22, column: 96, offset: 658 }
+              start: { line: 31, column: 1, offset: 695 },
+              end: { line: 31, column: 96, offset: 790 }
             }
           },
           {
@@ -29072,7 +29107,7 @@ export default [
             meta: '[playground]',
             value: 'const profilebase = new Map()\n' +
               '\n' +
-              "profilebase.set('example-id', { name: 'John', likes: 'bananas' })\n" +
+              "profilebase.set('example-id', { name: 'Jim', likes: 'bananas' })\n" +
               '\n' +
               'async function getProfileNameById(id) {\n' +
               '  const profile = profilebase.get(id)\n' +
@@ -29082,12 +29117,12 @@ export default [
               '  return undefined\n' +
               '}\n' +
               '\n' +
-              "const booleanResult = await eq('example-id', getProfileNameById, 'John')\n" +
+              "const booleanResult = await eq('example-id', getProfileNameById, 'Jim')\n" +
               '\n' +
               'console.log(booleanResult)',
             position: {
-              start: { line: 24, column: 1, offset: 660 },
-              end: { line: 40, column: 4, offset: 1034 }
+              start: { line: 33, column: 1, offset: 792 },
+              end: { line: 49, column: 4, offset: 1164 }
             }
           },
           {
@@ -29097,22 +29132,22 @@ export default [
                 type: 'inlineCode',
                 value: 'eq',
                 position: {
-                  start: { line: 42, column: 1, offset: 1036 },
-                  end: { line: 42, column: 5, offset: 1040 }
+                  start: { line: 51, column: 1, offset: 1166 },
+                  end: { line: 51, column: 5, offset: 1170 }
                 }
               },
               {
                 type: 'text',
                 value: ' supports a lazy interface for composability.',
                 position: {
-                  start: { line: 42, column: 5, offset: 1040 },
-                  end: { line: 42, column: 50, offset: 1085 }
+                  start: { line: 51, column: 5, offset: 1170 },
+                  end: { line: 51, column: 50, offset: 1215 }
                 }
               }
             ],
             position: {
-              start: { line: 42, column: 1, offset: 1036 },
-              end: { line: 42, column: 50, offset: 1085 }
+              start: { line: 51, column: 1, offset: 1166 },
+              end: { line: 51, column: 50, offset: 1215 }
             }
           },
           {
@@ -29122,13 +29157,14 @@ export default [
             value: 'const bool = eq(1)(1)\n' +
               'console.log(bool)\n' +
               '\n' +
-              "pipe({ name: 'John' }, [\n" +
-              "  eq('John', get('name')),\n" +
-              '  console.log,\n' +
-              '])',
+              'pipe(\n' +
+              "  { name: 'Jim' },\n" +
+              "  eq('Jim', get('name')),\n" +
+              '  console.log\n' +
+              ')',
             position: {
-              start: { line: 44, column: 1, offset: 1087 },
-              end: { line: 52, column: 4, offset: 1228 }
+              start: { line: 53, column: 1, offset: 1217 },
+              end: { line: 62, column: 4, offset: 1355 }
             }
           },
           {
@@ -29138,30 +29174,30 @@ export default [
                 type: 'text',
                 value: 'Any promises in ',
                 position: {
-                  start: { line: 54, column: 1, offset: 1230 },
-                  end: { line: 54, column: 17, offset: 1246 }
+                  start: { line: 64, column: 1, offset: 1357 },
+                  end: { line: 64, column: 17, offset: 1373 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'arguments',
                 position: {
-                  start: { line: 54, column: 17, offset: 1246 },
-                  end: { line: 54, column: 28, offset: 1257 }
+                  start: { line: 64, column: 17, offset: 1373 },
+                  end: { line: 64, column: 28, offset: 1384 }
                 }
               },
               {
                 type: 'text',
                 value: ' are resolved for their values before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 54, column: 28, offset: 1257 },
-                  end: { line: 54, column: 117, offset: 1346 }
+                  start: { line: 64, column: 28, offset: 1384 },
+                  end: { line: 64, column: 117, offset: 1473 }
                 }
               }
             ],
             position: {
-              start: { line: 54, column: 1, offset: 1230 },
-              end: { line: 54, column: 117, offset: 1346 }
+              start: { line: 64, column: 1, offset: 1357 },
+              end: { line: 64, column: 117, offset: 1473 }
             }
           },
           {
@@ -29170,8 +29206,8 @@ export default [
             meta: '[playground]',
             value: "eq(Promise.resolve({ a: 1, b: 1 }), get('a'), get('b')).then(console.log)",
             position: {
-              start: { line: 56, column: 1, offset: 1348 },
-              end: { line: 58, column: 4, offset: 1452 }
+              start: { line: 66, column: 1, offset: 1475 },
+              end: { line: 68, column: 4, offset: 1579 }
             }
           },
           {
@@ -29181,14 +29217,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 60, column: 1, offset: 1454 },
-                  end: { line: 60, column: 10, offset: 1463 }
+                  start: { line: 70, column: 1, offset: 1581 },
+                  end: { line: 70, column: 10, offset: 1590 }
                 }
               }
             ],
             position: {
-              start: { line: 60, column: 1, offset: 1454 },
-              end: { line: 60, column: 10, offset: 1463 }
+              start: { line: 70, column: 1, offset: 1581 },
+              end: { line: 70, column: 10, offset: 1590 }
             }
           },
           {
@@ -29214,26 +29250,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 61, column: 5, offset: 1468 },
-                              end: { line: 61, column: 8, offset: 1471 }
+                              start: { line: 71, column: 5, offset: 1595 },
+                              end: { line: 71, column: 8, offset: 1598 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 61, column: 4, offset: 1467 },
-                          end: { line: 61, column: 20, offset: 1483 }
+                          start: { line: 71, column: 4, offset: 1594 },
+                          end: { line: 71, column: 20, offset: 1610 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 61, column: 4, offset: 1467 },
-                      end: { line: 61, column: 20, offset: 1483 }
+                      start: { line: 71, column: 4, offset: 1594 },
+                      end: { line: 71, column: 20, offset: 1610 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 61, column: 2, offset: 1465 },
-                  end: { line: 61, column: 20, offset: 1483 }
+                  start: { line: 71, column: 2, offset: 1592 },
+                  end: { line: 71, column: 20, offset: 1610 }
                 }
               },
               {
@@ -29253,26 +29289,26 @@ export default [
                             type: 'text',
                             value: 'gt',
                             position: {
-                              start: { line: 62, column: 5, offset: 1488 },
-                              end: { line: 62, column: 7, offset: 1490 }
+                              start: { line: 72, column: 5, offset: 1615 },
+                              end: { line: 72, column: 7, offset: 1617 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 62, column: 4, offset: 1487 },
-                          end: { line: 62, column: 18, offset: 1501 }
+                          start: { line: 72, column: 4, offset: 1614 },
+                          end: { line: 72, column: 18, offset: 1628 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 62, column: 4, offset: 1487 },
-                      end: { line: 62, column: 18, offset: 1501 }
+                      start: { line: 72, column: 4, offset: 1614 },
+                      end: { line: 72, column: 18, offset: 1628 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 62, column: 2, offset: 1485 },
-                  end: { line: 62, column: 18, offset: 1501 }
+                  start: { line: 72, column: 2, offset: 1612 },
+                  end: { line: 72, column: 18, offset: 1628 }
                 }
               },
               {
@@ -29292,26 +29328,26 @@ export default [
                             type: 'text',
                             value: 'lt',
                             position: {
-                              start: { line: 63, column: 5, offset: 1506 },
-                              end: { line: 63, column: 7, offset: 1508 }
+                              start: { line: 73, column: 5, offset: 1633 },
+                              end: { line: 73, column: 7, offset: 1635 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 63, column: 4, offset: 1505 },
-                          end: { line: 63, column: 18, offset: 1519 }
+                          start: { line: 73, column: 4, offset: 1632 },
+                          end: { line: 73, column: 18, offset: 1646 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 63, column: 4, offset: 1505 },
-                      end: { line: 63, column: 18, offset: 1519 }
+                      start: { line: 73, column: 4, offset: 1632 },
+                      end: { line: 73, column: 18, offset: 1646 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 63, column: 2, offset: 1503 },
-                  end: { line: 63, column: 18, offset: 1519 }
+                  start: { line: 73, column: 2, offset: 1630 },
+                  end: { line: 73, column: 18, offset: 1646 }
                 }
               },
               {
@@ -29331,26 +29367,26 @@ export default [
                             type: 'text',
                             value: 'gte',
                             position: {
-                              start: { line: 64, column: 5, offset: 1524 },
-                              end: { line: 64, column: 8, offset: 1527 }
+                              start: { line: 74, column: 5, offset: 1651 },
+                              end: { line: 74, column: 8, offset: 1654 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 64, column: 4, offset: 1523 },
-                          end: { line: 64, column: 20, offset: 1539 }
+                          start: { line: 74, column: 4, offset: 1650 },
+                          end: { line: 74, column: 20, offset: 1666 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 64, column: 4, offset: 1523 },
-                      end: { line: 64, column: 20, offset: 1539 }
+                      start: { line: 74, column: 4, offset: 1650 },
+                      end: { line: 74, column: 20, offset: 1666 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 64, column: 2, offset: 1521 },
-                  end: { line: 64, column: 20, offset: 1539 }
+                  start: { line: 74, column: 2, offset: 1648 },
+                  end: { line: 74, column: 20, offset: 1666 }
                 }
               },
               {
@@ -29370,26 +29406,26 @@ export default [
                             type: 'text',
                             value: 'lte',
                             position: {
-                              start: { line: 65, column: 5, offset: 1544 },
-                              end: { line: 65, column: 8, offset: 1547 }
+                              start: { line: 75, column: 5, offset: 1671 },
+                              end: { line: 75, column: 8, offset: 1674 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 65, column: 4, offset: 1543 },
-                          end: { line: 65, column: 20, offset: 1559 }
+                          start: { line: 75, column: 4, offset: 1670 },
+                          end: { line: 75, column: 20, offset: 1686 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 65, column: 4, offset: 1543 },
-                      end: { line: 65, column: 20, offset: 1559 }
+                      start: { line: 75, column: 4, offset: 1670 },
+                      end: { line: 75, column: 20, offset: 1686 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 65, column: 2, offset: 1541 },
-                  end: { line: 65, column: 20, offset: 1559 }
+                  start: { line: 75, column: 2, offset: 1668 },
+                  end: { line: 75, column: 20, offset: 1686 }
                 }
               },
               {
@@ -29409,38 +29445,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 66, column: 5, offset: 1564 },
-                              end: { line: 66, column: 13, offset: 1572 }
+                              start: { line: 76, column: 5, offset: 1691 },
+                              end: { line: 76, column: 13, offset: 1699 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 66, column: 4, offset: 1563 },
-                          end: { line: 66, column: 30, offset: 1589 }
+                          start: { line: 76, column: 4, offset: 1690 },
+                          end: { line: 76, column: 30, offset: 1716 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 66, column: 4, offset: 1563 },
-                      end: { line: 66, column: 30, offset: 1589 }
+                      start: { line: 76, column: 4, offset: 1690 },
+                      end: { line: 76, column: 30, offset: 1716 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 66, column: 2, offset: 1561 },
-                  end: { line: 66, column: 30, offset: 1589 }
+                  start: { line: 76, column: 2, offset: 1688 },
+                  end: { line: 76, column: 30, offset: 1716 }
                 }
               }
             ],
             position: {
-              start: { line: 61, column: 2, offset: 1465 },
-              end: { line: 66, column: 30, offset: 1589 }
+              start: { line: 71, column: 2, offset: 1592 },
+              end: { line: 76, column: 30, offset: 1716 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 66, column: 30, offset: 1589 }
+          end: { line: 76, column: 30, offset: 1716 }
         }
       },
       execution: {
@@ -29515,10 +29551,11 @@ export default [
       '`every` supports a lazy interface for composability.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'pipe([1, 2, 3], [\n' +
+      'pipe(\n' +
+      '  [1, 2, 3],\n' +
       '  every(number => number < 5),\n' +
-      '  console.log,\n' +
-      '])\n' +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'If the foldable is a promise, it is resolved for its value before further execution for the immediate interface only.\n' +
@@ -29879,13 +29916,14 @@ export default [
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'pipe([1, 2, 3], [\n' +
+            value: 'pipe(\n' +
+              '  [1, 2, 3],\n' +
               '  every(number => number < 5),\n' +
-              '  console.log,\n' +
-              '])',
+              '  console.log\n' +
+              ')',
             position: {
               start: { line: 30, column: 1, offset: 639 },
-              end: { line: 35, column: 4, offset: 736 }
+              end: { line: 36, column: 4, offset: 735 }
             }
           },
           {
@@ -29895,14 +29933,14 @@ export default [
                 type: 'text',
                 value: 'If the foldable is a promise, it is resolved for its value before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 37, column: 1, offset: 738 },
-                  end: { line: 37, column: 118, offset: 855 }
+                  start: { line: 38, column: 1, offset: 737 },
+                  end: { line: 38, column: 118, offset: 854 }
                 }
               }
             ],
             position: {
-              start: { line: 37, column: 1, offset: 738 },
-              end: { line: 37, column: 118, offset: 855 }
+              start: { line: 38, column: 1, offset: 737 },
+              end: { line: 38, column: 118, offset: 854 }
             }
           },
           {
@@ -29911,8 +29949,8 @@ export default [
             meta: '[playground]',
             value: 'every(Promise.resolve([1, 2, 3, 4, 5]), n => n < 6).then(console.log)',
             position: {
-              start: { line: 39, column: 1, offset: 857 },
-              end: { line: 41, column: 4, offset: 957 }
+              start: { line: 40, column: 1, offset: 856 },
+              end: { line: 42, column: 4, offset: 956 }
             }
           },
           {
@@ -29922,14 +29960,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 43, column: 1, offset: 959 },
-                  end: { line: 43, column: 10, offset: 968 }
+                  start: { line: 44, column: 1, offset: 958 },
+                  end: { line: 44, column: 10, offset: 967 }
                 }
               }
             ],
             position: {
-              start: { line: 43, column: 1, offset: 959 },
-              end: { line: 43, column: 10, offset: 968 }
+              start: { line: 44, column: 1, offset: 958 },
+              end: { line: 44, column: 10, offset: 967 }
             }
           },
           {
@@ -29955,26 +29993,26 @@ export default [
                             type: 'text',
                             value: 'map',
                             position: {
-                              start: { line: 44, column: 5, offset: 973 },
-                              end: { line: 44, column: 8, offset: 976 }
+                              start: { line: 45, column: 5, offset: 972 },
+                              end: { line: 45, column: 8, offset: 975 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 44, column: 4, offset: 972 },
-                          end: { line: 44, column: 20, offset: 988 }
+                          start: { line: 45, column: 4, offset: 971 },
+                          end: { line: 45, column: 20, offset: 987 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 44, column: 4, offset: 972 },
-                      end: { line: 44, column: 20, offset: 988 }
+                      start: { line: 45, column: 4, offset: 971 },
+                      end: { line: 45, column: 20, offset: 987 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 44, column: 2, offset: 970 },
-                  end: { line: 44, column: 20, offset: 988 }
+                  start: { line: 45, column: 2, offset: 969 },
+                  end: { line: 45, column: 20, offset: 987 }
                 }
               },
               {
@@ -29994,26 +30032,26 @@ export default [
                             type: 'text',
                             value: 'some',
                             position: {
-                              start: { line: 45, column: 5, offset: 993 },
-                              end: { line: 45, column: 9, offset: 997 }
+                              start: { line: 46, column: 5, offset: 992 },
+                              end: { line: 46, column: 9, offset: 996 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 45, column: 4, offset: 992 },
-                          end: { line: 45, column: 22, offset: 1010 }
+                          start: { line: 46, column: 4, offset: 991 },
+                          end: { line: 46, column: 22, offset: 1009 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 45, column: 4, offset: 992 },
-                      end: { line: 45, column: 22, offset: 1010 }
+                      start: { line: 46, column: 4, offset: 991 },
+                      end: { line: 46, column: 22, offset: 1009 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 45, column: 2, offset: 990 },
-                  end: { line: 45, column: 22, offset: 1010 }
+                  start: { line: 46, column: 2, offset: 989 },
+                  end: { line: 46, column: 22, offset: 1009 }
                 }
               },
               {
@@ -30033,38 +30071,38 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 46, column: 5, offset: 1015 },
-                              end: { line: 46, column: 8, offset: 1018 }
+                              start: { line: 47, column: 5, offset: 1014 },
+                              end: { line: 47, column: 8, offset: 1017 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 46, column: 4, offset: 1014 },
-                          end: { line: 46, column: 20, offset: 1030 }
+                          start: { line: 47, column: 4, offset: 1013 },
+                          end: { line: 47, column: 20, offset: 1029 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 46, column: 4, offset: 1014 },
-                      end: { line: 46, column: 20, offset: 1030 }
+                      start: { line: 47, column: 4, offset: 1013 },
+                      end: { line: 47, column: 20, offset: 1029 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 46, column: 2, offset: 1012 },
-                  end: { line: 46, column: 20, offset: 1030 }
+                  start: { line: 47, column: 2, offset: 1011 },
+                  end: { line: 47, column: 20, offset: 1029 }
                 }
               }
             ],
             position: {
-              start: { line: 44, column: 2, offset: 970 },
-              end: { line: 46, column: 20, offset: 1030 }
+              start: { line: 45, column: 2, offset: 969 },
+              end: { line: 47, column: 20, offset: 1029 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 46, column: 20, offset: 1030 }
+          end: { line: 47, column: 20, offset: 1029 }
         }
       },
       execution: {
@@ -35174,10 +35212,11 @@ export default [
       'const bool = gt(2)(1)\n' +
       'console.log(bool)\n' +
       '\n' +
-      'pipe({ value: 1 }, [\n' +
+      'pipe(\n' +
+      '  { value: 1 },\n' +
       "  gt(5, get('value')),\n" +
       '  console.log,\n' +
-      '])\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
@@ -35425,13 +35464,14 @@ export default [
             value: 'const bool = gt(2)(1)\n' +
               'console.log(bool)\n' +
               '\n' +
-              'pipe({ value: 1 }, [\n' +
+              'pipe(\n' +
+              '  { value: 1 },\n' +
               "  gt(5, get('value')),\n" +
               '  console.log,\n' +
-              '])',
+              ')',
             position: {
               start: { line: 33, column: 1, offset: 763 },
-              end: { line: 41, column: 4, offset: 896 }
+              end: { line: 42, column: 4, offset: 896 }
             }
           },
           {
@@ -35441,30 +35481,30 @@ export default [
                 type: 'text',
                 value: 'Any promises in ',
                 position: {
-                  start: { line: 43, column: 1, offset: 898 },
-                  end: { line: 43, column: 17, offset: 914 }
+                  start: { line: 44, column: 1, offset: 898 },
+                  end: { line: 44, column: 17, offset: 914 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'arguments',
                 position: {
-                  start: { line: 43, column: 17, offset: 914 },
-                  end: { line: 43, column: 28, offset: 925 }
+                  start: { line: 44, column: 17, offset: 914 },
+                  end: { line: 44, column: 28, offset: 925 }
                 }
               },
               {
                 type: 'text',
                 value: ' are resolved for their values before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 43, column: 28, offset: 925 },
-                  end: { line: 43, column: 117, offset: 1014 }
+                  start: { line: 44, column: 28, offset: 925 },
+                  end: { line: 44, column: 117, offset: 1014 }
                 }
               }
             ],
             position: {
-              start: { line: 43, column: 1, offset: 898 },
-              end: { line: 43, column: 117, offset: 1014 }
+              start: { line: 44, column: 1, offset: 898 },
+              end: { line: 44, column: 117, offset: 1014 }
             }
           },
           {
@@ -35473,8 +35513,8 @@ export default [
             meta: '[playground]',
             value: "gt(Promise.resolve({ a: 2, b: 1 }), get('a'), get('b')).then(console.log)",
             position: {
-              start: { line: 45, column: 1, offset: 1016 },
-              end: { line: 47, column: 4, offset: 1120 }
+              start: { line: 46, column: 1, offset: 1016 },
+              end: { line: 48, column: 4, offset: 1120 }
             }
           },
           {
@@ -35484,14 +35524,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 49, column: 1, offset: 1122 },
-                  end: { line: 49, column: 10, offset: 1131 }
+                  start: { line: 50, column: 1, offset: 1122 },
+                  end: { line: 50, column: 10, offset: 1131 }
                 }
               }
             ],
             position: {
-              start: { line: 49, column: 1, offset: 1122 },
-              end: { line: 49, column: 10, offset: 1131 }
+              start: { line: 50, column: 1, offset: 1122 },
+              end: { line: 50, column: 10, offset: 1131 }
             }
           },
           {
@@ -35517,26 +35557,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 50, column: 5, offset: 1136 },
-                              end: { line: 50, column: 8, offset: 1139 }
+                              start: { line: 51, column: 5, offset: 1136 },
+                              end: { line: 51, column: 8, offset: 1139 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 50, column: 4, offset: 1135 },
-                          end: { line: 50, column: 20, offset: 1151 }
+                          start: { line: 51, column: 4, offset: 1135 },
+                          end: { line: 51, column: 20, offset: 1151 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 50, column: 4, offset: 1135 },
-                      end: { line: 50, column: 20, offset: 1151 }
+                      start: { line: 51, column: 4, offset: 1135 },
+                      end: { line: 51, column: 20, offset: 1151 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 50, column: 2, offset: 1133 },
-                  end: { line: 50, column: 20, offset: 1151 }
+                  start: { line: 51, column: 2, offset: 1133 },
+                  end: { line: 51, column: 20, offset: 1151 }
                 }
               },
               {
@@ -35556,26 +35596,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 51, column: 5, offset: 1156 },
-                              end: { line: 51, column: 7, offset: 1158 }
+                              start: { line: 52, column: 5, offset: 1156 },
+                              end: { line: 52, column: 7, offset: 1158 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 51, column: 4, offset: 1155 },
-                          end: { line: 51, column: 18, offset: 1169 }
+                          start: { line: 52, column: 4, offset: 1155 },
+                          end: { line: 52, column: 18, offset: 1169 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 51, column: 4, offset: 1155 },
-                      end: { line: 51, column: 18, offset: 1169 }
+                      start: { line: 52, column: 4, offset: 1155 },
+                      end: { line: 52, column: 18, offset: 1169 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 51, column: 2, offset: 1153 },
-                  end: { line: 51, column: 18, offset: 1169 }
+                  start: { line: 52, column: 2, offset: 1153 },
+                  end: { line: 52, column: 18, offset: 1169 }
                 }
               },
               {
@@ -35595,26 +35635,26 @@ export default [
                             type: 'text',
                             value: 'lt',
                             position: {
-                              start: { line: 52, column: 5, offset: 1174 },
-                              end: { line: 52, column: 7, offset: 1176 }
+                              start: { line: 53, column: 5, offset: 1174 },
+                              end: { line: 53, column: 7, offset: 1176 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 52, column: 4, offset: 1173 },
-                          end: { line: 52, column: 18, offset: 1187 }
+                          start: { line: 53, column: 4, offset: 1173 },
+                          end: { line: 53, column: 18, offset: 1187 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 52, column: 4, offset: 1173 },
-                      end: { line: 52, column: 18, offset: 1187 }
+                      start: { line: 53, column: 4, offset: 1173 },
+                      end: { line: 53, column: 18, offset: 1187 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 52, column: 2, offset: 1171 },
-                  end: { line: 52, column: 18, offset: 1187 }
+                  start: { line: 53, column: 2, offset: 1171 },
+                  end: { line: 53, column: 18, offset: 1187 }
                 }
               },
               {
@@ -35634,26 +35674,26 @@ export default [
                             type: 'text',
                             value: 'gte',
                             position: {
-                              start: { line: 53, column: 5, offset: 1192 },
-                              end: { line: 53, column: 8, offset: 1195 }
+                              start: { line: 54, column: 5, offset: 1192 },
+                              end: { line: 54, column: 8, offset: 1195 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 53, column: 4, offset: 1191 },
-                          end: { line: 53, column: 20, offset: 1207 }
+                          start: { line: 54, column: 4, offset: 1191 },
+                          end: { line: 54, column: 20, offset: 1207 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 53, column: 4, offset: 1191 },
-                      end: { line: 53, column: 20, offset: 1207 }
+                      start: { line: 54, column: 4, offset: 1191 },
+                      end: { line: 54, column: 20, offset: 1207 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 53, column: 2, offset: 1189 },
-                  end: { line: 53, column: 20, offset: 1207 }
+                  start: { line: 54, column: 2, offset: 1189 },
+                  end: { line: 54, column: 20, offset: 1207 }
                 }
               },
               {
@@ -35673,26 +35713,26 @@ export default [
                             type: 'text',
                             value: 'lte',
                             position: {
-                              start: { line: 54, column: 5, offset: 1212 },
-                              end: { line: 54, column: 8, offset: 1215 }
+                              start: { line: 55, column: 5, offset: 1212 },
+                              end: { line: 55, column: 8, offset: 1215 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 54, column: 4, offset: 1211 },
-                          end: { line: 54, column: 20, offset: 1227 }
+                          start: { line: 55, column: 4, offset: 1211 },
+                          end: { line: 55, column: 20, offset: 1227 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 54, column: 4, offset: 1211 },
-                      end: { line: 54, column: 20, offset: 1227 }
+                      start: { line: 55, column: 4, offset: 1211 },
+                      end: { line: 55, column: 20, offset: 1227 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 54, column: 2, offset: 1209 },
-                  end: { line: 54, column: 20, offset: 1227 }
+                  start: { line: 55, column: 2, offset: 1209 },
+                  end: { line: 55, column: 20, offset: 1227 }
                 }
               },
               {
@@ -35712,38 +35752,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 55, column: 5, offset: 1232 },
-                              end: { line: 55, column: 13, offset: 1240 }
+                              start: { line: 56, column: 5, offset: 1232 },
+                              end: { line: 56, column: 13, offset: 1240 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1231 },
-                          end: { line: 55, column: 30, offset: 1257 }
+                          start: { line: 56, column: 4, offset: 1231 },
+                          end: { line: 56, column: 30, offset: 1257 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1231 },
-                      end: { line: 55, column: 30, offset: 1257 }
+                      start: { line: 56, column: 4, offset: 1231 },
+                      end: { line: 56, column: 30, offset: 1257 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1229 },
-                  end: { line: 55, column: 30, offset: 1257 }
+                  start: { line: 56, column: 2, offset: 1229 },
+                  end: { line: 56, column: 30, offset: 1257 }
                 }
               }
             ],
             position: {
-              start: { line: 50, column: 2, offset: 1133 },
-              end: { line: 55, column: 30, offset: 1257 }
+              start: { line: 51, column: 2, offset: 1133 },
+              end: { line: 56, column: 30, offset: 1257 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 55, column: 30, offset: 1257 }
+          end: { line: 56, column: 30, offset: 1257 }
         }
       }
     },
@@ -35804,10 +35844,11 @@ export default [
       'const bool = gte(0)(0)\n' +
       'console.log(bool)\n' +
       '\n' +
-      'pipe({ value: 1 }, [\n' +
+      'pipe(\n' +
+      '  { value: 1 },\n' +
       "  gte(1, get('value')),\n" +
-      '  console.log,\n' +
-      '])\n' +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
@@ -36059,13 +36100,14 @@ export default [
             value: 'const bool = gte(0)(0)\n' +
               'console.log(bool)\n' +
               '\n' +
-              'pipe({ value: 1 }, [\n' +
+              'pipe(\n' +
+              '  { value: 1 },\n' +
               "  gte(1, get('value')),\n" +
-              '  console.log,\n' +
-              '])',
+              '  console.log\n' +
+              ')',
             position: {
               start: { line: 37, column: 1, offset: 906 },
-              end: { line: 45, column: 4, offset: 1041 }
+              end: { line: 46, column: 4, offset: 1040 }
             }
           },
           {
@@ -36075,30 +36117,30 @@ export default [
                 type: 'text',
                 value: 'Any promises in ',
                 position: {
-                  start: { line: 47, column: 1, offset: 1043 },
-                  end: { line: 47, column: 17, offset: 1059 }
+                  start: { line: 48, column: 1, offset: 1042 },
+                  end: { line: 48, column: 17, offset: 1058 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'arguments',
                 position: {
-                  start: { line: 47, column: 17, offset: 1059 },
-                  end: { line: 47, column: 28, offset: 1070 }
+                  start: { line: 48, column: 17, offset: 1058 },
+                  end: { line: 48, column: 28, offset: 1069 }
                 }
               },
               {
                 type: 'text',
                 value: ' are resolved for their values before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 47, column: 28, offset: 1070 },
-                  end: { line: 47, column: 117, offset: 1159 }
+                  start: { line: 48, column: 28, offset: 1069 },
+                  end: { line: 48, column: 117, offset: 1158 }
                 }
               }
             ],
             position: {
-              start: { line: 47, column: 1, offset: 1043 },
-              end: { line: 47, column: 117, offset: 1159 }
+              start: { line: 48, column: 1, offset: 1042 },
+              end: { line: 48, column: 117, offset: 1158 }
             }
           },
           {
@@ -36107,8 +36149,8 @@ export default [
             meta: '[playground]',
             value: "gte(Promise.resolve({ a: 1, b: 1 }), get('a'), get('b')).then(console.log)",
             position: {
-              start: { line: 49, column: 1, offset: 1161 },
-              end: { line: 51, column: 4, offset: 1266 }
+              start: { line: 50, column: 1, offset: 1160 },
+              end: { line: 52, column: 4, offset: 1265 }
             }
           },
           {
@@ -36118,14 +36160,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 53, column: 1, offset: 1268 },
-                  end: { line: 53, column: 10, offset: 1277 }
+                  start: { line: 54, column: 1, offset: 1267 },
+                  end: { line: 54, column: 10, offset: 1276 }
                 }
               }
             ],
             position: {
-              start: { line: 53, column: 1, offset: 1268 },
-              end: { line: 53, column: 10, offset: 1277 }
+              start: { line: 54, column: 1, offset: 1267 },
+              end: { line: 54, column: 10, offset: 1276 }
             }
           },
           {
@@ -36151,26 +36193,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 54, column: 5, offset: 1282 },
-                              end: { line: 54, column: 8, offset: 1285 }
+                              start: { line: 55, column: 5, offset: 1281 },
+                              end: { line: 55, column: 8, offset: 1284 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 54, column: 4, offset: 1281 },
-                          end: { line: 54, column: 20, offset: 1297 }
+                          start: { line: 55, column: 4, offset: 1280 },
+                          end: { line: 55, column: 20, offset: 1296 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 54, column: 4, offset: 1281 },
-                      end: { line: 54, column: 20, offset: 1297 }
+                      start: { line: 55, column: 4, offset: 1280 },
+                      end: { line: 55, column: 20, offset: 1296 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 54, column: 2, offset: 1279 },
-                  end: { line: 54, column: 20, offset: 1297 }
+                  start: { line: 55, column: 2, offset: 1278 },
+                  end: { line: 55, column: 20, offset: 1296 }
                 }
               },
               {
@@ -36190,26 +36232,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 55, column: 5, offset: 1302 },
-                              end: { line: 55, column: 7, offset: 1304 }
+                              start: { line: 56, column: 5, offset: 1301 },
+                              end: { line: 56, column: 7, offset: 1303 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1301 },
-                          end: { line: 55, column: 18, offset: 1315 }
+                          start: { line: 56, column: 4, offset: 1300 },
+                          end: { line: 56, column: 18, offset: 1314 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1301 },
-                      end: { line: 55, column: 18, offset: 1315 }
+                      start: { line: 56, column: 4, offset: 1300 },
+                      end: { line: 56, column: 18, offset: 1314 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1299 },
-                  end: { line: 55, column: 18, offset: 1315 }
+                  start: { line: 56, column: 2, offset: 1298 },
+                  end: { line: 56, column: 18, offset: 1314 }
                 }
               },
               {
@@ -36229,26 +36271,26 @@ export default [
                             type: 'text',
                             value: 'lt',
                             position: {
-                              start: { line: 56, column: 5, offset: 1320 },
-                              end: { line: 56, column: 7, offset: 1322 }
+                              start: { line: 57, column: 5, offset: 1319 },
+                              end: { line: 57, column: 7, offset: 1321 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 56, column: 4, offset: 1319 },
-                          end: { line: 56, column: 18, offset: 1333 }
+                          start: { line: 57, column: 4, offset: 1318 },
+                          end: { line: 57, column: 18, offset: 1332 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1319 },
-                      end: { line: 56, column: 18, offset: 1333 }
+                      start: { line: 57, column: 4, offset: 1318 },
+                      end: { line: 57, column: 18, offset: 1332 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1317 },
-                  end: { line: 56, column: 18, offset: 1333 }
+                  start: { line: 57, column: 2, offset: 1316 },
+                  end: { line: 57, column: 18, offset: 1332 }
                 }
               },
               {
@@ -36268,26 +36310,26 @@ export default [
                             type: 'text',
                             value: 'gt',
                             position: {
-                              start: { line: 57, column: 5, offset: 1338 },
-                              end: { line: 57, column: 7, offset: 1340 }
+                              start: { line: 58, column: 5, offset: 1337 },
+                              end: { line: 58, column: 7, offset: 1339 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 57, column: 4, offset: 1337 },
-                          end: { line: 57, column: 18, offset: 1351 }
+                          start: { line: 58, column: 4, offset: 1336 },
+                          end: { line: 58, column: 18, offset: 1350 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 57, column: 4, offset: 1337 },
-                      end: { line: 57, column: 18, offset: 1351 }
+                      start: { line: 58, column: 4, offset: 1336 },
+                      end: { line: 58, column: 18, offset: 1350 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 57, column: 2, offset: 1335 },
-                  end: { line: 57, column: 18, offset: 1351 }
+                  start: { line: 58, column: 2, offset: 1334 },
+                  end: { line: 58, column: 18, offset: 1350 }
                 }
               },
               {
@@ -36307,26 +36349,26 @@ export default [
                             type: 'text',
                             value: 'lte',
                             position: {
-                              start: { line: 58, column: 5, offset: 1356 },
-                              end: { line: 58, column: 8, offset: 1359 }
+                              start: { line: 59, column: 5, offset: 1355 },
+                              end: { line: 59, column: 8, offset: 1358 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 58, column: 4, offset: 1355 },
-                          end: { line: 58, column: 20, offset: 1371 }
+                          start: { line: 59, column: 4, offset: 1354 },
+                          end: { line: 59, column: 20, offset: 1370 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 58, column: 4, offset: 1355 },
-                      end: { line: 58, column: 20, offset: 1371 }
+                      start: { line: 59, column: 4, offset: 1354 },
+                      end: { line: 59, column: 20, offset: 1370 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 58, column: 2, offset: 1353 },
-                  end: { line: 58, column: 20, offset: 1371 }
+                  start: { line: 59, column: 2, offset: 1352 },
+                  end: { line: 59, column: 20, offset: 1370 }
                 }
               },
               {
@@ -36346,38 +36388,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 59, column: 5, offset: 1376 },
-                              end: { line: 59, column: 13, offset: 1384 }
+                              start: { line: 60, column: 5, offset: 1375 },
+                              end: { line: 60, column: 13, offset: 1383 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 59, column: 4, offset: 1375 },
-                          end: { line: 59, column: 30, offset: 1401 }
+                          start: { line: 60, column: 4, offset: 1374 },
+                          end: { line: 60, column: 30, offset: 1400 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 59, column: 4, offset: 1375 },
-                      end: { line: 59, column: 30, offset: 1401 }
+                      start: { line: 60, column: 4, offset: 1374 },
+                      end: { line: 60, column: 30, offset: 1400 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 59, column: 2, offset: 1373 },
-                  end: { line: 59, column: 30, offset: 1401 }
+                  start: { line: 60, column: 2, offset: 1372 },
+                  end: { line: 60, column: 30, offset: 1400 }
                 }
               }
             ],
             position: {
-              start: { line: 54, column: 2, offset: 1279 },
-              end: { line: 59, column: 30, offset: 1401 }
+              start: { line: 55, column: 2, offset: 1278 },
+              end: { line: 60, column: 30, offset: 1400 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 59, column: 30, offset: 1401 }
+          end: { line: 60, column: 30, offset: 1400 }
         }
       }
     },
@@ -36440,10 +36482,11 @@ export default [
       'const bool = lt(1)(2)\n' +
       'console.log(bool)\n' +
       '\n' +
-      'pipe({ value: 1 }, [\n' +
+      'pipe(\n' +
+      '  { value: 1 },\n' +
       "  lt(0, get('value')),\n" +
-      '  console.log,\n' +
-      '])\n' +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
@@ -36693,13 +36736,14 @@ export default [
             value: 'const bool = lt(1)(2)\n' +
               'console.log(bool)\n' +
               '\n' +
-              'pipe({ value: 1 }, [\n' +
+              'pipe(\n' +
+              '  { value: 1 },\n' +
               "  lt(0, get('value')),\n" +
-              '  console.log,\n' +
-              '])',
+              '  console.log\n' +
+              ')',
             position: {
               start: { line: 35, column: 1, offset: 852 },
-              end: { line: 43, column: 4, offset: 985 }
+              end: { line: 44, column: 4, offset: 984 }
             }
           },
           {
@@ -36709,30 +36753,30 @@ export default [
                 type: 'text',
                 value: 'Any promises in ',
                 position: {
-                  start: { line: 45, column: 1, offset: 987 },
-                  end: { line: 45, column: 17, offset: 1003 }
+                  start: { line: 46, column: 1, offset: 986 },
+                  end: { line: 46, column: 17, offset: 1002 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'arguments',
                 position: {
-                  start: { line: 45, column: 17, offset: 1003 },
-                  end: { line: 45, column: 28, offset: 1014 }
+                  start: { line: 46, column: 17, offset: 1002 },
+                  end: { line: 46, column: 28, offset: 1013 }
                 }
               },
               {
                 type: 'text',
                 value: ' are resolved for their values before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 45, column: 28, offset: 1014 },
-                  end: { line: 45, column: 117, offset: 1103 }
+                  start: { line: 46, column: 28, offset: 1013 },
+                  end: { line: 46, column: 117, offset: 1102 }
                 }
               }
             ],
             position: {
-              start: { line: 45, column: 1, offset: 987 },
-              end: { line: 45, column: 117, offset: 1103 }
+              start: { line: 46, column: 1, offset: 986 },
+              end: { line: 46, column: 117, offset: 1102 }
             }
           },
           {
@@ -36741,8 +36785,8 @@ export default [
             meta: '[playground]',
             value: "lt(Promise.resolve({ a: 1, b: 2 }), get('a'), get('b')).then(console.log)",
             position: {
-              start: { line: 47, column: 1, offset: 1105 },
-              end: { line: 49, column: 4, offset: 1209 }
+              start: { line: 48, column: 1, offset: 1104 },
+              end: { line: 50, column: 4, offset: 1208 }
             }
           },
           {
@@ -36752,14 +36796,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 51, column: 1, offset: 1211 },
-                  end: { line: 51, column: 10, offset: 1220 }
+                  start: { line: 52, column: 1, offset: 1210 },
+                  end: { line: 52, column: 10, offset: 1219 }
                 }
               }
             ],
             position: {
-              start: { line: 51, column: 1, offset: 1211 },
-              end: { line: 51, column: 10, offset: 1220 }
+              start: { line: 52, column: 1, offset: 1210 },
+              end: { line: 52, column: 10, offset: 1219 }
             }
           },
           {
@@ -36785,26 +36829,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 52, column: 5, offset: 1225 },
-                              end: { line: 52, column: 8, offset: 1228 }
+                              start: { line: 53, column: 5, offset: 1224 },
+                              end: { line: 53, column: 8, offset: 1227 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 52, column: 4, offset: 1224 },
-                          end: { line: 52, column: 20, offset: 1240 }
+                          start: { line: 53, column: 4, offset: 1223 },
+                          end: { line: 53, column: 20, offset: 1239 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 52, column: 4, offset: 1224 },
-                      end: { line: 52, column: 20, offset: 1240 }
+                      start: { line: 53, column: 4, offset: 1223 },
+                      end: { line: 53, column: 20, offset: 1239 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 52, column: 2, offset: 1222 },
-                  end: { line: 52, column: 20, offset: 1240 }
+                  start: { line: 53, column: 2, offset: 1221 },
+                  end: { line: 53, column: 20, offset: 1239 }
                 }
               },
               {
@@ -36824,26 +36868,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 53, column: 5, offset: 1245 },
-                              end: { line: 53, column: 7, offset: 1247 }
+                              start: { line: 54, column: 5, offset: 1244 },
+                              end: { line: 54, column: 7, offset: 1246 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 53, column: 4, offset: 1244 },
-                          end: { line: 53, column: 18, offset: 1258 }
+                          start: { line: 54, column: 4, offset: 1243 },
+                          end: { line: 54, column: 18, offset: 1257 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 53, column: 4, offset: 1244 },
-                      end: { line: 53, column: 18, offset: 1258 }
+                      start: { line: 54, column: 4, offset: 1243 },
+                      end: { line: 54, column: 18, offset: 1257 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 53, column: 2, offset: 1242 },
-                  end: { line: 53, column: 18, offset: 1258 }
+                  start: { line: 54, column: 2, offset: 1241 },
+                  end: { line: 54, column: 18, offset: 1257 }
                 }
               },
               {
@@ -36863,26 +36907,26 @@ export default [
                             type: 'text',
                             value: 'gt',
                             position: {
-                              start: { line: 54, column: 5, offset: 1263 },
-                              end: { line: 54, column: 7, offset: 1265 }
+                              start: { line: 55, column: 5, offset: 1262 },
+                              end: { line: 55, column: 7, offset: 1264 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 54, column: 4, offset: 1262 },
-                          end: { line: 54, column: 18, offset: 1276 }
+                          start: { line: 55, column: 4, offset: 1261 },
+                          end: { line: 55, column: 18, offset: 1275 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 54, column: 4, offset: 1262 },
-                      end: { line: 54, column: 18, offset: 1276 }
+                      start: { line: 55, column: 4, offset: 1261 },
+                      end: { line: 55, column: 18, offset: 1275 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 54, column: 2, offset: 1260 },
-                  end: { line: 54, column: 18, offset: 1276 }
+                  start: { line: 55, column: 2, offset: 1259 },
+                  end: { line: 55, column: 18, offset: 1275 }
                 }
               },
               {
@@ -36902,26 +36946,26 @@ export default [
                             type: 'text',
                             value: 'gte',
                             position: {
-                              start: { line: 55, column: 5, offset: 1281 },
-                              end: { line: 55, column: 8, offset: 1284 }
+                              start: { line: 56, column: 5, offset: 1280 },
+                              end: { line: 56, column: 8, offset: 1283 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1280 },
-                          end: { line: 55, column: 20, offset: 1296 }
+                          start: { line: 56, column: 4, offset: 1279 },
+                          end: { line: 56, column: 20, offset: 1295 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1280 },
-                      end: { line: 55, column: 20, offset: 1296 }
+                      start: { line: 56, column: 4, offset: 1279 },
+                      end: { line: 56, column: 20, offset: 1295 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1278 },
-                  end: { line: 55, column: 20, offset: 1296 }
+                  start: { line: 56, column: 2, offset: 1277 },
+                  end: { line: 56, column: 20, offset: 1295 }
                 }
               },
               {
@@ -36941,26 +36985,26 @@ export default [
                             type: 'text',
                             value: 'lte',
                             position: {
-                              start: { line: 56, column: 5, offset: 1301 },
-                              end: { line: 56, column: 8, offset: 1304 }
+                              start: { line: 57, column: 5, offset: 1300 },
+                              end: { line: 57, column: 8, offset: 1303 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 56, column: 4, offset: 1300 },
-                          end: { line: 56, column: 20, offset: 1316 }
+                          start: { line: 57, column: 4, offset: 1299 },
+                          end: { line: 57, column: 20, offset: 1315 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1300 },
-                      end: { line: 56, column: 20, offset: 1316 }
+                      start: { line: 57, column: 4, offset: 1299 },
+                      end: { line: 57, column: 20, offset: 1315 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1298 },
-                  end: { line: 56, column: 20, offset: 1316 }
+                  start: { line: 57, column: 2, offset: 1297 },
+                  end: { line: 57, column: 20, offset: 1315 }
                 }
               },
               {
@@ -36980,38 +37024,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 57, column: 5, offset: 1321 },
-                              end: { line: 57, column: 13, offset: 1329 }
+                              start: { line: 58, column: 5, offset: 1320 },
+                              end: { line: 58, column: 13, offset: 1328 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 57, column: 4, offset: 1320 },
-                          end: { line: 57, column: 30, offset: 1346 }
+                          start: { line: 58, column: 4, offset: 1319 },
+                          end: { line: 58, column: 30, offset: 1345 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 57, column: 4, offset: 1320 },
-                      end: { line: 57, column: 30, offset: 1346 }
+                      start: { line: 58, column: 4, offset: 1319 },
+                      end: { line: 58, column: 30, offset: 1345 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 57, column: 2, offset: 1318 },
-                  end: { line: 57, column: 30, offset: 1346 }
+                  start: { line: 58, column: 2, offset: 1317 },
+                  end: { line: 58, column: 30, offset: 1345 }
                 }
               }
             ],
             position: {
-              start: { line: 52, column: 2, offset: 1222 },
-              end: { line: 57, column: 30, offset: 1346 }
+              start: { line: 53, column: 2, offset: 1221 },
+              end: { line: 58, column: 30, offset: 1345 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 57, column: 30, offset: 1346 }
+          end: { line: 58, column: 30, offset: 1345 }
         }
       }
     },
@@ -37070,10 +37114,11 @@ export default [
       'const bool = lte(0)(1)\n' +
       'console.log(bool)\n' +
       '\n' +
-      'pipe({ value: 1 }, [\n' +
+      'pipe(\n' +
+      '  { value: 1 },\n' +
       "  lte(1, get('value')),\n" +
-      '  console.log,\n' +
-      '])\n' +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
@@ -37323,13 +37368,14 @@ export default [
             value: 'const bool = lte(0)(1)\n' +
               'console.log(bool)\n' +
               '\n' +
-              'pipe({ value: 1 }, [\n' +
+              'pipe(\n' +
+              '  { value: 1 },\n' +
               "  lte(1, get('value')),\n" +
-              '  console.log,\n' +
-              '])',
+              '  console.log\n' +
+              ')',
             position: {
               start: { line: 35, column: 1, offset: 949 },
-              end: { line: 43, column: 4, offset: 1084 }
+              end: { line: 44, column: 4, offset: 1083 }
             }
           },
           {
@@ -37339,30 +37385,30 @@ export default [
                 type: 'text',
                 value: 'Any promises in ',
                 position: {
-                  start: { line: 45, column: 1, offset: 1086 },
-                  end: { line: 45, column: 17, offset: 1102 }
+                  start: { line: 46, column: 1, offset: 1085 },
+                  end: { line: 46, column: 17, offset: 1101 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'arguments',
                 position: {
-                  start: { line: 45, column: 17, offset: 1102 },
-                  end: { line: 45, column: 28, offset: 1113 }
+                  start: { line: 46, column: 17, offset: 1101 },
+                  end: { line: 46, column: 28, offset: 1112 }
                 }
               },
               {
                 type: 'text',
                 value: ' are resolved for their values before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 45, column: 28, offset: 1113 },
-                  end: { line: 45, column: 117, offset: 1202 }
+                  start: { line: 46, column: 28, offset: 1112 },
+                  end: { line: 46, column: 117, offset: 1201 }
                 }
               }
             ],
             position: {
-              start: { line: 45, column: 1, offset: 1086 },
-              end: { line: 45, column: 117, offset: 1202 }
+              start: { line: 46, column: 1, offset: 1085 },
+              end: { line: 46, column: 117, offset: 1201 }
             }
           },
           {
@@ -37371,8 +37417,8 @@ export default [
             meta: '[playground]',
             value: "lte(Promise.resolve({ a: 1, b: 1 }), get('a'), get('b')).then(console.log)",
             position: {
-              start: { line: 47, column: 1, offset: 1204 },
-              end: { line: 49, column: 4, offset: 1309 }
+              start: { line: 48, column: 1, offset: 1203 },
+              end: { line: 50, column: 4, offset: 1308 }
             }
           },
           {
@@ -37382,14 +37428,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 51, column: 1, offset: 1311 },
-                  end: { line: 51, column: 10, offset: 1320 }
+                  start: { line: 52, column: 1, offset: 1310 },
+                  end: { line: 52, column: 10, offset: 1319 }
                 }
               }
             ],
             position: {
-              start: { line: 51, column: 1, offset: 1311 },
-              end: { line: 51, column: 10, offset: 1320 }
+              start: { line: 52, column: 1, offset: 1310 },
+              end: { line: 52, column: 10, offset: 1319 }
             }
           },
           {
@@ -37415,26 +37461,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 52, column: 5, offset: 1325 },
-                              end: { line: 52, column: 8, offset: 1328 }
+                              start: { line: 53, column: 5, offset: 1324 },
+                              end: { line: 53, column: 8, offset: 1327 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 52, column: 4, offset: 1324 },
-                          end: { line: 52, column: 20, offset: 1340 }
+                          start: { line: 53, column: 4, offset: 1323 },
+                          end: { line: 53, column: 20, offset: 1339 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 52, column: 4, offset: 1324 },
-                      end: { line: 52, column: 20, offset: 1340 }
+                      start: { line: 53, column: 4, offset: 1323 },
+                      end: { line: 53, column: 20, offset: 1339 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 52, column: 2, offset: 1322 },
-                  end: { line: 52, column: 20, offset: 1340 }
+                  start: { line: 53, column: 2, offset: 1321 },
+                  end: { line: 53, column: 20, offset: 1339 }
                 }
               },
               {
@@ -37454,26 +37500,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 53, column: 5, offset: 1345 },
-                              end: { line: 53, column: 7, offset: 1347 }
+                              start: { line: 54, column: 5, offset: 1344 },
+                              end: { line: 54, column: 7, offset: 1346 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 53, column: 4, offset: 1344 },
-                          end: { line: 53, column: 18, offset: 1358 }
+                          start: { line: 54, column: 4, offset: 1343 },
+                          end: { line: 54, column: 18, offset: 1357 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 53, column: 4, offset: 1344 },
-                      end: { line: 53, column: 18, offset: 1358 }
+                      start: { line: 54, column: 4, offset: 1343 },
+                      end: { line: 54, column: 18, offset: 1357 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 53, column: 2, offset: 1342 },
-                  end: { line: 53, column: 18, offset: 1358 }
+                  start: { line: 54, column: 2, offset: 1341 },
+                  end: { line: 54, column: 18, offset: 1357 }
                 }
               },
               {
@@ -37493,26 +37539,26 @@ export default [
                             type: 'text',
                             value: 'lt',
                             position: {
-                              start: { line: 54, column: 5, offset: 1363 },
-                              end: { line: 54, column: 7, offset: 1365 }
+                              start: { line: 55, column: 5, offset: 1362 },
+                              end: { line: 55, column: 7, offset: 1364 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 54, column: 4, offset: 1362 },
-                          end: { line: 54, column: 18, offset: 1376 }
+                          start: { line: 55, column: 4, offset: 1361 },
+                          end: { line: 55, column: 18, offset: 1375 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 54, column: 4, offset: 1362 },
-                      end: { line: 54, column: 18, offset: 1376 }
+                      start: { line: 55, column: 4, offset: 1361 },
+                      end: { line: 55, column: 18, offset: 1375 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 54, column: 2, offset: 1360 },
-                  end: { line: 54, column: 18, offset: 1376 }
+                  start: { line: 55, column: 2, offset: 1359 },
+                  end: { line: 55, column: 18, offset: 1375 }
                 }
               },
               {
@@ -37532,26 +37578,26 @@ export default [
                             type: 'text',
                             value: 'gt',
                             position: {
-                              start: { line: 55, column: 5, offset: 1381 },
-                              end: { line: 55, column: 7, offset: 1383 }
+                              start: { line: 56, column: 5, offset: 1380 },
+                              end: { line: 56, column: 7, offset: 1382 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1380 },
-                          end: { line: 55, column: 18, offset: 1394 }
+                          start: { line: 56, column: 4, offset: 1379 },
+                          end: { line: 56, column: 18, offset: 1393 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1380 },
-                      end: { line: 55, column: 18, offset: 1394 }
+                      start: { line: 56, column: 4, offset: 1379 },
+                      end: { line: 56, column: 18, offset: 1393 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1378 },
-                  end: { line: 55, column: 18, offset: 1394 }
+                  start: { line: 56, column: 2, offset: 1377 },
+                  end: { line: 56, column: 18, offset: 1393 }
                 }
               },
               {
@@ -37571,26 +37617,26 @@ export default [
                             type: 'text',
                             value: 'gte',
                             position: {
-                              start: { line: 56, column: 5, offset: 1399 },
-                              end: { line: 56, column: 8, offset: 1402 }
+                              start: { line: 57, column: 5, offset: 1398 },
+                              end: { line: 57, column: 8, offset: 1401 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 56, column: 4, offset: 1398 },
-                          end: { line: 56, column: 20, offset: 1414 }
+                          start: { line: 57, column: 4, offset: 1397 },
+                          end: { line: 57, column: 20, offset: 1413 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1398 },
-                      end: { line: 56, column: 20, offset: 1414 }
+                      start: { line: 57, column: 4, offset: 1397 },
+                      end: { line: 57, column: 20, offset: 1413 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1396 },
-                  end: { line: 56, column: 20, offset: 1414 }
+                  start: { line: 57, column: 2, offset: 1395 },
+                  end: { line: 57, column: 20, offset: 1413 }
                 }
               },
               {
@@ -37610,38 +37656,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 57, column: 5, offset: 1419 },
-                              end: { line: 57, column: 13, offset: 1427 }
+                              start: { line: 58, column: 5, offset: 1418 },
+                              end: { line: 58, column: 13, offset: 1426 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 57, column: 4, offset: 1418 },
-                          end: { line: 57, column: 30, offset: 1444 }
+                          start: { line: 58, column: 4, offset: 1417 },
+                          end: { line: 58, column: 30, offset: 1443 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 57, column: 4, offset: 1418 },
-                      end: { line: 57, column: 30, offset: 1444 }
+                      start: { line: 58, column: 4, offset: 1417 },
+                      end: { line: 58, column: 30, offset: 1443 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 57, column: 2, offset: 1416 },
-                  end: { line: 57, column: 30, offset: 1444 }
+                  start: { line: 58, column: 2, offset: 1415 },
+                  end: { line: 58, column: 30, offset: 1443 }
                 }
               }
             ],
             position: {
-              start: { line: 52, column: 2, offset: 1322 },
-              end: { line: 57, column: 30, offset: 1444 }
+              start: { line: 53, column: 2, offset: 1321 },
+              end: { line: 58, column: 30, offset: 1443 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 57, column: 30, offset: 1444 }
+          end: { line: 58, column: 30, offset: 1443 }
         }
       }
     },
@@ -50464,7 +50510,7 @@ export default [
       '```javascript [playground]\n' +
       "const argumentObject = { _id: '1', name: 'John' }\n" +
       '\n' +
-      "const newObject = omit(argumentObject, ['_id'])\n" +
+      "const newObject = omit(argumentObject, '_id')\n" +
       '\n' +
       'console.log(newObject)\n' +
       '```\n' +
@@ -50476,7 +50522,7 @@ export default [
       " * an array of keys or indices - `['a', 0, 'value']`\n" +
       '\n' +
       '```javascript [playground]\n' +
-      "const omittedABD = omit(['a.b.d'])({\n" +
+      "const omittedABD = omit('a.b.d')({\n" +
       '  a: {\n' +
       '    b: {\n' +
       "      c: 'hello',\n" +
@@ -50491,17 +50537,18 @@ export default [
       '`omit` supports a lazy interface for composability.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'pipe({ a: 1, b: 2, c: 3 }, [\n' +
+      'pipe(\n' +
+      '  { a: 1, b: 2, c: 3 },\n' +
       '  map(number => number ** 2),\n' +
-      "  omit(['a', 'b']),\n" +
-      '  console.log,\n' +
-      '])\n' +
+      "  omit('a', 'b'),\n" +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
-      'The keys of the constructed object may be provided to `omit` as arguments. The object is immediately constructed if the argument object is provided along with the keys.\n' +
+      'The keys of the constructed object may be provided to `omit` as an array.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "const objectA = omit({ a: 1, b: 2, c: 3 }, 'b', 'c')\n" +
+      "const objectA = omit({ a: 1, b: 2, c: 3 }, ['b', 'c'])\n" +
       'console.log(objectA)\n' +
       '```\n' +
       '\n' +
@@ -50516,7 +50563,7 @@ export default [
       'If the argument object is a promise, it is resolved for its value before further execution for the immediate interface only.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "omit(Promise.resolve({ a: 1, b: 2, c: 3 }), ['a', 'b']).then(console.log)\n" +
+      "omit(Promise.resolve({ a: 1, b: 2, c: 3 }), 'a', 'b').then(console.log)\n" +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -50602,12 +50649,12 @@ export default [
             meta: '[playground]',
             value: "const argumentObject = { _id: '1', name: 'John' }\n" +
               '\n' +
-              "const newObject = omit(argumentObject, ['_id'])\n" +
+              "const newObject = omit(argumentObject, '_id')\n" +
               '\n' +
               'console.log(newObject)',
             position: {
               start: { line: 3, column: 1, offset: 109 },
-              end: { line: 9, column: 4, offset: 262 }
+              end: { line: 9, column: 4, offset: 260 }
             }
           },
           {
@@ -50617,22 +50664,22 @@ export default [
                 type: 'inlineCode',
                 value: 'omit',
                 position: {
-                  start: { line: 11, column: 1, offset: 264 },
-                  end: { line: 11, column: 7, offset: 270 }
+                  start: { line: 11, column: 1, offset: 262 },
+                  end: { line: 11, column: 7, offset: 268 }
                 }
               },
               {
                 type: 'text',
                 value: ' supports three types of path patterns for nested property access',
                 position: {
-                  start: { line: 11, column: 7, offset: 270 },
-                  end: { line: 11, column: 72, offset: 335 }
+                  start: { line: 11, column: 7, offset: 268 },
+                  end: { line: 11, column: 72, offset: 333 }
                 }
               }
             ],
             position: {
-              start: { line: 11, column: 1, offset: 264 },
-              end: { line: 11, column: 72, offset: 335 }
+              start: { line: 11, column: 1, offset: 262 },
+              end: { line: 11, column: 72, offset: 333 }
             }
           },
           {
@@ -50653,28 +50700,28 @@ export default [
                         type: 'text',
                         value: 'dot delimited - ',
                         position: {
-                          start: { line: 13, column: 4, offset: 340 },
-                          end: { line: 13, column: 20, offset: 356 }
+                          start: { line: 13, column: 4, offset: 338 },
+                          end: { line: 13, column: 20, offset: 354 }
                         }
                       },
                       {
                         type: 'inlineCode',
                         value: "'a.b.c'",
                         position: {
-                          start: { line: 13, column: 20, offset: 356 },
-                          end: { line: 13, column: 29, offset: 365 }
+                          start: { line: 13, column: 20, offset: 354 },
+                          end: { line: 13, column: 29, offset: 363 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 13, column: 4, offset: 340 },
-                      end: { line: 13, column: 29, offset: 365 }
+                      start: { line: 13, column: 4, offset: 338 },
+                      end: { line: 13, column: 29, offset: 363 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 13, column: 2, offset: 338 },
-                  end: { line: 13, column: 29, offset: 365 }
+                  start: { line: 13, column: 2, offset: 336 },
+                  end: { line: 13, column: 29, offset: 363 }
                 }
               },
               {
@@ -50689,28 +50736,28 @@ export default [
                         type: 'text',
                         value: 'bracket notation - ',
                         position: {
-                          start: { line: 14, column: 4, offset: 369 },
-                          end: { line: 14, column: 23, offset: 388 }
+                          start: { line: 14, column: 4, offset: 367 },
+                          end: { line: 14, column: 23, offset: 386 }
                         }
                       },
                       {
                         type: 'inlineCode',
                         value: "'a[0].value'",
                         position: {
-                          start: { line: 14, column: 23, offset: 388 },
-                          end: { line: 14, column: 37, offset: 402 }
+                          start: { line: 14, column: 23, offset: 386 },
+                          end: { line: 14, column: 37, offset: 400 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 14, column: 4, offset: 369 },
-                      end: { line: 14, column: 37, offset: 402 }
+                      start: { line: 14, column: 4, offset: 367 },
+                      end: { line: 14, column: 37, offset: 400 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 14, column: 2, offset: 367 },
-                  end: { line: 14, column: 37, offset: 402 }
+                  start: { line: 14, column: 2, offset: 365 },
+                  end: { line: 14, column: 37, offset: 400 }
                 }
               },
               {
@@ -50725,41 +50772,41 @@ export default [
                         type: 'text',
                         value: 'an array of keys or indices - ',
                         position: {
-                          start: { line: 15, column: 4, offset: 406 },
-                          end: { line: 15, column: 34, offset: 436 }
+                          start: { line: 15, column: 4, offset: 404 },
+                          end: { line: 15, column: 34, offset: 434 }
                         }
                       },
                       {
                         type: 'inlineCode',
                         value: "['a', 0, 'value']",
                         position: {
-                          start: { line: 15, column: 34, offset: 436 },
-                          end: { line: 15, column: 53, offset: 455 }
+                          start: { line: 15, column: 34, offset: 434 },
+                          end: { line: 15, column: 53, offset: 453 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 15, column: 4, offset: 406 },
-                      end: { line: 15, column: 53, offset: 455 }
+                      start: { line: 15, column: 4, offset: 404 },
+                      end: { line: 15, column: 53, offset: 453 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 15, column: 2, offset: 404 },
-                  end: { line: 15, column: 53, offset: 455 }
+                  start: { line: 15, column: 2, offset: 402 },
+                  end: { line: 15, column: 53, offset: 453 }
                 }
               }
             ],
             position: {
-              start: { line: 13, column: 2, offset: 338 },
-              end: { line: 15, column: 53, offset: 455 }
+              start: { line: 13, column: 2, offset: 336 },
+              end: { line: 15, column: 53, offset: 453 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "const omittedABD = omit(['a.b.d'])({\n" +
+            value: "const omittedABD = omit('a.b.d')({\n" +
               '  a: {\n' +
               '    b: {\n' +
               "      c: 'hello',\n" +
@@ -50770,8 +50817,8 @@ export default [
               '\n' +
               'console.log(omittedABD)',
             position: {
-              start: { line: 17, column: 1, offset: 457 },
-              end: { line: 28, column: 4, offset: 618 }
+              start: { line: 17, column: 1, offset: 455 },
+              end: { line: 28, column: 4, offset: 614 }
             }
           },
           {
@@ -50781,36 +50828,37 @@ export default [
                 type: 'inlineCode',
                 value: 'omit',
                 position: {
-                  start: { line: 30, column: 1, offset: 620 },
-                  end: { line: 30, column: 7, offset: 626 }
+                  start: { line: 30, column: 1, offset: 616 },
+                  end: { line: 30, column: 7, offset: 622 }
                 }
               },
               {
                 type: 'text',
                 value: ' supports a lazy interface for composability.',
                 position: {
-                  start: { line: 30, column: 7, offset: 626 },
-                  end: { line: 30, column: 52, offset: 671 }
+                  start: { line: 30, column: 7, offset: 622 },
+                  end: { line: 30, column: 52, offset: 667 }
                 }
               }
             ],
             position: {
-              start: { line: 30, column: 1, offset: 620 },
-              end: { line: 30, column: 52, offset: 671 }
+              start: { line: 30, column: 1, offset: 616 },
+              end: { line: 30, column: 52, offset: 667 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'pipe({ a: 1, b: 2, c: 3 }, [\n' +
+            value: 'pipe(\n' +
+              '  { a: 1, b: 2, c: 3 },\n' +
               '  map(number => number ** 2),\n' +
-              "  omit(['a', 'b']),\n" +
-              '  console.log,\n' +
-              '])',
+              "  omit('a', 'b'),\n" +
+              '  console.log\n' +
+              ')',
             position: {
-              start: { line: 32, column: 1, offset: 673 },
-              end: { line: 38, column: 4, offset: 800 }
+              start: { line: 32, column: 1, offset: 669 },
+              end: { line: 39, column: 4, offset: 793 }
             }
           },
           {
@@ -50820,41 +50868,41 @@ export default [
                 type: 'text',
                 value: 'The keys of the constructed object may be provided to ',
                 position: {
-                  start: { line: 40, column: 1, offset: 802 },
-                  end: { line: 40, column: 55, offset: 856 }
+                  start: { line: 41, column: 1, offset: 795 },
+                  end: { line: 41, column: 55, offset: 849 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'omit',
                 position: {
-                  start: { line: 40, column: 55, offset: 856 },
-                  end: { line: 40, column: 61, offset: 862 }
+                  start: { line: 41, column: 55, offset: 849 },
+                  end: { line: 41, column: 61, offset: 855 }
                 }
               },
               {
                 type: 'text',
-                value: ' as arguments. The object is immediately constructed if the argument object is provided along with the keys.',
+                value: ' as an array.',
                 position: {
-                  start: { line: 40, column: 61, offset: 862 },
-                  end: { line: 40, column: 169, offset: 970 }
+                  start: { line: 41, column: 61, offset: 855 },
+                  end: { line: 41, column: 74, offset: 868 }
                 }
               }
             ],
             position: {
-              start: { line: 40, column: 1, offset: 802 },
-              end: { line: 40, column: 169, offset: 970 }
+              start: { line: 41, column: 1, offset: 795 },
+              end: { line: 41, column: 74, offset: 868 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "const objectA = omit({ a: 1, b: 2, c: 3 }, 'b', 'c')\n" +
+            value: "const objectA = omit({ a: 1, b: 2, c: 3 }, ['b', 'c'])\n" +
               'console.log(objectA)',
             position: {
-              start: { line: 42, column: 1, offset: 972 },
-              end: { line: 45, column: 4, offset: 1076 }
+              start: { line: 43, column: 1, offset: 870 },
+              end: { line: 46, column: 4, offset: 976 }
             }
           },
           {
@@ -50864,14 +50912,14 @@ export default [
                 type: 'text',
                 value: 'The object is constructed on a later call if the argument object is not immediately provided.',
                 position: {
-                  start: { line: 47, column: 1, offset: 1078 },
-                  end: { line: 47, column: 94, offset: 1171 }
+                  start: { line: 48, column: 1, offset: 978 },
+                  end: { line: 48, column: 94, offset: 1071 }
                 }
               }
             ],
             position: {
-              start: { line: 47, column: 1, offset: 1078 },
-              end: { line: 47, column: 94, offset: 1171 }
+              start: { line: 48, column: 1, offset: 978 },
+              end: { line: 48, column: 94, offset: 1071 }
             }
           },
           {
@@ -50882,8 +50930,8 @@ export default [
               'const objectA = omitBC({ a: 1, b: 2, c: 3 })\n' +
               'console.log(objectA)',
             position: {
-              start: { line: 49, column: 1, offset: 1173 },
-              end: { line: 53, column: 4, offset: 1299 }
+              start: { line: 50, column: 1, offset: 1073 },
+              end: { line: 54, column: 4, offset: 1199 }
             }
           },
           {
@@ -50893,24 +50941,24 @@ export default [
                 type: 'text',
                 value: 'If the argument object is a promise, it is resolved for its value before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 55, column: 1, offset: 1301 },
-                  end: { line: 55, column: 125, offset: 1425 }
+                  start: { line: 56, column: 1, offset: 1201 },
+                  end: { line: 56, column: 125, offset: 1325 }
                 }
               }
             ],
             position: {
-              start: { line: 55, column: 1, offset: 1301 },
-              end: { line: 55, column: 125, offset: 1425 }
+              start: { line: 56, column: 1, offset: 1201 },
+              end: { line: 56, column: 125, offset: 1325 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "omit(Promise.resolve({ a: 1, b: 2, c: 3 }), ['a', 'b']).then(console.log)",
+            value: "omit(Promise.resolve({ a: 1, b: 2, c: 3 }), 'a', 'b').then(console.log)",
             position: {
-              start: { line: 57, column: 1, offset: 1427 },
-              end: { line: 59, column: 4, offset: 1531 }
+              start: { line: 58, column: 1, offset: 1327 },
+              end: { line: 60, column: 4, offset: 1429 }
             }
           },
           {
@@ -50920,14 +50968,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 61, column: 1, offset: 1533 },
-                  end: { line: 61, column: 10, offset: 1542 }
+                  start: { line: 62, column: 1, offset: 1431 },
+                  end: { line: 62, column: 10, offset: 1440 }
                 }
               }
             ],
             position: {
-              start: { line: 61, column: 1, offset: 1533 },
-              end: { line: 61, column: 10, offset: 1542 }
+              start: { line: 62, column: 1, offset: 1431 },
+              end: { line: 62, column: 10, offset: 1440 }
             }
           },
           {
@@ -50953,26 +51001,26 @@ export default [
                             type: 'text',
                             value: 'pipe',
                             position: {
-                              start: { line: 62, column: 5, offset: 1547 },
-                              end: { line: 62, column: 9, offset: 1551 }
+                              start: { line: 63, column: 5, offset: 1445 },
+                              end: { line: 63, column: 9, offset: 1449 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 62, column: 4, offset: 1546 },
-                          end: { line: 62, column: 22, offset: 1564 }
+                          start: { line: 63, column: 4, offset: 1444 },
+                          end: { line: 63, column: 22, offset: 1462 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 62, column: 4, offset: 1546 },
-                      end: { line: 62, column: 22, offset: 1564 }
+                      start: { line: 63, column: 4, offset: 1444 },
+                      end: { line: 63, column: 22, offset: 1462 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 62, column: 2, offset: 1544 },
-                  end: { line: 62, column: 22, offset: 1564 }
+                  start: { line: 63, column: 2, offset: 1442 },
+                  end: { line: 63, column: 22, offset: 1462 }
                 }
               },
               {
@@ -50992,26 +51040,26 @@ export default [
                             type: 'text',
                             value: 'all',
                             position: {
-                              start: { line: 63, column: 5, offset: 1569 },
-                              end: { line: 63, column: 8, offset: 1572 }
+                              start: { line: 64, column: 5, offset: 1467 },
+                              end: { line: 64, column: 8, offset: 1470 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 63, column: 4, offset: 1568 },
-                          end: { line: 63, column: 20, offset: 1584 }
+                          start: { line: 64, column: 4, offset: 1466 },
+                          end: { line: 64, column: 20, offset: 1482 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 63, column: 4, offset: 1568 },
-                      end: { line: 63, column: 20, offset: 1584 }
+                      start: { line: 64, column: 4, offset: 1466 },
+                      end: { line: 64, column: 20, offset: 1482 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 63, column: 2, offset: 1566 },
-                  end: { line: 63, column: 20, offset: 1584 }
+                  start: { line: 64, column: 2, offset: 1464 },
+                  end: { line: 64, column: 20, offset: 1482 }
                 }
               },
               {
@@ -51031,26 +51079,26 @@ export default [
                             type: 'text',
                             value: 'assign',
                             position: {
-                              start: { line: 64, column: 5, offset: 1589 },
-                              end: { line: 64, column: 11, offset: 1595 }
+                              start: { line: 65, column: 5, offset: 1487 },
+                              end: { line: 65, column: 11, offset: 1493 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 64, column: 4, offset: 1588 },
-                          end: { line: 64, column: 26, offset: 1610 }
+                          start: { line: 65, column: 4, offset: 1486 },
+                          end: { line: 65, column: 26, offset: 1508 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 64, column: 4, offset: 1588 },
-                      end: { line: 64, column: 26, offset: 1610 }
+                      start: { line: 65, column: 4, offset: 1486 },
+                      end: { line: 65, column: 26, offset: 1508 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 64, column: 2, offset: 1586 },
-                  end: { line: 64, column: 26, offset: 1610 }
+                  start: { line: 65, column: 2, offset: 1484 },
+                  end: { line: 65, column: 26, offset: 1508 }
                 }
               },
               {
@@ -51070,26 +51118,26 @@ export default [
                             type: 'text',
                             value: 'get',
                             position: {
-                              start: { line: 65, column: 5, offset: 1615 },
-                              end: { line: 65, column: 8, offset: 1618 }
+                              start: { line: 66, column: 5, offset: 1513 },
+                              end: { line: 66, column: 8, offset: 1516 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 65, column: 4, offset: 1614 },
-                          end: { line: 65, column: 20, offset: 1630 }
+                          start: { line: 66, column: 4, offset: 1512 },
+                          end: { line: 66, column: 20, offset: 1528 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 65, column: 4, offset: 1614 },
-                      end: { line: 65, column: 20, offset: 1630 }
+                      start: { line: 66, column: 4, offset: 1512 },
+                      end: { line: 66, column: 20, offset: 1528 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 65, column: 2, offset: 1612 },
-                  end: { line: 65, column: 20, offset: 1630 }
+                  start: { line: 66, column: 2, offset: 1510 },
+                  end: { line: 66, column: 20, offset: 1528 }
                 }
               },
               {
@@ -51109,26 +51157,26 @@ export default [
                             type: 'text',
                             value: 'set',
                             position: {
-                              start: { line: 66, column: 5, offset: 1635 },
-                              end: { line: 66, column: 8, offset: 1638 }
+                              start: { line: 67, column: 5, offset: 1533 },
+                              end: { line: 67, column: 8, offset: 1536 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 66, column: 4, offset: 1634 },
-                          end: { line: 66, column: 20, offset: 1650 }
+                          start: { line: 67, column: 4, offset: 1532 },
+                          end: { line: 67, column: 20, offset: 1548 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 66, column: 4, offset: 1634 },
-                      end: { line: 66, column: 20, offset: 1650 }
+                      start: { line: 67, column: 4, offset: 1532 },
+                      end: { line: 67, column: 20, offset: 1548 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 66, column: 2, offset: 1632 },
-                  end: { line: 66, column: 20, offset: 1650 }
+                  start: { line: 67, column: 2, offset: 1530 },
+                  end: { line: 67, column: 20, offset: 1548 }
                 }
               },
               {
@@ -51148,26 +51196,26 @@ export default [
                             type: 'text',
                             value: 'pick',
                             position: {
-                              start: { line: 67, column: 5, offset: 1655 },
-                              end: { line: 67, column: 9, offset: 1659 }
+                              start: { line: 68, column: 5, offset: 1553 },
+                              end: { line: 68, column: 9, offset: 1557 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 67, column: 4, offset: 1654 },
-                          end: { line: 67, column: 22, offset: 1672 }
+                          start: { line: 68, column: 4, offset: 1552 },
+                          end: { line: 68, column: 22, offset: 1570 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 67, column: 4, offset: 1654 },
-                      end: { line: 67, column: 22, offset: 1672 }
+                      start: { line: 68, column: 4, offset: 1552 },
+                      end: { line: 68, column: 22, offset: 1570 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 67, column: 2, offset: 1652 },
-                  end: { line: 67, column: 22, offset: 1672 }
+                  start: { line: 68, column: 2, offset: 1550 },
+                  end: { line: 68, column: 22, offset: 1570 }
                 }
               },
               {
@@ -51187,38 +51235,38 @@ export default [
                             type: 'text',
                             value: 'forEach',
                             position: {
-                              start: { line: 68, column: 5, offset: 1677 },
-                              end: { line: 68, column: 12, offset: 1684 }
+                              start: { line: 69, column: 5, offset: 1575 },
+                              end: { line: 69, column: 12, offset: 1582 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 68, column: 4, offset: 1676 },
-                          end: { line: 68, column: 28, offset: 1700 }
+                          start: { line: 69, column: 4, offset: 1574 },
+                          end: { line: 69, column: 28, offset: 1598 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 68, column: 4, offset: 1676 },
-                      end: { line: 68, column: 28, offset: 1700 }
+                      start: { line: 69, column: 4, offset: 1574 },
+                      end: { line: 69, column: 28, offset: 1598 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 68, column: 2, offset: 1674 },
-                  end: { line: 68, column: 28, offset: 1700 }
+                  start: { line: 69, column: 2, offset: 1572 },
+                  end: { line: 69, column: 28, offset: 1598 }
                 }
               }
             ],
             position: {
-              start: { line: 62, column: 2, offset: 1544 },
-              end: { line: 68, column: 28, offset: 1700 }
+              start: { line: 63, column: 2, offset: 1442 },
+              end: { line: 69, column: 28, offset: 1598 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 68, column: 28, offset: 1700 }
+          end: { line: 69, column: 28, offset: 1598 }
         }
       }
     },
@@ -51349,14 +51397,15 @@ export default [
       'or(...arguments, predicatesOrValues Array<Predicate|Promise|boolean|any>) -> booleanResult Promise|boolean\n' +
       'or(argument, ...predicatesOrValues Arguments<Predicate|Promise|boolean|any>) -> booleanResult Promise|boolean\n' +
       'or(predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean\n' +
+      'or(...predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean\n' +
       '```',
     description: 'Logical operator. Tests an array of predicate functions, promises, or values, returning true if any predicate tests true or any value is truthy.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'const isOddOrGreaterThan3 = or([\n' +
+      'const isOddOrGreaterThan3 = or(\n' +
       '  n => n % 2 == 1,\n' +
-      '  n => n > 3,\n' +
-      '])\n' +
+      '  n => n > 3\n' +
+      ')\n' +
       '\n' +
       'console.log(isOddOrGreaterThan3(2))\n' +
       'console.log(isOddOrGreaterThan3(3))\n' +
@@ -51370,12 +51419,11 @@ export default [
       'const isNegative = number => number < 0\n' +
       'const asyncIsGreaterThan3 = async number => number > 3\n' +
       '\n' +
-      'const aggregatePredicate = or([\n' +
-      '  false,\n' +
+      'const aggregatePredicate = or(\n' +
       '  isOdd,\n' +
       '  isNegative,\n' +
       '  asyncIsGreaterThan3,\n' +
-      '])\n' +
+      ')\n' +
       '\n' +
       'const booleanResult = await aggregatePredicate(2)\n' +
       '\n' +
@@ -51389,34 +51437,51 @@ export default [
       'const oneIsGreaterThanTwo = 1 > 2\n' +
       'const threeIsNotEqualToThree = 3 !== 3\n' +
       '\n' +
-      'const booleanResult = or([\n' +
+      'const booleanResult = or(\n' +
       '  oneIsLessThanZero,\n' +
       '  oneIsGreaterThanTwo,\n' +
       '  threeIsNotEqualToThree\n' +
-      '])\n' +
+      ')\n' +
       '\n' +
       'console.log(booleanResult)\n' +
       '```\n' +
       '\n' +
-      'A single argument and one or more predicate functions passed to `or` executes immediately.\n' +
+      'An argument may be passed to `or` for immediate execution.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'const bool = or(\n' +
-      '  2,\n' +
-      '  n => n > 1,\n' +
-      '  n => n % 2 == 0,\n' +
+      'const isOdd = number => number % 2 == 1\n' +
+      'const isNegative = number => number < 0\n' +
+      'const asyncIsGreaterThan3 = async number => number > 3\n' +
+      '\n' +
+      'const booleanResult = or(\n' +
+      '  false,\n' +
+      '  isOdd,\n' +
+      '  isNegative,\n' +
+      '  asyncIsGreaterThan3\n' +
       ')\n' +
       '\n' +
-      'console.log(bool)\n' +
+      'booleanResult.then(console.log)\n' +
+      '```\n' +
+      '\n' +
+      'Predicates may be passed to `or` as an array.\n' +
+      '\n' +
+      '```javascript [playground]\n' +
+      'const test = or([\n' +
+      '  n => n > 1,\n' +
+      '  n => n % 2 == 0,\n' +
+      '])\n' +
+      '\n' +
+      'console.log(test(2))\n' +
       '```\n' +
       '\n' +
       'Any promises in the array are resolved for their values before further execution.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "or(Promise.resolve('aaa'), [\n" +
+      'or(\n' +
+      "  Promise.resolve('aaa'),\n" +
       "  s => s.startsWith('b'),\n" +
-      "  s => s.endsWith('a'),\n" +
-      ']).then(console.log)\n' +
+      "  s => s.endsWith('a')\n" +
+      ').then(console.log)\n' +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -51465,16 +51530,17 @@ export default [
               'or(values Array<Promise|boolean|any>) -> booleanResult boolean\n' +
               'or(...arguments, predicatesOrValues Array<Predicate|Promise|boolean|any>) -> booleanResult Promise|boolean\n' +
               'or(argument, ...predicatesOrValues Arguments<Predicate|Promise|boolean|any>) -> booleanResult Promise|boolean\n' +
-              'or(predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean',
+              'or(predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean\n' +
+              'or(...predicatesOrValues Array<Predicate|Promise|boolean|any>)(...arguments) -> booleanResult Promise|boolean',
             position: {
               start: { line: 1, column: 1, offset: 0 },
-              end: { line: 8, column: 4, offset: 473 }
+              end: { line: 9, column: 4, offset: 583 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 8, column: 4, offset: 473 }
+          end: { line: 9, column: 4, offset: 583 }
         }
       },
       description: {
@@ -51501,17 +51567,17 @@ export default [
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'const isOddOrGreaterThan3 = or([\n' +
+            value: 'const isOddOrGreaterThan3 = or(\n' +
               '  n => n % 2 == 1,\n' +
-              '  n => n > 3,\n' +
-              '])\n' +
+              '  n => n > 3\n' +
+              ')\n' +
               '\n' +
               'console.log(isOddOrGreaterThan3(2))\n' +
               'console.log(isOddOrGreaterThan3(3))\n' +
               'console.log(isOddOrGreaterThan3(6))',
             position: {
               start: { line: 3, column: 1, offset: 146 },
-              end: { line: 12, column: 4, offset: 354 }
+              end: { line: 12, column: 4, offset: 351 }
             }
           },
           {
@@ -51521,30 +51587,30 @@ export default [
                 type: 'text',
                 value: 'If the array contains predicate functions, ',
                 position: {
-                  start: { line: 14, column: 1, offset: 356 },
-                  end: { line: 14, column: 44, offset: 399 }
+                  start: { line: 14, column: 1, offset: 353 },
+                  end: { line: 14, column: 44, offset: 396 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'or',
                 position: {
-                  start: { line: 14, column: 44, offset: 399 },
-                  end: { line: 14, column: 48, offset: 403 }
+                  start: { line: 14, column: 44, offset: 396 },
+                  end: { line: 14, column: 48, offset: 400 }
                 }
               },
               {
                 type: 'text',
                 value: ' returns an aggregate predicate function that returns true if some predicate function test true. If any predicate function is asynchronous, the aggregate predicate function is asynchronous.',
                 position: {
-                  start: { line: 14, column: 48, offset: 403 },
-                  end: { line: 14, column: 237, offset: 592 }
+                  start: { line: 14, column: 48, offset: 400 },
+                  end: { line: 14, column: 237, offset: 589 }
                 }
               }
             ],
             position: {
-              start: { line: 14, column: 1, offset: 356 },
-              end: { line: 14, column: 237, offset: 592 }
+              start: { line: 14, column: 1, offset: 353 },
+              end: { line: 14, column: 237, offset: 589 }
             }
           },
           {
@@ -51555,19 +51621,18 @@ export default [
               'const isNegative = number => number < 0\n' +
               'const asyncIsGreaterThan3 = async number => number > 3\n' +
               '\n' +
-              'const aggregatePredicate = or([\n' +
-              '  false,\n' +
+              'const aggregatePredicate = or(\n' +
               '  isOdd,\n' +
               '  isNegative,\n' +
               '  asyncIsGreaterThan3,\n' +
-              '])\n' +
+              ')\n' +
               '\n' +
               'const booleanResult = await aggregatePredicate(2)\n' +
               '\n' +
               'console.log(booleanResult)',
             position: {
-              start: { line: 16, column: 1, offset: 594 },
-              end: { line: 31, column: 4, offset: 929 }
+              start: { line: 16, column: 1, offset: 591 },
+              end: { line: 30, column: 4, offset: 915 }
             }
           },
           {
@@ -51577,30 +51642,30 @@ export default [
                 type: 'text',
                 value: 'If the array contains only values, ',
                 position: {
-                  start: { line: 33, column: 1, offset: 931 },
-                  end: { line: 33, column: 36, offset: 966 }
+                  start: { line: 32, column: 1, offset: 917 },
+                  end: { line: 32, column: 36, offset: 952 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'or',
                 position: {
-                  start: { line: 33, column: 36, offset: 966 },
-                  end: { line: 33, column: 40, offset: 970 }
+                  start: { line: 32, column: 36, offset: 952 },
+                  end: { line: 32, column: 40, offset: 956 }
                 }
               },
               {
                 type: 'text',
                 value: ' returns a boolean value.',
                 position: {
-                  start: { line: 33, column: 40, offset: 970 },
-                  end: { line: 33, column: 65, offset: 995 }
+                  start: { line: 32, column: 40, offset: 956 },
+                  end: { line: 32, column: 65, offset: 981 }
                 }
               }
             ],
             position: {
-              start: { line: 33, column: 1, offset: 931 },
-              end: { line: 33, column: 65, offset: 995 }
+              start: { line: 32, column: 1, offset: 917 },
+              end: { line: 32, column: 65, offset: 981 }
             }
           },
           {
@@ -51611,16 +51676,16 @@ export default [
               'const oneIsGreaterThanTwo = 1 > 2\n' +
               'const threeIsNotEqualToThree = 3 !== 3\n' +
               '\n' +
-              'const booleanResult = or([\n' +
+              'const booleanResult = or(\n' +
               '  oneIsLessThanZero,\n' +
               '  oneIsGreaterThanTwo,\n' +
               '  threeIsNotEqualToThree\n' +
-              '])\n' +
+              ')\n' +
               '\n' +
               'console.log(booleanResult)',
             position: {
-              start: { line: 35, column: 1, offset: 997 },
-              end: { line: 47, column: 4, offset: 1260 }
+              start: { line: 34, column: 1, offset: 983 },
+              end: { line: 46, column: 4, offset: 1244 }
             }
           },
           {
@@ -51628,48 +51693,101 @@ export default [
             children: [
               {
                 type: 'text',
-                value: 'A single argument and one or more predicate functions passed to ',
+                value: 'An argument may be passed to ',
                 position: {
-                  start: { line: 49, column: 1, offset: 1262 },
-                  end: { line: 49, column: 65, offset: 1326 }
+                  start: { line: 48, column: 1, offset: 1246 },
+                  end: { line: 48, column: 30, offset: 1275 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'or',
                 position: {
-                  start: { line: 49, column: 65, offset: 1326 },
-                  end: { line: 49, column: 69, offset: 1330 }
+                  start: { line: 48, column: 30, offset: 1275 },
+                  end: { line: 48, column: 34, offset: 1279 }
                 }
               },
               {
                 type: 'text',
-                value: ' executes immediately.',
+                value: ' for immediate execution.',
                 position: {
-                  start: { line: 49, column: 69, offset: 1330 },
-                  end: { line: 49, column: 91, offset: 1352 }
+                  start: { line: 48, column: 34, offset: 1279 },
+                  end: { line: 48, column: 59, offset: 1304 }
                 }
               }
             ],
             position: {
-              start: { line: 49, column: 1, offset: 1262 },
-              end: { line: 49, column: 91, offset: 1352 }
+              start: { line: 48, column: 1, offset: 1246 },
+              end: { line: 48, column: 59, offset: 1304 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'const bool = or(\n' +
-              '  2,\n' +
-              '  n => n > 1,\n' +
-              '  n => n % 2 == 0,\n' +
+            value: 'const isOdd = number => number % 2 == 1\n' +
+              'const isNegative = number => number < 0\n' +
+              'const asyncIsGreaterThan3 = async number => number > 3\n' +
+              '\n' +
+              'const booleanResult = or(\n' +
+              '  false,\n' +
+              '  isOdd,\n' +
+              '  isNegative,\n' +
+              '  asyncIsGreaterThan3\n' +
               ')\n' +
               '\n' +
-              'console.log(bool)',
+              'booleanResult.then(console.log)',
             position: {
-              start: { line: 51, column: 1, offset: 1354 },
-              end: { line: 59, column: 4, offset: 1460 }
+              start: { line: 50, column: 1, offset: 1306 },
+              end: { line: 63, column: 4, offset: 1587 }
+            }
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: 'Predicates may be passed to ',
+                position: {
+                  start: { line: 65, column: 1, offset: 1589 },
+                  end: { line: 65, column: 29, offset: 1617 }
+                }
+              },
+              {
+                type: 'inlineCode',
+                value: 'or',
+                position: {
+                  start: { line: 65, column: 29, offset: 1617 },
+                  end: { line: 65, column: 33, offset: 1621 }
+                }
+              },
+              {
+                type: 'text',
+                value: ' as an array.',
+                position: {
+                  start: { line: 65, column: 33, offset: 1621 },
+                  end: { line: 65, column: 46, offset: 1634 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 65, column: 1, offset: 1589 },
+              end: { line: 65, column: 46, offset: 1634 }
+            }
+          },
+          {
+            type: 'code',
+            lang: 'javascript',
+            meta: '[playground]',
+            value: 'const test = or([\n' +
+              '  n => n > 1,\n' +
+              '  n => n % 2 == 0,\n' +
+              '])\n' +
+              '\n' +
+              'console.log(test(2))',
+            position: {
+              start: { line: 67, column: 1, offset: 1636 },
+              end: { line: 74, column: 4, offset: 1742 }
             }
           },
           {
@@ -51679,27 +51797,28 @@ export default [
                 type: 'text',
                 value: 'Any promises in the array are resolved for their values before further execution.',
                 position: {
-                  start: { line: 61, column: 1, offset: 1462 },
-                  end: { line: 61, column: 82, offset: 1543 }
+                  start: { line: 76, column: 1, offset: 1744 },
+                  end: { line: 76, column: 82, offset: 1825 }
                 }
               }
             ],
             position: {
-              start: { line: 61, column: 1, offset: 1462 },
-              end: { line: 61, column: 82, offset: 1543 }
+              start: { line: 76, column: 1, offset: 1744 },
+              end: { line: 76, column: 82, offset: 1825 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "or(Promise.resolve('aaa'), [\n" +
+            value: 'or(\n' +
+              "  Promise.resolve('aaa'),\n" +
               "  s => s.startsWith('b'),\n" +
-              "  s => s.endsWith('a'),\n" +
-              ']).then(console.log)',
+              "  s => s.endsWith('a')\n" +
+              ').then(console.log)',
             position: {
-              start: { line: 63, column: 1, offset: 1545 },
-              end: { line: 68, column: 4, offset: 1675 }
+              start: { line: 78, column: 1, offset: 1827 },
+              end: { line: 84, column: 4, offset: 1956 }
             }
           },
           {
@@ -51709,14 +51828,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 70, column: 1, offset: 1677 },
-                  end: { line: 70, column: 10, offset: 1686 }
+                  start: { line: 86, column: 1, offset: 1958 },
+                  end: { line: 86, column: 10, offset: 1967 }
                 }
               }
             ],
             position: {
-              start: { line: 70, column: 1, offset: 1677 },
-              end: { line: 70, column: 10, offset: 1686 }
+              start: { line: 86, column: 1, offset: 1958 },
+              end: { line: 86, column: 10, offset: 1967 }
             }
           },
           {
@@ -51742,26 +51861,26 @@ export default [
                             type: 'text',
                             value: 'some',
                             position: {
-                              start: { line: 71, column: 5, offset: 1691 },
-                              end: { line: 71, column: 9, offset: 1695 }
+                              start: { line: 87, column: 5, offset: 1972 },
+                              end: { line: 87, column: 9, offset: 1976 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 71, column: 4, offset: 1690 },
-                          end: { line: 71, column: 22, offset: 1708 }
+                          start: { line: 87, column: 4, offset: 1971 },
+                          end: { line: 87, column: 22, offset: 1989 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 71, column: 4, offset: 1690 },
-                      end: { line: 71, column: 22, offset: 1708 }
+                      start: { line: 87, column: 4, offset: 1971 },
+                      end: { line: 87, column: 22, offset: 1989 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 71, column: 2, offset: 1688 },
-                  end: { line: 71, column: 22, offset: 1708 }
+                  start: { line: 87, column: 2, offset: 1969 },
+                  end: { line: 87, column: 22, offset: 1989 }
                 }
               },
               {
@@ -51781,26 +51900,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 72, column: 5, offset: 1713 },
-                              end: { line: 72, column: 8, offset: 1716 }
+                              start: { line: 88, column: 5, offset: 1994 },
+                              end: { line: 88, column: 8, offset: 1997 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 72, column: 4, offset: 1712 },
-                          end: { line: 72, column: 20, offset: 1728 }
+                          start: { line: 88, column: 4, offset: 1993 },
+                          end: { line: 88, column: 20, offset: 2009 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 72, column: 4, offset: 1712 },
-                      end: { line: 72, column: 20, offset: 1728 }
+                      start: { line: 88, column: 4, offset: 1993 },
+                      end: { line: 88, column: 20, offset: 2009 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 72, column: 2, offset: 1710 },
-                  end: { line: 72, column: 20, offset: 1728 }
+                  start: { line: 88, column: 2, offset: 1991 },
+                  end: { line: 88, column: 20, offset: 2009 }
                 }
               },
               {
@@ -51820,26 +51939,26 @@ export default [
                             type: 'text',
                             value: 'not',
                             position: {
-                              start: { line: 73, column: 5, offset: 1733 },
-                              end: { line: 73, column: 8, offset: 1736 }
+                              start: { line: 89, column: 5, offset: 2014 },
+                              end: { line: 89, column: 8, offset: 2017 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 73, column: 4, offset: 1732 },
-                          end: { line: 73, column: 20, offset: 1748 }
+                          start: { line: 89, column: 4, offset: 2013 },
+                          end: { line: 89, column: 20, offset: 2029 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 73, column: 4, offset: 1732 },
-                      end: { line: 73, column: 20, offset: 1748 }
+                      start: { line: 89, column: 4, offset: 2013 },
+                      end: { line: 89, column: 20, offset: 2029 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 73, column: 2, offset: 1730 },
-                  end: { line: 73, column: 20, offset: 1748 }
+                  start: { line: 89, column: 2, offset: 2011 },
+                  end: { line: 89, column: 20, offset: 2029 }
                 }
               },
               {
@@ -51859,38 +51978,38 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 74, column: 5, offset: 1753 },
-                              end: { line: 74, column: 7, offset: 1755 }
+                              start: { line: 90, column: 5, offset: 2034 },
+                              end: { line: 90, column: 7, offset: 2036 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 74, column: 4, offset: 1752 },
-                          end: { line: 74, column: 18, offset: 1766 }
+                          start: { line: 90, column: 4, offset: 2033 },
+                          end: { line: 90, column: 18, offset: 2047 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 74, column: 4, offset: 1752 },
-                      end: { line: 74, column: 18, offset: 1766 }
+                      start: { line: 90, column: 4, offset: 2033 },
+                      end: { line: 90, column: 18, offset: 2047 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 74, column: 2, offset: 1750 },
-                  end: { line: 74, column: 18, offset: 1766 }
+                  start: { line: 90, column: 2, offset: 2031 },
+                  end: { line: 90, column: 18, offset: 2047 }
                 }
               }
             ],
             position: {
-              start: { line: 71, column: 2, offset: 1688 },
-              end: { line: 74, column: 18, offset: 1766 }
+              start: { line: 87, column: 2, offset: 1969 },
+              end: { line: 90, column: 18, offset: 2047 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 74, column: 18, offset: 1766 }
+          end: { line: 90, column: 18, offset: 2047 }
         }
       },
       execution: {
@@ -51961,7 +52080,7 @@ export default [
       '```javascript [playground]\n' +
       'const argumentObject = { goodbye: 1, world: 2 }\n' +
       '\n' +
-      "const newObject = pick(argumentObject, ['hello', 'world'])\n" +
+      "const newObject = pick(argumentObject, 'hello', 'world')\n" +
       '\n' +
       'console.log(newObject)\n' +
       '```\n' +
@@ -51975,23 +52094,24 @@ export default [
       '```javascript [playground]\n' +
       'const nested = { a: { b: { c: { d: 1, e: [2, 3] } } } }\n' +
       '\n' +
-      "console.log(pick(nested, ['a.b.c.d']))\n" +
+      "console.log(pick(nested, 'a.b.c.d'))\n" +
       '```\n' +
       '\n' +
       '`pick` supports a lazy interface for composability.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'pipe({ a: 1, b: 2, c: 3 }, [\n' +
+      'pipe(\n' +
+      '  { a: 1, b: 2, c: 3 },\n' +
       '  map(number => number ** 2),\n' +
-      "  pick(['a', 'c']),\n" +
-      '  console.log,\n' +
-      '])\n' +
+      "  pick('a', 'c'),\n" +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
-      'The keys of the constructed object may be provided to `pick` as arguments. The object is immediately constructed if the argument object is provided along with the keys.\n' +
+      'The keys of the constructed object may be provided to `pick` as an array.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "const objectAC = pick({ a: 1, b: 2, c: 3 }, 'a', 'c')\n" +
+      "const objectAC = pick({ a: 1, b: 2, c: 3 }, ['a', 'c'])\n" +
       'console.log(objectAC)\n' +
       '```\n' +
       '\n' +
@@ -52006,7 +52126,7 @@ export default [
       'If the argument object is a promise, it is resolved for its value before further execution for the immediate interface only.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "pick(Promise.resolve({ a: 1, b: 2, c: 3 }), ['a', 'b']).then(console.log)\n" +
+      "pick(Promise.resolve({ a: 1, b: 2, c: 3 }), 'a', 'b').then(console.log)\n" +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -52092,12 +52212,12 @@ export default [
             meta: '[playground]',
             value: 'const argumentObject = { goodbye: 1, world: 2 }\n' +
               '\n' +
-              "const newObject = pick(argumentObject, ['hello', 'world'])\n" +
+              "const newObject = pick(argumentObject, 'hello', 'world')\n" +
               '\n' +
               'console.log(newObject)',
             position: {
               start: { line: 3, column: 1, offset: 183 },
-              end: { line: 9, column: 4, offset: 345 }
+              end: { line: 9, column: 4, offset: 343 }
             }
           },
           {
@@ -52107,22 +52227,22 @@ export default [
                 type: 'inlineCode',
                 value: 'pick',
                 position: {
-                  start: { line: 11, column: 1, offset: 347 },
-                  end: { line: 11, column: 7, offset: 353 }
+                  start: { line: 11, column: 1, offset: 345 },
+                  end: { line: 11, column: 7, offset: 351 }
                 }
               },
               {
                 type: 'text',
                 value: ' supports three types of path patterns for nested property access',
                 position: {
-                  start: { line: 11, column: 7, offset: 353 },
-                  end: { line: 11, column: 72, offset: 418 }
+                  start: { line: 11, column: 7, offset: 351 },
+                  end: { line: 11, column: 72, offset: 416 }
                 }
               }
             ],
             position: {
-              start: { line: 11, column: 1, offset: 347 },
-              end: { line: 11, column: 72, offset: 418 }
+              start: { line: 11, column: 1, offset: 345 },
+              end: { line: 11, column: 72, offset: 416 }
             }
           },
           {
@@ -52143,28 +52263,28 @@ export default [
                         type: 'text',
                         value: 'dot delimited - ',
                         position: {
-                          start: { line: 13, column: 4, offset: 423 },
-                          end: { line: 13, column: 20, offset: 439 }
+                          start: { line: 13, column: 4, offset: 421 },
+                          end: { line: 13, column: 20, offset: 437 }
                         }
                       },
                       {
                         type: 'inlineCode',
                         value: "'a.b.c'",
                         position: {
-                          start: { line: 13, column: 20, offset: 439 },
-                          end: { line: 13, column: 29, offset: 448 }
+                          start: { line: 13, column: 20, offset: 437 },
+                          end: { line: 13, column: 29, offset: 446 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 13, column: 4, offset: 423 },
-                      end: { line: 13, column: 29, offset: 448 }
+                      start: { line: 13, column: 4, offset: 421 },
+                      end: { line: 13, column: 29, offset: 446 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 13, column: 2, offset: 421 },
-                  end: { line: 13, column: 29, offset: 448 }
+                  start: { line: 13, column: 2, offset: 419 },
+                  end: { line: 13, column: 29, offset: 446 }
                 }
               },
               {
@@ -52179,28 +52299,28 @@ export default [
                         type: 'text',
                         value: 'bracket notation - ',
                         position: {
-                          start: { line: 14, column: 4, offset: 452 },
-                          end: { line: 14, column: 23, offset: 471 }
+                          start: { line: 14, column: 4, offset: 450 },
+                          end: { line: 14, column: 23, offset: 469 }
                         }
                       },
                       {
                         type: 'inlineCode',
                         value: "'a[0].value'",
                         position: {
-                          start: { line: 14, column: 23, offset: 471 },
-                          end: { line: 14, column: 37, offset: 485 }
+                          start: { line: 14, column: 23, offset: 469 },
+                          end: { line: 14, column: 37, offset: 483 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 14, column: 4, offset: 452 },
-                      end: { line: 14, column: 37, offset: 485 }
+                      start: { line: 14, column: 4, offset: 450 },
+                      end: { line: 14, column: 37, offset: 483 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 14, column: 2, offset: 450 },
-                  end: { line: 14, column: 37, offset: 485 }
+                  start: { line: 14, column: 2, offset: 448 },
+                  end: { line: 14, column: 37, offset: 483 }
                 }
               },
               {
@@ -52215,34 +52335,34 @@ export default [
                         type: 'text',
                         value: 'an array of keys or indices - ',
                         position: {
-                          start: { line: 15, column: 4, offset: 489 },
-                          end: { line: 15, column: 34, offset: 519 }
+                          start: { line: 15, column: 4, offset: 487 },
+                          end: { line: 15, column: 34, offset: 517 }
                         }
                       },
                       {
                         type: 'inlineCode',
                         value: "['a', 0, 'value']",
                         position: {
-                          start: { line: 15, column: 34, offset: 519 },
-                          end: { line: 15, column: 53, offset: 538 }
+                          start: { line: 15, column: 34, offset: 517 },
+                          end: { line: 15, column: 53, offset: 536 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 15, column: 4, offset: 489 },
-                      end: { line: 15, column: 53, offset: 538 }
+                      start: { line: 15, column: 4, offset: 487 },
+                      end: { line: 15, column: 53, offset: 536 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 15, column: 2, offset: 487 },
-                  end: { line: 15, column: 53, offset: 538 }
+                  start: { line: 15, column: 2, offset: 485 },
+                  end: { line: 15, column: 53, offset: 536 }
                 }
               }
             ],
             position: {
-              start: { line: 13, column: 2, offset: 421 },
-              end: { line: 15, column: 53, offset: 538 }
+              start: { line: 13, column: 2, offset: 419 },
+              end: { line: 15, column: 53, offset: 536 }
             }
           },
           {
@@ -52251,10 +52371,10 @@ export default [
             meta: '[playground]',
             value: 'const nested = { a: { b: { c: { d: 1, e: [2, 3] } } } }\n' +
               '\n' +
-              "console.log(pick(nested, ['a.b.c.d']))",
+              "console.log(pick(nested, 'a.b.c.d'))",
             position: {
-              start: { line: 17, column: 1, offset: 540 },
-              end: { line: 21, column: 4, offset: 666 }
+              start: { line: 17, column: 1, offset: 538 },
+              end: { line: 21, column: 4, offset: 662 }
             }
           },
           {
@@ -52264,36 +52384,37 @@ export default [
                 type: 'inlineCode',
                 value: 'pick',
                 position: {
-                  start: { line: 23, column: 1, offset: 668 },
-                  end: { line: 23, column: 7, offset: 674 }
+                  start: { line: 23, column: 1, offset: 664 },
+                  end: { line: 23, column: 7, offset: 670 }
                 }
               },
               {
                 type: 'text',
                 value: ' supports a lazy interface for composability.',
                 position: {
-                  start: { line: 23, column: 7, offset: 674 },
-                  end: { line: 23, column: 52, offset: 719 }
+                  start: { line: 23, column: 7, offset: 670 },
+                  end: { line: 23, column: 52, offset: 715 }
                 }
               }
             ],
             position: {
-              start: { line: 23, column: 1, offset: 668 },
-              end: { line: 23, column: 52, offset: 719 }
+              start: { line: 23, column: 1, offset: 664 },
+              end: { line: 23, column: 52, offset: 715 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'pipe({ a: 1, b: 2, c: 3 }, [\n' +
+            value: 'pipe(\n' +
+              '  { a: 1, b: 2, c: 3 },\n' +
               '  map(number => number ** 2),\n' +
-              "  pick(['a', 'c']),\n" +
-              '  console.log,\n' +
-              '])',
+              "  pick('a', 'c'),\n" +
+              '  console.log\n' +
+              ')',
             position: {
-              start: { line: 25, column: 1, offset: 721 },
-              end: { line: 31, column: 4, offset: 848 }
+              start: { line: 25, column: 1, offset: 717 },
+              end: { line: 32, column: 4, offset: 841 }
             }
           },
           {
@@ -52303,41 +52424,41 @@ export default [
                 type: 'text',
                 value: 'The keys of the constructed object may be provided to ',
                 position: {
-                  start: { line: 33, column: 1, offset: 850 },
-                  end: { line: 33, column: 55, offset: 904 }
+                  start: { line: 34, column: 1, offset: 843 },
+                  end: { line: 34, column: 55, offset: 897 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'pick',
                 position: {
-                  start: { line: 33, column: 55, offset: 904 },
-                  end: { line: 33, column: 61, offset: 910 }
+                  start: { line: 34, column: 55, offset: 897 },
+                  end: { line: 34, column: 61, offset: 903 }
                 }
               },
               {
                 type: 'text',
-                value: ' as arguments. The object is immediately constructed if the argument object is provided along with the keys.',
+                value: ' as an array.',
                 position: {
-                  start: { line: 33, column: 61, offset: 910 },
-                  end: { line: 33, column: 169, offset: 1018 }
+                  start: { line: 34, column: 61, offset: 903 },
+                  end: { line: 34, column: 74, offset: 916 }
                 }
               }
             ],
             position: {
-              start: { line: 33, column: 1, offset: 850 },
-              end: { line: 33, column: 169, offset: 1018 }
+              start: { line: 34, column: 1, offset: 843 },
+              end: { line: 34, column: 74, offset: 916 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "const objectAC = pick({ a: 1, b: 2, c: 3 }, 'a', 'c')\n" +
+            value: "const objectAC = pick({ a: 1, b: 2, c: 3 }, ['a', 'c'])\n" +
               'console.log(objectAC)',
             position: {
-              start: { line: 35, column: 1, offset: 1020 },
-              end: { line: 38, column: 4, offset: 1126 }
+              start: { line: 36, column: 1, offset: 918 },
+              end: { line: 39, column: 4, offset: 1026 }
             }
           },
           {
@@ -52347,14 +52468,14 @@ export default [
                 type: 'text',
                 value: 'The object is constructed on a later call if the argument object is not immediately provided.',
                 position: {
-                  start: { line: 40, column: 1, offset: 1128 },
-                  end: { line: 40, column: 94, offset: 1221 }
+                  start: { line: 41, column: 1, offset: 1028 },
+                  end: { line: 41, column: 94, offset: 1121 }
                 }
               }
             ],
             position: {
-              start: { line: 40, column: 1, offset: 1128 },
-              end: { line: 40, column: 94, offset: 1221 }
+              start: { line: 41, column: 1, offset: 1028 },
+              end: { line: 41, column: 94, offset: 1121 }
             }
           },
           {
@@ -52365,8 +52486,8 @@ export default [
               'const objectAC = pickAC({ a: 1, b: 2, c: 3 })\n' +
               'console.log(objectAC)',
             position: {
-              start: { line: 42, column: 1, offset: 1223 },
-              end: { line: 46, column: 4, offset: 1351 }
+              start: { line: 43, column: 1, offset: 1123 },
+              end: { line: 47, column: 4, offset: 1251 }
             }
           },
           {
@@ -52376,24 +52497,24 @@ export default [
                 type: 'text',
                 value: 'If the argument object is a promise, it is resolved for its value before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 48, column: 1, offset: 1353 },
-                  end: { line: 48, column: 125, offset: 1477 }
+                  start: { line: 49, column: 1, offset: 1253 },
+                  end: { line: 49, column: 125, offset: 1377 }
                 }
               }
             ],
             position: {
-              start: { line: 48, column: 1, offset: 1353 },
-              end: { line: 48, column: 125, offset: 1477 }
+              start: { line: 49, column: 1, offset: 1253 },
+              end: { line: 49, column: 125, offset: 1377 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "pick(Promise.resolve({ a: 1, b: 2, c: 3 }), ['a', 'b']).then(console.log)",
+            value: "pick(Promise.resolve({ a: 1, b: 2, c: 3 }), 'a', 'b').then(console.log)",
             position: {
-              start: { line: 50, column: 1, offset: 1479 },
-              end: { line: 52, column: 4, offset: 1583 }
+              start: { line: 51, column: 1, offset: 1379 },
+              end: { line: 53, column: 4, offset: 1481 }
             }
           },
           {
@@ -52403,14 +52524,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 54, column: 1, offset: 1585 },
-                  end: { line: 54, column: 10, offset: 1594 }
+                  start: { line: 55, column: 1, offset: 1483 },
+                  end: { line: 55, column: 10, offset: 1492 }
                 }
               }
             ],
             position: {
-              start: { line: 54, column: 1, offset: 1585 },
-              end: { line: 54, column: 10, offset: 1594 }
+              start: { line: 55, column: 1, offset: 1483 },
+              end: { line: 55, column: 10, offset: 1492 }
             }
           },
           {
@@ -52436,26 +52557,26 @@ export default [
                             type: 'text',
                             value: 'pipe',
                             position: {
-                              start: { line: 55, column: 5, offset: 1599 },
-                              end: { line: 55, column: 9, offset: 1603 }
+                              start: { line: 56, column: 5, offset: 1497 },
+                              end: { line: 56, column: 9, offset: 1501 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1598 },
-                          end: { line: 55, column: 22, offset: 1616 }
+                          start: { line: 56, column: 4, offset: 1496 },
+                          end: { line: 56, column: 22, offset: 1514 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1598 },
-                      end: { line: 55, column: 22, offset: 1616 }
+                      start: { line: 56, column: 4, offset: 1496 },
+                      end: { line: 56, column: 22, offset: 1514 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1596 },
-                  end: { line: 55, column: 22, offset: 1616 }
+                  start: { line: 56, column: 2, offset: 1494 },
+                  end: { line: 56, column: 22, offset: 1514 }
                 }
               },
               {
@@ -52475,26 +52596,26 @@ export default [
                             type: 'text',
                             value: 'all',
                             position: {
-                              start: { line: 56, column: 5, offset: 1621 },
-                              end: { line: 56, column: 8, offset: 1624 }
+                              start: { line: 57, column: 5, offset: 1519 },
+                              end: { line: 57, column: 8, offset: 1522 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 56, column: 4, offset: 1620 },
-                          end: { line: 56, column: 20, offset: 1636 }
+                          start: { line: 57, column: 4, offset: 1518 },
+                          end: { line: 57, column: 20, offset: 1534 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1620 },
-                      end: { line: 56, column: 20, offset: 1636 }
+                      start: { line: 57, column: 4, offset: 1518 },
+                      end: { line: 57, column: 20, offset: 1534 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1618 },
-                  end: { line: 56, column: 20, offset: 1636 }
+                  start: { line: 57, column: 2, offset: 1516 },
+                  end: { line: 57, column: 20, offset: 1534 }
                 }
               },
               {
@@ -52514,26 +52635,26 @@ export default [
                             type: 'text',
                             value: 'assign',
                             position: {
-                              start: { line: 57, column: 5, offset: 1641 },
-                              end: { line: 57, column: 11, offset: 1647 }
+                              start: { line: 58, column: 5, offset: 1539 },
+                              end: { line: 58, column: 11, offset: 1545 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 57, column: 4, offset: 1640 },
-                          end: { line: 57, column: 26, offset: 1662 }
+                          start: { line: 58, column: 4, offset: 1538 },
+                          end: { line: 58, column: 26, offset: 1560 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 57, column: 4, offset: 1640 },
-                      end: { line: 57, column: 26, offset: 1662 }
+                      start: { line: 58, column: 4, offset: 1538 },
+                      end: { line: 58, column: 26, offset: 1560 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 57, column: 2, offset: 1638 },
-                  end: { line: 57, column: 26, offset: 1662 }
+                  start: { line: 58, column: 2, offset: 1536 },
+                  end: { line: 58, column: 26, offset: 1560 }
                 }
               },
               {
@@ -52553,26 +52674,26 @@ export default [
                             type: 'text',
                             value: 'get',
                             position: {
-                              start: { line: 58, column: 5, offset: 1667 },
-                              end: { line: 58, column: 8, offset: 1670 }
+                              start: { line: 59, column: 5, offset: 1565 },
+                              end: { line: 59, column: 8, offset: 1568 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 58, column: 4, offset: 1666 },
-                          end: { line: 58, column: 20, offset: 1682 }
+                          start: { line: 59, column: 4, offset: 1564 },
+                          end: { line: 59, column: 20, offset: 1580 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 58, column: 4, offset: 1666 },
-                      end: { line: 58, column: 20, offset: 1682 }
+                      start: { line: 59, column: 4, offset: 1564 },
+                      end: { line: 59, column: 20, offset: 1580 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 58, column: 2, offset: 1664 },
-                  end: { line: 58, column: 20, offset: 1682 }
+                  start: { line: 59, column: 2, offset: 1562 },
+                  end: { line: 59, column: 20, offset: 1580 }
                 }
               },
               {
@@ -52592,26 +52713,26 @@ export default [
                             type: 'text',
                             value: 'set',
                             position: {
-                              start: { line: 59, column: 5, offset: 1687 },
-                              end: { line: 59, column: 8, offset: 1690 }
+                              start: { line: 60, column: 5, offset: 1585 },
+                              end: { line: 60, column: 8, offset: 1588 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 59, column: 4, offset: 1686 },
-                          end: { line: 59, column: 20, offset: 1702 }
+                          start: { line: 60, column: 4, offset: 1584 },
+                          end: { line: 60, column: 20, offset: 1600 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 59, column: 4, offset: 1686 },
-                      end: { line: 59, column: 20, offset: 1702 }
+                      start: { line: 60, column: 4, offset: 1584 },
+                      end: { line: 60, column: 20, offset: 1600 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 59, column: 2, offset: 1684 },
-                  end: { line: 59, column: 20, offset: 1702 }
+                  start: { line: 60, column: 2, offset: 1582 },
+                  end: { line: 60, column: 20, offset: 1600 }
                 }
               },
               {
@@ -52631,26 +52752,26 @@ export default [
                             type: 'text',
                             value: 'omit',
                             position: {
-                              start: { line: 60, column: 5, offset: 1707 },
-                              end: { line: 60, column: 9, offset: 1711 }
+                              start: { line: 61, column: 5, offset: 1605 },
+                              end: { line: 61, column: 9, offset: 1609 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 60, column: 4, offset: 1706 },
-                          end: { line: 60, column: 22, offset: 1724 }
+                          start: { line: 61, column: 4, offset: 1604 },
+                          end: { line: 61, column: 22, offset: 1622 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 60, column: 4, offset: 1706 },
-                      end: { line: 60, column: 22, offset: 1724 }
+                      start: { line: 61, column: 4, offset: 1604 },
+                      end: { line: 61, column: 22, offset: 1622 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 60, column: 2, offset: 1704 },
-                  end: { line: 60, column: 22, offset: 1724 }
+                  start: { line: 61, column: 2, offset: 1602 },
+                  end: { line: 61, column: 22, offset: 1622 }
                 }
               },
               {
@@ -52670,38 +52791,38 @@ export default [
                             type: 'text',
                             value: 'forEach',
                             position: {
-                              start: { line: 61, column: 5, offset: 1729 },
-                              end: { line: 61, column: 12, offset: 1736 }
+                              start: { line: 62, column: 5, offset: 1627 },
+                              end: { line: 62, column: 12, offset: 1634 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 61, column: 4, offset: 1728 },
-                          end: { line: 61, column: 28, offset: 1752 }
+                          start: { line: 62, column: 4, offset: 1626 },
+                          end: { line: 62, column: 28, offset: 1650 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 61, column: 4, offset: 1728 },
-                      end: { line: 61, column: 28, offset: 1752 }
+                      start: { line: 62, column: 4, offset: 1626 },
+                      end: { line: 62, column: 28, offset: 1650 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 61, column: 2, offset: 1726 },
-                  end: { line: 61, column: 28, offset: 1752 }
+                  start: { line: 62, column: 2, offset: 1624 },
+                  end: { line: 62, column: 28, offset: 1650 }
                 }
               }
             ],
             position: {
-              start: { line: 55, column: 2, offset: 1596 },
-              end: { line: 61, column: 28, offset: 1752 }
+              start: { line: 56, column: 2, offset: 1494 },
+              end: { line: 62, column: 28, offset: 1650 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 61, column: 28, offset: 1752 }
+          end: { line: 62, column: 28, offset: 1650 }
         }
       }
     },
@@ -52729,10 +52850,7 @@ export default [
       '  return a + b + c\n' +
       '}\n' +
       '\n' +
-      'const pipeline = pipe([\n' +
-      '  add,\n' +
-      '  console.log,\n' +
-      '])\n' +
+      'const pipeline = pipe(add, console.log)\n' +
       '\n' +
       'pipeline(1, 2, 3)\n' +
       '```\n' +
@@ -52874,15 +52992,12 @@ export default [
               '  return a + b + c\n' +
               '}\n' +
               '\n' +
-              'const pipeline = pipe([\n' +
-              '  add,\n' +
-              '  console.log,\n' +
-              '])\n' +
+              'const pipeline = pipe(add, console.log)\n' +
               '\n' +
               'pipeline(1, 2, 3)',
             position: {
               start: { line: 5, column: 1, offset: 659 },
-              end: { line: 16, column: 4, offset: 803 }
+              end: { line: 13, column: 4, offset: 794 }
             }
           },
           {
@@ -52892,30 +53007,30 @@ export default [
                 type: 'text',
                 value: 'Functions may be passed to ',
                 position: {
-                  start: { line: 18, column: 1, offset: 805 },
-                  end: { line: 18, column: 28, offset: 832 }
+                  start: { line: 15, column: 1, offset: 796 },
+                  end: { line: 15, column: 28, offset: 823 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'pipe',
                 position: {
-                  start: { line: 18, column: 28, offset: 832 },
-                  end: { line: 18, column: 34, offset: 838 }
+                  start: { line: 15, column: 28, offset: 823 },
+                  end: { line: 15, column: 34, offset: 829 }
                 }
               },
               {
                 type: 'text',
                 value: ' as arguments instead of as items of an array.',
                 position: {
-                  start: { line: 18, column: 34, offset: 838 },
-                  end: { line: 18, column: 80, offset: 884 }
+                  start: { line: 15, column: 34, offset: 829 },
+                  end: { line: 15, column: 80, offset: 875 }
                 }
               }
             ],
             position: {
-              start: { line: 18, column: 1, offset: 805 },
-              end: { line: 18, column: 80, offset: 884 }
+              start: { line: 15, column: 1, offset: 796 },
+              end: { line: 15, column: 80, offset: 875 }
             }
           },
           {
@@ -52929,8 +53044,8 @@ export default [
               '\n' +
               "console.log(appendBC('a'))",
             position: {
-              start: { line: 20, column: 1, offset: 886 },
-              end: { line: 27, column: 4, offset: 1043 }
+              start: { line: 17, column: 1, offset: 877 },
+              end: { line: 24, column: 4, offset: 1034 }
             }
           },
           {
@@ -52940,30 +53055,30 @@ export default [
                 type: 'text',
                 value: 'A single argument and one or more functions passed to ',
                 position: {
-                  start: { line: 29, column: 1, offset: 1045 },
-                  end: { line: 29, column: 55, offset: 1099 }
+                  start: { line: 26, column: 1, offset: 1036 },
+                  end: { line: 26, column: 55, offset: 1090 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'pipe',
                 position: {
-                  start: { line: 29, column: 55, offset: 1099 },
-                  end: { line: 29, column: 61, offset: 1105 }
+                  start: { line: 26, column: 55, offset: 1090 },
+                  end: { line: 26, column: 61, offset: 1096 }
                 }
               },
               {
                 type: 'text',
                 value: ' executes immediately.',
                 position: {
-                  start: { line: 29, column: 61, offset: 1105 },
-                  end: { line: 29, column: 83, offset: 1127 }
+                  start: { line: 26, column: 61, offset: 1096 },
+                  end: { line: 26, column: 83, offset: 1118 }
                 }
               }
             ],
             position: {
-              start: { line: 29, column: 1, offset: 1045 },
-              end: { line: 29, column: 83, offset: 1127 }
+              start: { line: 26, column: 1, offset: 1036 },
+              end: { line: 26, column: 83, offset: 1118 }
             }
           },
           {
@@ -52972,8 +53087,8 @@ export default [
             meta: '[playground]',
             value: 'pipe(\n  1,\n  n => n + 2,\n  n => n + 3,\n  console.log\n)',
             position: {
-              start: { line: 31, column: 1, offset: 1129 },
-              end: { line: 38, column: 4, offset: 1214 }
+              start: { line: 28, column: 1, offset: 1120 },
+              end: { line: 35, column: 4, offset: 1205 }
             }
           },
           {
@@ -52983,30 +53098,30 @@ export default [
                 type: 'text',
                 value: 'Any promises in ',
                 position: {
-                  start: { line: 40, column: 1, offset: 1216 },
-                  end: { line: 40, column: 17, offset: 1232 }
+                  start: { line: 37, column: 1, offset: 1207 },
+                  end: { line: 37, column: 17, offset: 1223 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'arguments',
                 position: {
-                  start: { line: 40, column: 17, offset: 1232 },
-                  end: { line: 40, column: 28, offset: 1243 }
+                  start: { line: 37, column: 17, offset: 1223 },
+                  end: { line: 37, column: 28, offset: 1234 }
                 }
               },
               {
                 type: 'text',
                 value: ' are resolved for their values before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 40, column: 28, offset: 1243 },
-                  end: { line: 40, column: 117, offset: 1332 }
+                  start: { line: 37, column: 28, offset: 1234 },
+                  end: { line: 37, column: 117, offset: 1323 }
                 }
               }
             ],
             position: {
-              start: { line: 40, column: 1, offset: 1216 },
-              end: { line: 40, column: 117, offset: 1332 }
+              start: { line: 37, column: 1, offset: 1207 },
+              end: { line: 37, column: 117, offset: 1323 }
             }
           },
           {
@@ -53017,8 +53132,8 @@ export default [
               '  console.log,\n' +
               '])',
             position: {
-              start: { line: 42, column: 1, offset: 1334 },
-              end: { line: 46, column: 4, offset: 1432 }
+              start: { line: 39, column: 1, offset: 1325 },
+              end: { line: 43, column: 4, offset: 1423 }
             }
           },
           {
@@ -53028,14 +53143,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 48, column: 1, offset: 1434 },
-                  end: { line: 48, column: 10, offset: 1443 }
+                  start: { line: 45, column: 1, offset: 1425 },
+                  end: { line: 45, column: 10, offset: 1434 }
                 }
               }
             ],
             position: {
-              start: { line: 48, column: 1, offset: 1434 },
-              end: { line: 48, column: 10, offset: 1443 }
+              start: { line: 45, column: 1, offset: 1425 },
+              end: { line: 45, column: 10, offset: 1434 }
             }
           },
           {
@@ -53061,26 +53176,26 @@ export default [
                             type: 'text',
                             value: 'compose',
                             position: {
-                              start: { line: 49, column: 5, offset: 1448 },
-                              end: { line: 49, column: 12, offset: 1455 }
+                              start: { line: 46, column: 5, offset: 1439 },
+                              end: { line: 46, column: 12, offset: 1446 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 49, column: 4, offset: 1447 },
-                          end: { line: 49, column: 28, offset: 1471 }
+                          start: { line: 46, column: 4, offset: 1438 },
+                          end: { line: 46, column: 28, offset: 1462 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 49, column: 4, offset: 1447 },
-                      end: { line: 49, column: 28, offset: 1471 }
+                      start: { line: 46, column: 4, offset: 1438 },
+                      end: { line: 46, column: 28, offset: 1462 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 49, column: 2, offset: 1445 },
-                  end: { line: 49, column: 28, offset: 1471 }
+                  start: { line: 46, column: 2, offset: 1436 },
+                  end: { line: 46, column: 28, offset: 1462 }
                 }
               },
               {
@@ -53100,26 +53215,26 @@ export default [
                             type: 'text',
                             value: 'tap',
                             position: {
-                              start: { line: 50, column: 5, offset: 1476 },
-                              end: { line: 50, column: 8, offset: 1479 }
+                              start: { line: 47, column: 5, offset: 1467 },
+                              end: { line: 47, column: 8, offset: 1470 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 50, column: 4, offset: 1475 },
-                          end: { line: 50, column: 20, offset: 1491 }
+                          start: { line: 47, column: 4, offset: 1466 },
+                          end: { line: 47, column: 20, offset: 1482 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 50, column: 4, offset: 1475 },
-                      end: { line: 50, column: 20, offset: 1491 }
+                      start: { line: 47, column: 4, offset: 1466 },
+                      end: { line: 47, column: 20, offset: 1482 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 50, column: 2, offset: 1473 },
-                  end: { line: 50, column: 20, offset: 1491 }
+                  start: { line: 47, column: 2, offset: 1464 },
+                  end: { line: 47, column: 20, offset: 1482 }
                 }
               },
               {
@@ -53139,26 +53254,26 @@ export default [
                             type: 'text',
                             value: 'switchCase',
                             position: {
-                              start: { line: 51, column: 5, offset: 1496 },
-                              end: { line: 51, column: 15, offset: 1506 }
+                              start: { line: 48, column: 5, offset: 1487 },
+                              end: { line: 48, column: 15, offset: 1497 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 51, column: 4, offset: 1495 },
-                          end: { line: 51, column: 34, offset: 1525 }
+                          start: { line: 48, column: 4, offset: 1486 },
+                          end: { line: 48, column: 34, offset: 1516 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 51, column: 4, offset: 1495 },
-                      end: { line: 51, column: 34, offset: 1525 }
+                      start: { line: 48, column: 4, offset: 1486 },
+                      end: { line: 48, column: 34, offset: 1516 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 51, column: 2, offset: 1493 },
-                  end: { line: 51, column: 34, offset: 1525 }
+                  start: { line: 48, column: 2, offset: 1484 },
+                  end: { line: 48, column: 34, offset: 1516 }
                 }
               },
               {
@@ -53178,38 +53293,38 @@ export default [
                             type: 'text',
                             value: 'tryCatch',
                             position: {
-                              start: { line: 52, column: 5, offset: 1530 },
-                              end: { line: 52, column: 13, offset: 1538 }
+                              start: { line: 49, column: 5, offset: 1521 },
+                              end: { line: 49, column: 13, offset: 1529 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 52, column: 4, offset: 1529 },
-                          end: { line: 52, column: 30, offset: 1555 }
+                          start: { line: 49, column: 4, offset: 1520 },
+                          end: { line: 49, column: 30, offset: 1546 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 52, column: 4, offset: 1529 },
-                      end: { line: 52, column: 30, offset: 1555 }
+                      start: { line: 49, column: 4, offset: 1520 },
+                      end: { line: 49, column: 30, offset: 1546 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 52, column: 2, offset: 1527 },
-                  end: { line: 52, column: 30, offset: 1555 }
+                  start: { line: 49, column: 2, offset: 1518 },
+                  end: { line: 49, column: 30, offset: 1546 }
                 }
               }
             ],
             position: {
-              start: { line: 49, column: 2, offset: 1445 },
-              end: { line: 52, column: 30, offset: 1555 }
+              start: { line: 46, column: 2, offset: 1436 },
+              end: { line: 49, column: 30, offset: 1546 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 52, column: 30, offset: 1555 }
+          end: { line: 49, column: 30, offset: 1546 }
         }
       },
       execution: {
@@ -54739,10 +54854,11 @@ export default [
       '`set` supports a lazy interface for composability.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'pipe({ a: 1 }, [\n' +
+      'pipe(\n' +
+      '  { a: 1 },\n' +
       "  set('b', 2),\n" +
-      '  console.log,\n' +
-      '])\n' +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'If the argument object is a promise, it is resolved for its value before further execution for the immediate interface only.\n' +
@@ -55057,10 +55173,10 @@ export default [
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "pipe({ a: 1 }, [\n  set('b', 2),\n  console.log,\n])",
+            value: "pipe(\n  { a: 1 },\n  set('b', 2),\n  console.log\n)",
             position: {
               start: { line: 33, column: 1, offset: 925 },
-              end: { line: 38, column: 4, offset: 1005 }
+              end: { line: 39, column: 4, offset: 1004 }
             }
           },
           {
@@ -55070,14 +55186,14 @@ export default [
                 type: 'text',
                 value: 'If the argument object is a promise, it is resolved for its value before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 40, column: 1, offset: 1007 },
-                  end: { line: 40, column: 125, offset: 1131 }
+                  start: { line: 41, column: 1, offset: 1006 },
+                  end: { line: 41, column: 125, offset: 1130 }
                 }
               }
             ],
             position: {
-              start: { line: 40, column: 1, offset: 1007 },
-              end: { line: 40, column: 125, offset: 1131 }
+              start: { line: 41, column: 1, offset: 1006 },
+              end: { line: 41, column: 125, offset: 1130 }
             }
           },
           {
@@ -55086,8 +55202,8 @@ export default [
             meta: '[playground]',
             value: "set(Promise.resolve({}), 'a', 1).then(console.log)",
             position: {
-              start: { line: 42, column: 1, offset: 1133 },
-              end: { line: 44, column: 4, offset: 1214 }
+              start: { line: 43, column: 1, offset: 1132 },
+              end: { line: 45, column: 4, offset: 1213 }
             }
           },
           {
@@ -55097,14 +55213,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 46, column: 1, offset: 1216 },
-                  end: { line: 46, column: 10, offset: 1225 }
+                  start: { line: 47, column: 1, offset: 1215 },
+                  end: { line: 47, column: 10, offset: 1224 }
                 }
               }
             ],
             position: {
-              start: { line: 46, column: 1, offset: 1216 },
-              end: { line: 46, column: 10, offset: 1225 }
+              start: { line: 47, column: 1, offset: 1215 },
+              end: { line: 47, column: 10, offset: 1224 }
             }
           },
           {
@@ -55130,26 +55246,26 @@ export default [
                             type: 'text',
                             value: 'pipe',
                             position: {
-                              start: { line: 47, column: 5, offset: 1230 },
-                              end: { line: 47, column: 9, offset: 1234 }
+                              start: { line: 48, column: 5, offset: 1229 },
+                              end: { line: 48, column: 9, offset: 1233 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 47, column: 4, offset: 1229 },
-                          end: { line: 47, column: 22, offset: 1247 }
+                          start: { line: 48, column: 4, offset: 1228 },
+                          end: { line: 48, column: 22, offset: 1246 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 47, column: 4, offset: 1229 },
-                      end: { line: 47, column: 22, offset: 1247 }
+                      start: { line: 48, column: 4, offset: 1228 },
+                      end: { line: 48, column: 22, offset: 1246 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 47, column: 2, offset: 1227 },
-                  end: { line: 47, column: 22, offset: 1247 }
+                  start: { line: 48, column: 2, offset: 1226 },
+                  end: { line: 48, column: 22, offset: 1246 }
                 }
               },
               {
@@ -55169,26 +55285,26 @@ export default [
                             type: 'text',
                             value: 'all',
                             position: {
-                              start: { line: 48, column: 5, offset: 1252 },
-                              end: { line: 48, column: 8, offset: 1255 }
+                              start: { line: 49, column: 5, offset: 1251 },
+                              end: { line: 49, column: 8, offset: 1254 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 48, column: 4, offset: 1251 },
-                          end: { line: 48, column: 20, offset: 1267 }
+                          start: { line: 49, column: 4, offset: 1250 },
+                          end: { line: 49, column: 20, offset: 1266 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 48, column: 4, offset: 1251 },
-                      end: { line: 48, column: 20, offset: 1267 }
+                      start: { line: 49, column: 4, offset: 1250 },
+                      end: { line: 49, column: 20, offset: 1266 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 48, column: 2, offset: 1249 },
-                  end: { line: 48, column: 20, offset: 1267 }
+                  start: { line: 49, column: 2, offset: 1248 },
+                  end: { line: 49, column: 20, offset: 1266 }
                 }
               },
               {
@@ -55208,26 +55324,26 @@ export default [
                             type: 'text',
                             value: 'assign',
                             position: {
-                              start: { line: 49, column: 5, offset: 1272 },
-                              end: { line: 49, column: 11, offset: 1278 }
+                              start: { line: 50, column: 5, offset: 1271 },
+                              end: { line: 50, column: 11, offset: 1277 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 49, column: 4, offset: 1271 },
-                          end: { line: 49, column: 26, offset: 1293 }
+                          start: { line: 50, column: 4, offset: 1270 },
+                          end: { line: 50, column: 26, offset: 1292 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 49, column: 4, offset: 1271 },
-                      end: { line: 49, column: 26, offset: 1293 }
+                      start: { line: 50, column: 4, offset: 1270 },
+                      end: { line: 50, column: 26, offset: 1292 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 49, column: 2, offset: 1269 },
-                  end: { line: 49, column: 26, offset: 1293 }
+                  start: { line: 50, column: 2, offset: 1268 },
+                  end: { line: 50, column: 26, offset: 1292 }
                 }
               },
               {
@@ -55247,26 +55363,26 @@ export default [
                             type: 'text',
                             value: 'get',
                             position: {
-                              start: { line: 50, column: 5, offset: 1298 },
-                              end: { line: 50, column: 8, offset: 1301 }
+                              start: { line: 51, column: 5, offset: 1297 },
+                              end: { line: 51, column: 8, offset: 1300 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 50, column: 4, offset: 1297 },
-                          end: { line: 50, column: 20, offset: 1313 }
+                          start: { line: 51, column: 4, offset: 1296 },
+                          end: { line: 51, column: 20, offset: 1312 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 50, column: 4, offset: 1297 },
-                      end: { line: 50, column: 20, offset: 1313 }
+                      start: { line: 51, column: 4, offset: 1296 },
+                      end: { line: 51, column: 20, offset: 1312 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 50, column: 2, offset: 1295 },
-                  end: { line: 50, column: 20, offset: 1313 }
+                  start: { line: 51, column: 2, offset: 1294 },
+                  end: { line: 51, column: 20, offset: 1312 }
                 }
               },
               {
@@ -55286,26 +55402,26 @@ export default [
                             type: 'text',
                             value: 'pick',
                             position: {
-                              start: { line: 51, column: 5, offset: 1318 },
-                              end: { line: 51, column: 9, offset: 1322 }
+                              start: { line: 52, column: 5, offset: 1317 },
+                              end: { line: 52, column: 9, offset: 1321 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 51, column: 4, offset: 1317 },
-                          end: { line: 51, column: 22, offset: 1335 }
+                          start: { line: 52, column: 4, offset: 1316 },
+                          end: { line: 52, column: 22, offset: 1334 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 51, column: 4, offset: 1317 },
-                      end: { line: 51, column: 22, offset: 1335 }
+                      start: { line: 52, column: 4, offset: 1316 },
+                      end: { line: 52, column: 22, offset: 1334 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 51, column: 2, offset: 1315 },
-                  end: { line: 51, column: 22, offset: 1335 }
+                  start: { line: 52, column: 2, offset: 1314 },
+                  end: { line: 52, column: 22, offset: 1334 }
                 }
               },
               {
@@ -55325,26 +55441,26 @@ export default [
                             type: 'text',
                             value: 'omit',
                             position: {
-                              start: { line: 52, column: 5, offset: 1340 },
-                              end: { line: 52, column: 9, offset: 1344 }
+                              start: { line: 53, column: 5, offset: 1339 },
+                              end: { line: 53, column: 9, offset: 1343 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 52, column: 4, offset: 1339 },
-                          end: { line: 52, column: 22, offset: 1357 }
+                          start: { line: 53, column: 4, offset: 1338 },
+                          end: { line: 53, column: 22, offset: 1356 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 52, column: 4, offset: 1339 },
-                      end: { line: 52, column: 22, offset: 1357 }
+                      start: { line: 53, column: 4, offset: 1338 },
+                      end: { line: 53, column: 22, offset: 1356 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 52, column: 2, offset: 1337 },
-                  end: { line: 52, column: 22, offset: 1357 }
+                  start: { line: 53, column: 2, offset: 1336 },
+                  end: { line: 53, column: 22, offset: 1356 }
                 }
               },
               {
@@ -55364,38 +55480,38 @@ export default [
                             type: 'text',
                             value: 'forEach',
                             position: {
-                              start: { line: 53, column: 5, offset: 1362 },
-                              end: { line: 53, column: 12, offset: 1369 }
+                              start: { line: 54, column: 5, offset: 1361 },
+                              end: { line: 54, column: 12, offset: 1368 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 53, column: 4, offset: 1361 },
-                          end: { line: 53, column: 28, offset: 1385 }
+                          start: { line: 54, column: 4, offset: 1360 },
+                          end: { line: 54, column: 28, offset: 1384 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 53, column: 4, offset: 1361 },
-                      end: { line: 53, column: 28, offset: 1385 }
+                      start: { line: 54, column: 4, offset: 1360 },
+                      end: { line: 54, column: 28, offset: 1384 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 53, column: 2, offset: 1359 },
-                  end: { line: 53, column: 28, offset: 1385 }
+                  start: { line: 54, column: 2, offset: 1358 },
+                  end: { line: 54, column: 28, offset: 1384 }
                 }
               }
             ],
             position: {
-              start: { line: 47, column: 2, offset: 1227 },
-              end: { line: 53, column: 28, offset: 1385 }
+              start: { line: 48, column: 2, offset: 1226 },
+              end: { line: 54, column: 28, offset: 1384 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 53, column: 28, offset: 1385 }
+          end: { line: 54, column: 28, offset: 1384 }
         }
       },
       since: {
@@ -55460,10 +55576,11 @@ export default [
       '`some` supports a lazy interface for composability.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'pipe([1, 2, 3], [\n' +
+      'pipe(\n' +
+      '  [1, 2, 3],\n' +
       '  some(number => number < 5),\n' +
-      '  console.log,\n' +
-      '])\n' +
+      '  console.log\n' +
+      ')\n' +
       '```\n' +
       '\n' +
       'If the foldable is a promise, it is resolved for its value before further execution for the immediate interface only.\n' +
@@ -55819,13 +55936,10 @@ export default [
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'pipe([1, 2, 3], [\n' +
-              '  some(number => number < 5),\n' +
-              '  console.log,\n' +
-              '])',
+            value: 'pipe(\n  [1, 2, 3],\n  some(number => number < 5),\n  console.log\n)',
             position: {
               start: { line: 24, column: 1, offset: 521 },
-              end: { line: 29, column: 4, offset: 617 }
+              end: { line: 30, column: 4, offset: 616 }
             }
           },
           {
@@ -55835,14 +55949,14 @@ export default [
                 type: 'text',
                 value: 'If the foldable is a promise, it is resolved for its value before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 31, column: 1, offset: 619 },
-                  end: { line: 31, column: 118, offset: 736 }
+                  start: { line: 32, column: 1, offset: 618 },
+                  end: { line: 32, column: 118, offset: 735 }
                 }
               }
             ],
             position: {
-              start: { line: 31, column: 1, offset: 619 },
-              end: { line: 31, column: 118, offset: 736 }
+              start: { line: 32, column: 1, offset: 618 },
+              end: { line: 32, column: 118, offset: 735 }
             }
           },
           {
@@ -55851,8 +55965,8 @@ export default [
             meta: '[playground]',
             value: 'some(Promise.resolve([1, 2, 3, 4, 5]), n => n > 6).then(console.log)',
             position: {
-              start: { line: 33, column: 1, offset: 738 },
-              end: { line: 35, column: 4, offset: 837 }
+              start: { line: 34, column: 1, offset: 737 },
+              end: { line: 36, column: 4, offset: 836 }
             }
           },
           {
@@ -55862,14 +55976,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 37, column: 1, offset: 839 },
-                  end: { line: 37, column: 10, offset: 848 }
+                  start: { line: 38, column: 1, offset: 838 },
+                  end: { line: 38, column: 10, offset: 847 }
                 }
               }
             ],
             position: {
-              start: { line: 37, column: 1, offset: 839 },
-              end: { line: 37, column: 10, offset: 848 }
+              start: { line: 38, column: 1, offset: 838 },
+              end: { line: 38, column: 10, offset: 847 }
             }
           },
           {
@@ -55895,26 +56009,26 @@ export default [
                             type: 'text',
                             value: 'map',
                             position: {
-                              start: { line: 38, column: 5, offset: 853 },
-                              end: { line: 38, column: 8, offset: 856 }
+                              start: { line: 39, column: 5, offset: 852 },
+                              end: { line: 39, column: 8, offset: 855 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 38, column: 4, offset: 852 },
-                          end: { line: 38, column: 20, offset: 868 }
+                          start: { line: 39, column: 4, offset: 851 },
+                          end: { line: 39, column: 20, offset: 867 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 38, column: 4, offset: 852 },
-                      end: { line: 38, column: 20, offset: 868 }
+                      start: { line: 39, column: 4, offset: 851 },
+                      end: { line: 39, column: 20, offset: 867 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 38, column: 2, offset: 850 },
-                  end: { line: 38, column: 20, offset: 868 }
+                  start: { line: 39, column: 2, offset: 849 },
+                  end: { line: 39, column: 20, offset: 867 }
                 }
               },
               {
@@ -55934,26 +56048,26 @@ export default [
                             type: 'text',
                             value: 'every',
                             position: {
-                              start: { line: 39, column: 5, offset: 873 },
-                              end: { line: 39, column: 10, offset: 878 }
+                              start: { line: 40, column: 5, offset: 872 },
+                              end: { line: 40, column: 10, offset: 877 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 39, column: 4, offset: 872 },
-                          end: { line: 39, column: 24, offset: 892 }
+                          start: { line: 40, column: 4, offset: 871 },
+                          end: { line: 40, column: 24, offset: 891 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 39, column: 4, offset: 872 },
-                      end: { line: 39, column: 24, offset: 892 }
+                      start: { line: 40, column: 4, offset: 871 },
+                      end: { line: 40, column: 24, offset: 891 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 39, column: 2, offset: 870 },
-                  end: { line: 39, column: 24, offset: 892 }
+                  start: { line: 40, column: 2, offset: 869 },
+                  end: { line: 40, column: 24, offset: 891 }
                 }
               },
               {
@@ -55973,38 +56087,38 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 40, column: 5, offset: 897 },
-                              end: { line: 40, column: 8, offset: 900 }
+                              start: { line: 41, column: 5, offset: 896 },
+                              end: { line: 41, column: 8, offset: 899 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 40, column: 4, offset: 896 },
-                          end: { line: 40, column: 20, offset: 912 }
+                          start: { line: 41, column: 4, offset: 895 },
+                          end: { line: 41, column: 20, offset: 911 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 40, column: 4, offset: 896 },
-                      end: { line: 40, column: 20, offset: 912 }
+                      start: { line: 41, column: 4, offset: 895 },
+                      end: { line: 41, column: 20, offset: 911 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 40, column: 2, offset: 894 },
-                  end: { line: 40, column: 20, offset: 912 }
+                  start: { line: 41, column: 2, offset: 893 },
+                  end: { line: 41, column: 20, offset: 911 }
                 }
               }
             ],
             position: {
-              start: { line: 38, column: 2, offset: 850 },
-              end: { line: 40, column: 20, offset: 912 }
+              start: { line: 39, column: 2, offset: 849 },
+              end: { line: 41, column: 20, offset: 911 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 40, column: 20, offset: 912 }
+          end: { line: 41, column: 20, offset: 911 }
         }
       },
       execution: {
@@ -56757,11 +56871,11 @@ export default [
     description: 'Calls a function with provided arguments, returning the first argument. The return value of the function call is discarded.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'const pipeline = pipe([\n' +
+      'const pipeline = pipe(\n' +
       '  tap(value => console.log(value)),\n' +
       "  tap(value => console.log(value + 'b')),\n" +
       "  tap(value => console.log(value + 'bc')),\n" +
-      '])\n' +
+      ')\n' +
       '\n' +
       "pipeline('a')\n" +
       '```\n' +
@@ -56851,16 +56965,16 @@ export default [
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'const pipeline = pipe([\n' +
+            value: 'const pipeline = pipe(\n' +
               '  tap(value => console.log(value)),\n' +
               "  tap(value => console.log(value + 'b')),\n" +
               "  tap(value => console.log(value + 'bc')),\n" +
-              '])\n' +
+              ')\n' +
               '\n' +
               "pipeline('a')",
             position: {
               start: { line: 3, column: 1, offset: 125 },
-              end: { line: 11, column: 4, offset: 318 }
+              end: { line: 11, column: 4, offset: 316 }
             }
           },
           {
@@ -56870,30 +56984,30 @@ export default [
                 type: 'text',
                 value: 'Any promises in ',
                 position: {
-                  start: { line: 13, column: 1, offset: 320 },
-                  end: { line: 13, column: 17, offset: 336 }
+                  start: { line: 13, column: 1, offset: 318 },
+                  end: { line: 13, column: 17, offset: 334 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'arguments',
                 position: {
-                  start: { line: 13, column: 17, offset: 336 },
-                  end: { line: 13, column: 28, offset: 347 }
+                  start: { line: 13, column: 17, offset: 334 },
+                  end: { line: 13, column: 28, offset: 345 }
                 }
               },
               {
                 type: 'text',
                 value: ' are resolved for their values before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 13, column: 28, offset: 347 },
-                  end: { line: 13, column: 117, offset: 436 }
+                  start: { line: 13, column: 28, offset: 345 },
+                  end: { line: 13, column: 117, offset: 434 }
                 }
               }
             ],
             position: {
-              start: { line: 13, column: 1, offset: 320 },
-              end: { line: 13, column: 117, offset: 436 }
+              start: { line: 13, column: 1, offset: 318 },
+              end: { line: 13, column: 117, offset: 434 }
             }
           },
           {
@@ -56902,8 +57016,8 @@ export default [
             meta: '[playground]',
             value: 'tap(Promise.resolve(1), Promise.resolve(2), 3, console.log)',
             position: {
-              start: { line: 15, column: 1, offset: 438 },
-              end: { line: 17, column: 4, offset: 528 }
+              start: { line: 15, column: 1, offset: 436 },
+              end: { line: 17, column: 4, offset: 526 }
             }
           },
           {
@@ -56913,14 +57027,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 19, column: 1, offset: 530 },
-                  end: { line: 19, column: 10, offset: 539 }
+                  start: { line: 19, column: 1, offset: 528 },
+                  end: { line: 19, column: 10, offset: 537 }
                 }
               }
             ],
             position: {
-              start: { line: 19, column: 1, offset: 530 },
-              end: { line: 19, column: 10, offset: 539 }
+              start: { line: 19, column: 1, offset: 528 },
+              end: { line: 19, column: 10, offset: 537 }
             }
           },
           {
@@ -56946,26 +57060,26 @@ export default [
                             type: 'text',
                             value: 'pipe',
                             position: {
-                              start: { line: 20, column: 5, offset: 544 },
-                              end: { line: 20, column: 9, offset: 548 }
+                              start: { line: 20, column: 5, offset: 542 },
+                              end: { line: 20, column: 9, offset: 546 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 20, column: 4, offset: 543 },
-                          end: { line: 20, column: 22, offset: 561 }
+                          start: { line: 20, column: 4, offset: 541 },
+                          end: { line: 20, column: 22, offset: 559 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 20, column: 4, offset: 543 },
-                      end: { line: 20, column: 22, offset: 561 }
+                      start: { line: 20, column: 4, offset: 541 },
+                      end: { line: 20, column: 22, offset: 559 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 20, column: 2, offset: 541 },
-                  end: { line: 20, column: 22, offset: 561 }
+                  start: { line: 20, column: 2, offset: 539 },
+                  end: { line: 20, column: 22, offset: 559 }
                 }
               },
               {
@@ -56985,26 +57099,26 @@ export default [
                             type: 'text',
                             value: 'compose',
                             position: {
-                              start: { line: 21, column: 5, offset: 566 },
-                              end: { line: 21, column: 12, offset: 573 }
+                              start: { line: 21, column: 5, offset: 564 },
+                              end: { line: 21, column: 12, offset: 571 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 21, column: 4, offset: 565 },
-                          end: { line: 21, column: 28, offset: 589 }
+                          start: { line: 21, column: 4, offset: 563 },
+                          end: { line: 21, column: 28, offset: 587 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 21, column: 4, offset: 565 },
-                      end: { line: 21, column: 28, offset: 589 }
+                      start: { line: 21, column: 4, offset: 563 },
+                      end: { line: 21, column: 28, offset: 587 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 21, column: 2, offset: 563 },
-                  end: { line: 21, column: 28, offset: 589 }
+                  start: { line: 21, column: 2, offset: 561 },
+                  end: { line: 21, column: 28, offset: 587 }
                 }
               },
               {
@@ -57024,26 +57138,26 @@ export default [
                             type: 'text',
                             value: 'tap.if',
                             position: {
-                              start: { line: 22, column: 5, offset: 594 },
-                              end: { line: 22, column: 11, offset: 600 }
+                              start: { line: 22, column: 5, offset: 592 },
+                              end: { line: 22, column: 11, offset: 598 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 22, column: 4, offset: 593 },
-                          end: { line: 22, column: 26, offset: 615 }
+                          start: { line: 22, column: 4, offset: 591 },
+                          end: { line: 22, column: 26, offset: 613 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 22, column: 4, offset: 593 },
-                      end: { line: 22, column: 26, offset: 615 }
+                      start: { line: 22, column: 4, offset: 591 },
+                      end: { line: 22, column: 26, offset: 613 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 22, column: 2, offset: 591 },
-                  end: { line: 22, column: 26, offset: 615 }
+                  start: { line: 22, column: 2, offset: 589 },
+                  end: { line: 22, column: 26, offset: 613 }
                 }
               },
               {
@@ -57063,26 +57177,26 @@ export default [
                             type: 'text',
                             value: 'switchCase',
                             position: {
-                              start: { line: 23, column: 5, offset: 620 },
-                              end: { line: 23, column: 15, offset: 630 }
+                              start: { line: 23, column: 5, offset: 618 },
+                              end: { line: 23, column: 15, offset: 628 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 23, column: 4, offset: 619 },
-                          end: { line: 23, column: 34, offset: 649 }
+                          start: { line: 23, column: 4, offset: 617 },
+                          end: { line: 23, column: 34, offset: 647 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 23, column: 4, offset: 619 },
-                      end: { line: 23, column: 34, offset: 649 }
+                      start: { line: 23, column: 4, offset: 617 },
+                      end: { line: 23, column: 34, offset: 647 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 23, column: 2, offset: 617 },
-                  end: { line: 23, column: 34, offset: 649 }
+                  start: { line: 23, column: 2, offset: 615 },
+                  end: { line: 23, column: 34, offset: 647 }
                 }
               },
               {
@@ -57102,38 +57216,38 @@ export default [
                             type: 'text',
                             value: 'tryCatch',
                             position: {
-                              start: { line: 24, column: 5, offset: 654 },
-                              end: { line: 24, column: 13, offset: 662 }
+                              start: { line: 24, column: 5, offset: 652 },
+                              end: { line: 24, column: 13, offset: 660 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 24, column: 4, offset: 653 },
-                          end: { line: 24, column: 30, offset: 679 }
+                          start: { line: 24, column: 4, offset: 651 },
+                          end: { line: 24, column: 30, offset: 677 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 24, column: 4, offset: 653 },
-                      end: { line: 24, column: 30, offset: 679 }
+                      start: { line: 24, column: 4, offset: 651 },
+                      end: { line: 24, column: 30, offset: 677 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 24, column: 2, offset: 651 },
-                  end: { line: 24, column: 30, offset: 679 }
+                  start: { line: 24, column: 2, offset: 649 },
+                  end: { line: 24, column: 30, offset: 677 }
                 }
               }
             ],
             position: {
-              start: { line: 20, column: 2, offset: 541 },
-              end: { line: 24, column: 30, offset: 679 }
+              start: { line: 20, column: 2, offset: 539 },
+              end: { line: 24, column: 30, offset: 677 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 24, column: 30, offset: 679 }
+          end: { line: 24, column: 30, offset: 677 }
         }
       }
     },
@@ -58654,10 +58768,10 @@ export default [
       '\n' +
       'const isOdd = number => number % 2 == 1\n' +
       '\n' +
-      'const squaredOdds = compose([\n' +
+      'const squaredOdds = compose(\n' +
       '  Transducer.filter(isOdd),\n' +
-      '  Transducer.map(square),\n' +
-      '])\n' +
+      '  Transducer.map(square)\n' +
+      ')\n' +
       '\n' +
       'const array = [1, 2, 3, 4, 5]\n' +
       '\n' +
@@ -58766,7 +58880,7 @@ export default [
       'Node.js `process.stdout`, a writable stream (implements the `write` method), may be the semigroup for `transform`\n' +
       '\n' +
       '```javascript\n' +
-      'const { pipe, compose, transform } = rubico\n' +
+      'const { compose, transform } = rubico\n' +
       '// global Transducer\n' +
       '\n' +
       'const square = number => number ** 2\n' +
@@ -58785,10 +58899,10 @@ export default [
       '\n' +
       'transform(\n' +
       '  streamRandomInts(10),\n' +
-      '  compose([\n' +
+      '  compose(\n' +
       '    Transducer.map(square),\n' +
-      '    Transducer.map(toString),\n' +
-      '  ]),\n' +
+      '    Transducer.map(toString)\n' +
+      '  ),\n' +
       '  process.stdout // 2893600784289441449001600409684644624324923044411225\n' +
       ')\n' +
       '```\n' +
@@ -58946,10 +59060,10 @@ export default [
               '\n' +
               'const isOdd = number => number % 2 == 1\n' +
               '\n' +
-              'const squaredOdds = compose([\n' +
+              'const squaredOdds = compose(\n' +
               '  Transducer.filter(isOdd),\n' +
-              '  Transducer.map(square),\n' +
-              '])\n' +
+              '  Transducer.map(square)\n' +
+              ')\n' +
               '\n' +
               'const array = [1, 2, 3, 4, 5]\n' +
               '\n' +
@@ -58974,7 +59088,7 @@ export default [
               'console.log(squaredOddsUint8Array)',
             position: {
               start: { line: 3, column: 1, offset: 122 },
-              end: { line: 34, column: 4, offset: 999 }
+              end: { line: 34, column: 4, offset: 996 }
             }
           },
           {
@@ -58984,14 +59098,14 @@ export default [
                 type: 'text',
                 value: 'The following data types are considered to be foldables:',
                 position: {
-                  start: { line: 36, column: 1, offset: 1001 },
-                  end: { line: 36, column: 57, offset: 1057 }
+                  start: { line: 36, column: 1, offset: 998 },
+                  end: { line: 36, column: 57, offset: 1054 }
                 }
               }
             ],
             position: {
-              start: { line: 36, column: 1, offset: 1001 },
-              end: { line: 36, column: 57, offset: 1057 }
+              start: { line: 36, column: 1, offset: 998 },
+              end: { line: 36, column: 57, offset: 1054 }
             }
           },
           {
@@ -59012,20 +59126,20 @@ export default [
                         type: 'inlineCode',
                         value: 'array',
                         position: {
-                          start: { line: 37, column: 4, offset: 1061 },
-                          end: { line: 37, column: 11, offset: 1068 }
+                          start: { line: 37, column: 4, offset: 1058 },
+                          end: { line: 37, column: 11, offset: 1065 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 37, column: 4, offset: 1061 },
-                      end: { line: 37, column: 11, offset: 1068 }
+                      start: { line: 37, column: 4, offset: 1058 },
+                      end: { line: 37, column: 11, offset: 1065 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 37, column: 2, offset: 1059 },
-                  end: { line: 37, column: 11, offset: 1068 }
+                  start: { line: 37, column: 2, offset: 1056 },
+                  end: { line: 37, column: 11, offset: 1065 }
                 }
               },
               {
@@ -59040,20 +59154,20 @@ export default [
                         type: 'inlineCode',
                         value: 'set',
                         position: {
-                          start: { line: 38, column: 4, offset: 1072 },
-                          end: { line: 38, column: 9, offset: 1077 }
+                          start: { line: 38, column: 4, offset: 1069 },
+                          end: { line: 38, column: 9, offset: 1074 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 38, column: 4, offset: 1072 },
-                      end: { line: 38, column: 9, offset: 1077 }
+                      start: { line: 38, column: 4, offset: 1069 },
+                      end: { line: 38, column: 9, offset: 1074 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 38, column: 2, offset: 1070 },
-                  end: { line: 38, column: 9, offset: 1077 }
+                  start: { line: 38, column: 2, offset: 1067 },
+                  end: { line: 38, column: 9, offset: 1074 }
                 }
               },
               {
@@ -59068,20 +59182,20 @@ export default [
                         type: 'inlineCode',
                         value: 'map',
                         position: {
-                          start: { line: 39, column: 4, offset: 1081 },
-                          end: { line: 39, column: 9, offset: 1086 }
+                          start: { line: 39, column: 4, offset: 1078 },
+                          end: { line: 39, column: 9, offset: 1083 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 39, column: 4, offset: 1081 },
-                      end: { line: 39, column: 9, offset: 1086 }
+                      start: { line: 39, column: 4, offset: 1078 },
+                      end: { line: 39, column: 9, offset: 1083 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 39, column: 2, offset: 1079 },
-                  end: { line: 39, column: 9, offset: 1086 }
+                  start: { line: 39, column: 2, offset: 1076 },
+                  end: { line: 39, column: 9, offset: 1083 }
                 }
               },
               {
@@ -59096,20 +59210,20 @@ export default [
                         type: 'inlineCode',
                         value: 'generator',
                         position: {
-                          start: { line: 40, column: 4, offset: 1090 },
-                          end: { line: 40, column: 15, offset: 1101 }
+                          start: { line: 40, column: 4, offset: 1087 },
+                          end: { line: 40, column: 15, offset: 1098 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 40, column: 4, offset: 1090 },
-                      end: { line: 40, column: 15, offset: 1101 }
+                      start: { line: 40, column: 4, offset: 1087 },
+                      end: { line: 40, column: 15, offset: 1098 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 40, column: 2, offset: 1088 },
-                  end: { line: 40, column: 15, offset: 1101 }
+                  start: { line: 40, column: 2, offset: 1085 },
+                  end: { line: 40, column: 15, offset: 1098 }
                 }
               },
               {
@@ -59124,20 +59238,20 @@ export default [
                         type: 'inlineCode',
                         value: 'async generator',
                         position: {
-                          start: { line: 41, column: 4, offset: 1105 },
-                          end: { line: 41, column: 21, offset: 1122 }
+                          start: { line: 41, column: 4, offset: 1102 },
+                          end: { line: 41, column: 21, offset: 1119 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 41, column: 4, offset: 1105 },
-                      end: { line: 41, column: 21, offset: 1122 }
+                      start: { line: 41, column: 4, offset: 1102 },
+                      end: { line: 41, column: 21, offset: 1119 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 41, column: 2, offset: 1103 },
-                  end: { line: 41, column: 21, offset: 1122 }
+                  start: { line: 41, column: 2, offset: 1100 },
+                  end: { line: 41, column: 21, offset: 1119 }
                 }
               },
               {
@@ -59152,20 +59266,20 @@ export default [
                         type: 'inlineCode',
                         value: 'object with .reduce method',
                         position: {
-                          start: { line: 42, column: 4, offset: 1126 },
-                          end: { line: 42, column: 32, offset: 1154 }
+                          start: { line: 42, column: 4, offset: 1123 },
+                          end: { line: 42, column: 32, offset: 1151 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 42, column: 4, offset: 1126 },
-                      end: { line: 42, column: 32, offset: 1154 }
+                      start: { line: 42, column: 4, offset: 1123 },
+                      end: { line: 42, column: 32, offset: 1151 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 42, column: 2, offset: 1124 },
-                  end: { line: 42, column: 32, offset: 1154 }
+                  start: { line: 42, column: 2, offset: 1121 },
+                  end: { line: 42, column: 32, offset: 1151 }
                 }
               },
               {
@@ -59180,26 +59294,26 @@ export default [
                         type: 'inlineCode',
                         value: 'object',
                         position: {
-                          start: { line: 43, column: 4, offset: 1158 },
-                          end: { line: 43, column: 12, offset: 1166 }
+                          start: { line: 43, column: 4, offset: 1155 },
+                          end: { line: 43, column: 12, offset: 1163 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 43, column: 4, offset: 1158 },
-                      end: { line: 43, column: 12, offset: 1166 }
+                      start: { line: 43, column: 4, offset: 1155 },
+                      end: { line: 43, column: 12, offset: 1163 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 43, column: 2, offset: 1156 },
-                  end: { line: 43, column: 12, offset: 1166 }
+                  start: { line: 43, column: 2, offset: 1153 },
+                  end: { line: 43, column: 12, offset: 1163 }
                 }
               }
             ],
             position: {
-              start: { line: 37, column: 2, offset: 1059 },
-              end: { line: 43, column: 12, offset: 1166 }
+              start: { line: 37, column: 2, offset: 1056 },
+              end: { line: 43, column: 12, offset: 1163 }
             }
           },
           {
@@ -59209,30 +59323,30 @@ export default [
                 type: 'text',
                 value: 'The transducer defines the transformation done by ',
                 position: {
-                  start: { line: 45, column: 1, offset: 1168 },
-                  end: { line: 45, column: 51, offset: 1218 }
+                  start: { line: 45, column: 1, offset: 1165 },
+                  end: { line: 45, column: 51, offset: 1215 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'transform',
                 position: {
-                  start: { line: 45, column: 51, offset: 1218 },
-                  end: { line: 45, column: 62, offset: 1229 }
+                  start: { line: 45, column: 51, offset: 1215 },
+                  end: { line: 45, column: 62, offset: 1226 }
                 }
               },
               {
                 type: 'text',
                 value: '. In a transformation, each item of the foldable is processed by the transducer in series.',
                 position: {
-                  start: { line: 45, column: 62, offset: 1229 },
-                  end: { line: 45, column: 152, offset: 1319 }
+                  start: { line: 45, column: 62, offset: 1226 },
+                  end: { line: 45, column: 152, offset: 1316 }
                 }
               }
             ],
             position: {
-              start: { line: 45, column: 1, offset: 1168 },
-              end: { line: 45, column: 152, offset: 1319 }
+              start: { line: 45, column: 1, offset: 1165 },
+              end: { line: 45, column: 152, offset: 1316 }
             }
           },
           {
@@ -59242,8 +59356,8 @@ export default [
             value: 'type Reducer = (accumulator any, value any)=>(nextAccumulator Promise|any)\n' +
               'type Transducer = Reducer=>Reducer',
             position: {
-              start: { line: 47, column: 1, offset: 1321 },
-              end: { line: 50, column: 4, offset: 1463 }
+              start: { line: 47, column: 1, offset: 1318 },
+              end: { line: 50, column: 4, offset: 1460 }
             }
           },
           {
@@ -59253,14 +59367,14 @@ export default [
                 type: 'text',
                 value: 'The following data types are considered to be semigroups:',
                 position: {
-                  start: { line: 52, column: 1, offset: 1465 },
-                  end: { line: 52, column: 58, offset: 1522 }
+                  start: { line: 52, column: 1, offset: 1462 },
+                  end: { line: 52, column: 58, offset: 1519 }
                 }
               }
             ],
             position: {
-              start: { line: 52, column: 1, offset: 1465 },
-              end: { line: 52, column: 58, offset: 1522 }
+              start: { line: 52, column: 1, offset: 1462 },
+              end: { line: 52, column: 58, offset: 1519 }
             }
           },
           {
@@ -59281,20 +59395,20 @@ export default [
                         type: 'inlineCode',
                         value: 'array',
                         position: {
-                          start: { line: 53, column: 4, offset: 1526 },
-                          end: { line: 53, column: 11, offset: 1533 }
+                          start: { line: 53, column: 4, offset: 1523 },
+                          end: { line: 53, column: 11, offset: 1530 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 53, column: 4, offset: 1526 },
-                      end: { line: 53, column: 11, offset: 1533 }
+                      start: { line: 53, column: 4, offset: 1523 },
+                      end: { line: 53, column: 11, offset: 1530 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 53, column: 2, offset: 1524 },
-                  end: { line: 53, column: 11, offset: 1533 }
+                  start: { line: 53, column: 2, offset: 1521 },
+                  end: { line: 53, column: 11, offset: 1530 }
                 }
               },
               {
@@ -59309,20 +59423,20 @@ export default [
                         type: 'inlineCode',
                         value: 'string',
                         position: {
-                          start: { line: 54, column: 4, offset: 1537 },
-                          end: { line: 54, column: 12, offset: 1545 }
+                          start: { line: 54, column: 4, offset: 1534 },
+                          end: { line: 54, column: 12, offset: 1542 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 54, column: 4, offset: 1537 },
-                      end: { line: 54, column: 12, offset: 1545 }
+                      start: { line: 54, column: 4, offset: 1534 },
+                      end: { line: 54, column: 12, offset: 1542 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 54, column: 2, offset: 1535 },
-                  end: { line: 54, column: 12, offset: 1545 }
+                  start: { line: 54, column: 2, offset: 1532 },
+                  end: { line: 54, column: 12, offset: 1542 }
                 }
               },
               {
@@ -59337,20 +59451,20 @@ export default [
                         type: 'inlineCode',
                         value: 'set',
                         position: {
-                          start: { line: 55, column: 4, offset: 1549 },
-                          end: { line: 55, column: 9, offset: 1554 }
+                          start: { line: 55, column: 4, offset: 1546 },
+                          end: { line: 55, column: 9, offset: 1551 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1549 },
-                      end: { line: 55, column: 9, offset: 1554 }
+                      start: { line: 55, column: 4, offset: 1546 },
+                      end: { line: 55, column: 9, offset: 1551 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1547 },
-                  end: { line: 55, column: 9, offset: 1554 }
+                  start: { line: 55, column: 2, offset: 1544 },
+                  end: { line: 55, column: 9, offset: 1551 }
                 }
               },
               {
@@ -59365,20 +59479,20 @@ export default [
                         type: 'inlineCode',
                         value: 'binary',
                         position: {
-                          start: { line: 56, column: 4, offset: 1558 },
-                          end: { line: 56, column: 12, offset: 1566 }
+                          start: { line: 56, column: 4, offset: 1555 },
+                          end: { line: 56, column: 12, offset: 1563 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1558 },
-                      end: { line: 56, column: 12, offset: 1566 }
+                      start: { line: 56, column: 4, offset: 1555 },
+                      end: { line: 56, column: 12, offset: 1563 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1556 },
-                  end: { line: 56, column: 12, offset: 1566 }
+                  start: { line: 56, column: 2, offset: 1553 },
+                  end: { line: 56, column: 12, offset: 1563 }
                 }
               },
               {
@@ -59393,20 +59507,20 @@ export default [
                         type: 'inlineCode',
                         value: '{ concat: function }',
                         position: {
-                          start: { line: 57, column: 4, offset: 1570 },
-                          end: { line: 57, column: 26, offset: 1592 }
+                          start: { line: 57, column: 4, offset: 1567 },
+                          end: { line: 57, column: 26, offset: 1589 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 57, column: 4, offset: 1570 },
-                      end: { line: 57, column: 26, offset: 1592 }
+                      start: { line: 57, column: 4, offset: 1567 },
+                      end: { line: 57, column: 26, offset: 1589 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 57, column: 2, offset: 1568 },
-                  end: { line: 57, column: 26, offset: 1592 }
+                  start: { line: 57, column: 2, offset: 1565 },
+                  end: { line: 57, column: 26, offset: 1589 }
                 }
               },
               {
@@ -59421,20 +59535,20 @@ export default [
                         type: 'inlineCode',
                         value: '{ write: function }',
                         position: {
-                          start: { line: 58, column: 4, offset: 1596 },
-                          end: { line: 58, column: 25, offset: 1617 }
+                          start: { line: 58, column: 4, offset: 1593 },
+                          end: { line: 58, column: 25, offset: 1614 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 58, column: 4, offset: 1596 },
-                      end: { line: 58, column: 25, offset: 1617 }
+                      start: { line: 58, column: 4, offset: 1593 },
+                      end: { line: 58, column: 25, offset: 1614 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 58, column: 2, offset: 1594 },
-                  end: { line: 58, column: 25, offset: 1617 }
+                  start: { line: 58, column: 2, offset: 1591 },
+                  end: { line: 58, column: 25, offset: 1614 }
                 }
               },
               {
@@ -59449,26 +59563,26 @@ export default [
                         type: 'inlineCode',
                         value: 'object',
                         position: {
-                          start: { line: 59, column: 4, offset: 1621 },
-                          end: { line: 59, column: 12, offset: 1629 }
+                          start: { line: 59, column: 4, offset: 1618 },
+                          end: { line: 59, column: 12, offset: 1626 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 59, column: 4, offset: 1621 },
-                      end: { line: 59, column: 12, offset: 1629 }
+                      start: { line: 59, column: 4, offset: 1618 },
+                      end: { line: 59, column: 12, offset: 1626 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 59, column: 2, offset: 1619 },
-                  end: { line: 59, column: 12, offset: 1629 }
+                  start: { line: 59, column: 2, offset: 1616 },
+                  end: { line: 59, column: 12, offset: 1626 }
                 }
               }
             ],
             position: {
-              start: { line: 53, column: 2, offset: 1524 },
-              end: { line: 59, column: 12, offset: 1629 }
+              start: { line: 53, column: 2, offset: 1521 },
+              end: { line: 59, column: 12, offset: 1626 }
             }
           },
           {
@@ -59478,14 +59592,14 @@ export default [
                 type: 'text',
                 value: 'The concatenation operation changes depending on the provided semigroup:',
                 position: {
-                  start: { line: 61, column: 1, offset: 1631 },
-                  end: { line: 61, column: 73, offset: 1703 }
+                  start: { line: 61, column: 1, offset: 1628 },
+                  end: { line: 61, column: 73, offset: 1700 }
                 }
               }
             ],
             position: {
-              start: { line: 61, column: 1, offset: 1631 },
-              end: { line: 61, column: 73, offset: 1703 }
+              start: { line: 61, column: 1, offset: 1628 },
+              end: { line: 61, column: 73, offset: 1700 }
             }
           },
           {
@@ -59495,14 +59609,14 @@ export default [
                 type: 'text',
                 value: 'If the semigroup is an array, concatenation is defined as:',
                 position: {
-                  start: { line: 63, column: 1, offset: 1705 },
-                  end: { line: 63, column: 59, offset: 1763 }
+                  start: { line: 63, column: 1, offset: 1702 },
+                  end: { line: 63, column: 59, offset: 1760 }
                 }
               }
             ],
             position: {
-              start: { line: 63, column: 1, offset: 1705 },
-              end: { line: 63, column: 59, offset: 1763 }
+              start: { line: 63, column: 1, offset: 1702 },
+              end: { line: 63, column: 59, offset: 1760 }
             }
           },
           {
@@ -59511,8 +59625,8 @@ export default [
             meta: null,
             value: 'nextAccumulator = accumulator.concat(values)',
             position: {
-              start: { line: 64, column: 1, offset: 1764 },
-              end: { line: 66, column: 4, offset: 1826 }
+              start: { line: 64, column: 1, offset: 1761 },
+              end: { line: 66, column: 4, offset: 1823 }
             }
           },
           {
@@ -59522,14 +59636,14 @@ export default [
                 type: 'text',
                 value: 'If the semigroup is a string, concatenation is defined as:',
                 position: {
-                  start: { line: 68, column: 1, offset: 1828 },
-                  end: { line: 68, column: 59, offset: 1886 }
+                  start: { line: 68, column: 1, offset: 1825 },
+                  end: { line: 68, column: 59, offset: 1883 }
                 }
               }
             ],
             position: {
-              start: { line: 68, column: 1, offset: 1828 },
-              end: { line: 68, column: 59, offset: 1886 }
+              start: { line: 68, column: 1, offset: 1825 },
+              end: { line: 68, column: 59, offset: 1883 }
             }
           },
           {
@@ -59538,8 +59652,8 @@ export default [
             meta: null,
             value: 'nextAccumulator = accumulator + values',
             position: {
-              start: { line: 69, column: 1, offset: 1887 },
-              end: { line: 71, column: 4, offset: 1943 }
+              start: { line: 69, column: 1, offset: 1884 },
+              end: { line: 71, column: 4, offset: 1940 }
             }
           },
           {
@@ -59549,14 +59663,14 @@ export default [
                 type: 'text',
                 value: 'If the semigroup is a set, concatenation is defined as:',
                 position: {
-                  start: { line: 73, column: 1, offset: 1945 },
-                  end: { line: 73, column: 56, offset: 2000 }
+                  start: { line: 73, column: 1, offset: 1942 },
+                  end: { line: 73, column: 56, offset: 1997 }
                 }
               }
             ],
             position: {
-              start: { line: 73, column: 1, offset: 1945 },
-              end: { line: 73, column: 56, offset: 2000 }
+              start: { line: 73, column: 1, offset: 1942 },
+              end: { line: 73, column: 56, offset: 1997 }
             }
           },
           {
@@ -59565,8 +59679,8 @@ export default [
             meta: null,
             value: 'nextAccumulator = accumulator.add(...values)',
             position: {
-              start: { line: 74, column: 1, offset: 2001 },
-              end: { line: 76, column: 4, offset: 2063 }
+              start: { line: 74, column: 1, offset: 1998 },
+              end: { line: 76, column: 4, offset: 2060 }
             }
           },
           {
@@ -59576,14 +59690,14 @@ export default [
                 type: 'text',
                 value: 'If the semigroup is binary, concatenation is defined as:',
                 position: {
-                  start: { line: 78, column: 1, offset: 2065 },
-                  end: { line: 78, column: 57, offset: 2121 }
+                  start: { line: 78, column: 1, offset: 2062 },
+                  end: { line: 78, column: 57, offset: 2118 }
                 }
               }
             ],
             position: {
-              start: { line: 78, column: 1, offset: 2065 },
-              end: { line: 78, column: 57, offset: 2121 }
+              start: { line: 78, column: 1, offset: 2062 },
+              end: { line: 78, column: 57, offset: 2118 }
             }
           },
           {
@@ -59594,8 +59708,8 @@ export default [
               'nextAccumulator.set(accumulator)\n' +
               'nextAccumulator.set(values, accumulator.length)',
             position: {
-              start: { line: 79, column: 1, offset: 2122 },
-              end: { line: 83, column: 4, offset: 2302 }
+              start: { line: 79, column: 1, offset: 2119 },
+              end: { line: 83, column: 4, offset: 2299 }
             }
           },
           {
@@ -59605,30 +59719,30 @@ export default [
                 type: 'text',
                 value: 'If the semigroup is an object with a ',
                 position: {
-                  start: { line: 85, column: 1, offset: 2304 },
-                  end: { line: 85, column: 38, offset: 2341 }
+                  start: { line: 85, column: 1, offset: 2301 },
+                  end: { line: 85, column: 38, offset: 2338 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: '.concat',
                 position: {
-                  start: { line: 85, column: 38, offset: 2341 },
-                  end: { line: 85, column: 47, offset: 2350 }
+                  start: { line: 85, column: 38, offset: 2338 },
+                  end: { line: 85, column: 47, offset: 2347 }
                 }
               },
               {
                 type: 'text',
                 value: ' method, concatenation is defined as:',
                 position: {
-                  start: { line: 85, column: 47, offset: 2350 },
-                  end: { line: 85, column: 84, offset: 2387 }
+                  start: { line: 85, column: 47, offset: 2347 },
+                  end: { line: 85, column: 84, offset: 2384 }
                 }
               }
             ],
             position: {
-              start: { line: 85, column: 1, offset: 2304 },
-              end: { line: 85, column: 84, offset: 2387 }
+              start: { line: 85, column: 1, offset: 2301 },
+              end: { line: 85, column: 84, offset: 2384 }
             }
           },
           {
@@ -59637,8 +59751,8 @@ export default [
             meta: null,
             value: 'nextAccumulator = accumulator\naccumulator.concat(values)',
             position: {
-              start: { line: 86, column: 1, offset: 2388 },
-              end: { line: 89, column: 4, offset: 2462 }
+              start: { line: 86, column: 1, offset: 2385 },
+              end: { line: 89, column: 4, offset: 2459 }
             }
           },
           {
@@ -59648,30 +59762,30 @@ export default [
                 type: 'text',
                 value: 'If the semigroup is an object with a ',
                 position: {
-                  start: { line: 91, column: 1, offset: 2464 },
-                  end: { line: 91, column: 38, offset: 2501 }
+                  start: { line: 91, column: 1, offset: 2461 },
+                  end: { line: 91, column: 38, offset: 2498 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: '.write',
                 position: {
-                  start: { line: 91, column: 38, offset: 2501 },
-                  end: { line: 91, column: 46, offset: 2509 }
+                  start: { line: 91, column: 38, offset: 2498 },
+                  end: { line: 91, column: 46, offset: 2506 }
                 }
               },
               {
                 type: 'text',
                 value: ' method, concatenation is defined as:',
                 position: {
-                  start: { line: 91, column: 46, offset: 2509 },
-                  end: { line: 91, column: 83, offset: 2546 }
+                  start: { line: 91, column: 46, offset: 2506 },
+                  end: { line: 91, column: 83, offset: 2543 }
                 }
               }
             ],
             position: {
-              start: { line: 91, column: 1, offset: 2464 },
-              end: { line: 91, column: 83, offset: 2546 }
+              start: { line: 91, column: 1, offset: 2461 },
+              end: { line: 91, column: 83, offset: 2543 }
             }
           },
           {
@@ -59680,8 +59794,8 @@ export default [
             meta: null,
             value: 'nextAccumulator = accumulator\naccumulator.write(values)',
             position: {
-              start: { line: 92, column: 1, offset: 2547 },
-              end: { line: 95, column: 4, offset: 2620 }
+              start: { line: 92, column: 1, offset: 2544 },
+              end: { line: 95, column: 4, offset: 2617 }
             }
           },
           {
@@ -59691,14 +59805,14 @@ export default [
                 type: 'text',
                 value: 'If the semigroup is a plain object, concatenation is defined as:',
                 position: {
-                  start: { line: 97, column: 1, offset: 2622 },
-                  end: { line: 97, column: 65, offset: 2686 }
+                  start: { line: 97, column: 1, offset: 2619 },
+                  end: { line: 97, column: 65, offset: 2683 }
                 }
               }
             ],
             position: {
-              start: { line: 97, column: 1, offset: 2622 },
-              end: { line: 97, column: 65, offset: 2686 }
+              start: { line: 97, column: 1, offset: 2619 },
+              end: { line: 97, column: 65, offset: 2683 }
             }
           },
           {
@@ -59707,8 +59821,8 @@ export default [
             meta: null,
             value: 'nextAccumulator = ({ ...accumulator, ...values })',
             position: {
-              start: { line: 98, column: 1, offset: 2687 },
-              end: { line: 100, column: 4, offset: 2754 }
+              start: { line: 98, column: 1, offset: 2684 },
+              end: { line: 100, column: 4, offset: 2751 }
             }
           },
           {
@@ -59718,30 +59832,30 @@ export default [
                 type: 'text',
                 value: 'Any object that implements concat may be the semigroup for ',
                 position: {
-                  start: { line: 102, column: 1, offset: 2756 },
-                  end: { line: 102, column: 60, offset: 2815 }
+                  start: { line: 102, column: 1, offset: 2753 },
+                  end: { line: 102, column: 60, offset: 2812 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'transform',
                 position: {
-                  start: { line: 102, column: 60, offset: 2815 },
-                  end: { line: 102, column: 71, offset: 2826 }
+                  start: { line: 102, column: 60, offset: 2812 },
+                  end: { line: 102, column: 71, offset: 2823 }
                 }
               },
               {
                 type: 'text',
                 value: '.',
                 position: {
-                  start: { line: 102, column: 71, offset: 2826 },
-                  end: { line: 102, column: 72, offset: 2827 }
+                  start: { line: 102, column: 71, offset: 2823 },
+                  end: { line: 102, column: 72, offset: 2824 }
                 }
               }
             ],
             position: {
-              start: { line: 102, column: 1, offset: 2756 },
-              end: { line: 102, column: 72, offset: 2827 }
+              start: { line: 102, column: 1, offset: 2753 },
+              end: { line: 102, column: 72, offset: 2824 }
             }
           },
           {
@@ -59759,8 +59873,8 @@ export default [
               '\n' +
               'transform([1, 2, 3, 4, 5], Transducer.map(square), Stdout)',
             position: {
-              start: { line: 104, column: 1, offset: 2829 },
-              end: { line: 115, column: 4, offset: 3042 }
+              start: { line: 104, column: 1, offset: 2826 },
+              end: { line: 115, column: 4, offset: 3039 }
             }
           },
           {
@@ -59770,61 +59884,61 @@ export default [
                 type: 'text',
                 value: 'Node.js ',
                 position: {
-                  start: { line: 117, column: 1, offset: 3044 },
-                  end: { line: 117, column: 9, offset: 3052 }
+                  start: { line: 117, column: 1, offset: 3041 },
+                  end: { line: 117, column: 9, offset: 3049 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'process.stdout',
                 position: {
-                  start: { line: 117, column: 9, offset: 3052 },
-                  end: { line: 117, column: 25, offset: 3068 }
+                  start: { line: 117, column: 9, offset: 3049 },
+                  end: { line: 117, column: 25, offset: 3065 }
                 }
               },
               {
                 type: 'text',
                 value: ', a writable stream (implements the ',
                 position: {
-                  start: { line: 117, column: 25, offset: 3068 },
-                  end: { line: 117, column: 61, offset: 3104 }
+                  start: { line: 117, column: 25, offset: 3065 },
+                  end: { line: 117, column: 61, offset: 3101 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'write',
                 position: {
-                  start: { line: 117, column: 61, offset: 3104 },
-                  end: { line: 117, column: 68, offset: 3111 }
+                  start: { line: 117, column: 61, offset: 3101 },
+                  end: { line: 117, column: 68, offset: 3108 }
                 }
               },
               {
                 type: 'text',
                 value: ' method), may be the semigroup for ',
                 position: {
-                  start: { line: 117, column: 68, offset: 3111 },
-                  end: { line: 117, column: 103, offset: 3146 }
+                  start: { line: 117, column: 68, offset: 3108 },
+                  end: { line: 117, column: 103, offset: 3143 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'transform',
                 position: {
-                  start: { line: 117, column: 103, offset: 3146 },
-                  end: { line: 117, column: 114, offset: 3157 }
+                  start: { line: 117, column: 103, offset: 3143 },
+                  end: { line: 117, column: 114, offset: 3154 }
                 }
               }
             ],
             position: {
-              start: { line: 117, column: 1, offset: 3044 },
-              end: { line: 117, column: 114, offset: 3157 }
+              start: { line: 117, column: 1, offset: 3041 },
+              end: { line: 117, column: 114, offset: 3154 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: null,
-            value: 'const { pipe, compose, transform } = rubico\n' +
+            value: 'const { compose, transform } = rubico\n' +
               '// global Transducer\n' +
               '\n' +
               'const square = number => number ** 2\n' +
@@ -59843,15 +59957,15 @@ export default [
               '\n' +
               'transform(\n' +
               '  streamRandomInts(10),\n' +
-              '  compose([\n' +
+              '  compose(\n' +
               '    Transducer.map(square),\n' +
-              '    Transducer.map(toString),\n' +
-              '  ]),\n' +
+              '    Transducer.map(toString)\n' +
+              '  ),\n' +
               '  process.stdout // 2893600784289441449001600409684644624324923044411225\n' +
               ')',
             position: {
-              start: { line: 119, column: 1, offset: 3159 },
-              end: { line: 145, column: 4, offset: 3686 }
+              start: { line: 119, column: 1, offset: 3156 },
+              end: { line: 145, column: 4, offset: 3674 }
             }
           },
           {
@@ -59861,14 +59975,14 @@ export default [
                 type: 'text',
                 value: 'If the initial value is a function, it is treated as a resolver of the semigroup. The resolver may be asynchronous.',
                 position: {
-                  start: { line: 147, column: 1, offset: 3688 },
-                  end: { line: 147, column: 116, offset: 3803 }
+                  start: { line: 147, column: 1, offset: 3676 },
+                  end: { line: 147, column: 116, offset: 3791 }
                 }
               }
             ],
             position: {
-              start: { line: 147, column: 1, offset: 3688 },
-              end: { line: 147, column: 116, offset: 3803 }
+              start: { line: 147, column: 1, offset: 3676 },
+              end: { line: 147, column: 116, offset: 3791 }
             }
           },
           {
@@ -59883,8 +59997,8 @@ export default [
               '\n' +
               'console.log(result)',
             position: {
-              start: { line: 149, column: 1, offset: 3805 },
-              end: { line: 157, column: 4, offset: 3967 }
+              start: { line: 149, column: 1, offset: 3793 },
+              end: { line: 157, column: 4, offset: 3955 }
             }
           },
           {
@@ -59894,14 +60008,14 @@ export default [
                 type: 'text',
                 value: 'If the foldable or initial value is a promise, it is resolved for its value before further execution for the immediate interface only.',
                 position: {
-                  start: { line: 159, column: 1, offset: 3969 },
-                  end: { line: 159, column: 135, offset: 4103 }
+                  start: { line: 159, column: 1, offset: 3957 },
+                  end: { line: 159, column: 135, offset: 4091 }
                 }
               }
             ],
             position: {
-              start: { line: 159, column: 1, offset: 3969 },
-              end: { line: 159, column: 135, offset: 4103 }
+              start: { line: 159, column: 1, offset: 3957 },
+              end: { line: 159, column: 135, offset: 4091 }
             }
           },
           {
@@ -59923,8 +60037,8 @@ export default [
               'console.log(resultFromPromiseFoldable)\n' +
               'console.log(resultFromPromiseSemigroup)',
             position: {
-              start: { line: 161, column: 1, offset: 4105 },
-              end: { line: 176, column: 4, offset: 4467 }
+              start: { line: 161, column: 1, offset: 4093 },
+              end: { line: 176, column: 4, offset: 4455 }
             }
           },
           {
@@ -59934,14 +60048,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 178, column: 1, offset: 4469 },
-                  end: { line: 178, column: 10, offset: 4478 }
+                  start: { line: 178, column: 1, offset: 4457 },
+                  end: { line: 178, column: 10, offset: 4466 }
                 }
               }
             ],
             position: {
-              start: { line: 178, column: 1, offset: 4469 },
-              end: { line: 178, column: 10, offset: 4478 }
+              start: { line: 178, column: 1, offset: 4457 },
+              end: { line: 178, column: 10, offset: 4466 }
             }
           },
           {
@@ -59967,26 +60081,26 @@ export default [
                             type: 'text',
                             value: 'forEach',
                             position: {
-                              start: { line: 179, column: 5, offset: 4483 },
-                              end: { line: 179, column: 12, offset: 4490 }
+                              start: { line: 179, column: 5, offset: 4471 },
+                              end: { line: 179, column: 12, offset: 4478 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 179, column: 4, offset: 4482 },
-                          end: { line: 179, column: 28, offset: 4506 }
+                          start: { line: 179, column: 4, offset: 4470 },
+                          end: { line: 179, column: 28, offset: 4494 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 179, column: 4, offset: 4482 },
-                      end: { line: 179, column: 28, offset: 4506 }
+                      start: { line: 179, column: 4, offset: 4470 },
+                      end: { line: 179, column: 28, offset: 4494 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 179, column: 2, offset: 4480 },
-                  end: { line: 179, column: 28, offset: 4506 }
+                  start: { line: 179, column: 2, offset: 4468 },
+                  end: { line: 179, column: 28, offset: 4494 }
                 }
               },
               {
@@ -60006,26 +60120,26 @@ export default [
                             type: 'text',
                             value: 'map',
                             position: {
-                              start: { line: 180, column: 5, offset: 4511 },
-                              end: { line: 180, column: 8, offset: 4514 }
+                              start: { line: 180, column: 5, offset: 4499 },
+                              end: { line: 180, column: 8, offset: 4502 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 180, column: 4, offset: 4510 },
-                          end: { line: 180, column: 20, offset: 4526 }
+                          start: { line: 180, column: 4, offset: 4498 },
+                          end: { line: 180, column: 20, offset: 4514 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 180, column: 4, offset: 4510 },
-                      end: { line: 180, column: 20, offset: 4526 }
+                      start: { line: 180, column: 4, offset: 4498 },
+                      end: { line: 180, column: 20, offset: 4514 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 180, column: 2, offset: 4508 },
-                  end: { line: 180, column: 20, offset: 4526 }
+                  start: { line: 180, column: 2, offset: 4496 },
+                  end: { line: 180, column: 20, offset: 4514 }
                 }
               },
               {
@@ -60045,26 +60159,26 @@ export default [
                             type: 'text',
                             value: 'filter',
                             position: {
-                              start: { line: 181, column: 5, offset: 4531 },
-                              end: { line: 181, column: 11, offset: 4537 }
+                              start: { line: 181, column: 5, offset: 4519 },
+                              end: { line: 181, column: 11, offset: 4525 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 181, column: 4, offset: 4530 },
-                          end: { line: 181, column: 26, offset: 4552 }
+                          start: { line: 181, column: 4, offset: 4518 },
+                          end: { line: 181, column: 26, offset: 4540 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 181, column: 4, offset: 4530 },
-                      end: { line: 181, column: 26, offset: 4552 }
+                      start: { line: 181, column: 4, offset: 4518 },
+                      end: { line: 181, column: 26, offset: 4540 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 181, column: 2, offset: 4528 },
-                  end: { line: 181, column: 26, offset: 4552 }
+                  start: { line: 181, column: 2, offset: 4516 },
+                  end: { line: 181, column: 26, offset: 4540 }
                 }
               },
               {
@@ -60084,26 +60198,26 @@ export default [
                             type: 'text',
                             value: 'reduce',
                             position: {
-                              start: { line: 182, column: 5, offset: 4557 },
-                              end: { line: 182, column: 11, offset: 4563 }
+                              start: { line: 182, column: 5, offset: 4545 },
+                              end: { line: 182, column: 11, offset: 4551 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 182, column: 4, offset: 4556 },
-                          end: { line: 182, column: 26, offset: 4578 }
+                          start: { line: 182, column: 4, offset: 4544 },
+                          end: { line: 182, column: 26, offset: 4566 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 182, column: 4, offset: 4556 },
-                      end: { line: 182, column: 26, offset: 4578 }
+                      start: { line: 182, column: 4, offset: 4544 },
+                      end: { line: 182, column: 26, offset: 4566 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 182, column: 2, offset: 4554 },
-                  end: { line: 182, column: 26, offset: 4578 }
+                  start: { line: 182, column: 2, offset: 4542 },
+                  end: { line: 182, column: 26, offset: 4566 }
                 }
               },
               {
@@ -60123,26 +60237,26 @@ export default [
                             type: 'text',
                             value: 'flatMap',
                             position: {
-                              start: { line: 183, column: 5, offset: 4583 },
-                              end: { line: 183, column: 12, offset: 4590 }
+                              start: { line: 183, column: 5, offset: 4571 },
+                              end: { line: 183, column: 12, offset: 4578 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 183, column: 4, offset: 4582 },
-                          end: { line: 183, column: 28, offset: 4606 }
+                          start: { line: 183, column: 4, offset: 4570 },
+                          end: { line: 183, column: 28, offset: 4594 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 183, column: 4, offset: 4582 },
-                      end: { line: 183, column: 28, offset: 4606 }
+                      start: { line: 183, column: 4, offset: 4570 },
+                      end: { line: 183, column: 28, offset: 4594 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 183, column: 2, offset: 4580 },
-                  end: { line: 183, column: 28, offset: 4606 }
+                  start: { line: 183, column: 2, offset: 4568 },
+                  end: { line: 183, column: 28, offset: 4594 }
                 }
               },
               {
@@ -60162,38 +60276,38 @@ export default [
                             type: 'text',
                             value: 'some',
                             position: {
-                              start: { line: 184, column: 5, offset: 4611 },
-                              end: { line: 184, column: 9, offset: 4615 }
+                              start: { line: 184, column: 5, offset: 4599 },
+                              end: { line: 184, column: 9, offset: 4603 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 184, column: 4, offset: 4610 },
-                          end: { line: 184, column: 22, offset: 4628 }
+                          start: { line: 184, column: 4, offset: 4598 },
+                          end: { line: 184, column: 22, offset: 4616 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 184, column: 4, offset: 4610 },
-                      end: { line: 184, column: 22, offset: 4628 }
+                      start: { line: 184, column: 4, offset: 4598 },
+                      end: { line: 184, column: 22, offset: 4616 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 184, column: 2, offset: 4608 },
-                  end: { line: 184, column: 22, offset: 4628 }
+                  start: { line: 184, column: 2, offset: 4596 },
+                  end: { line: 184, column: 22, offset: 4616 }
                 }
               }
             ],
             position: {
-              start: { line: 179, column: 2, offset: 4480 },
-              end: { line: 184, column: 22, offset: 4628 }
+              start: { line: 179, column: 2, offset: 4468 },
+              end: { line: 184, column: 22, offset: 4616 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 184, column: 22, offset: 4628 }
+          end: { line: 184, column: 22, offset: 4616 }
         }
       },
       execution: {
