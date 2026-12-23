@@ -484,10 +484,56 @@ export default {
       children: [
         {
           type: 'text',
-          value: 'require Rubico with Node.js ',
+          value: 'with ',
           position: {
             start: { line: 43, column: 1, offset: 1498 },
+            end: { line: 43, column: 6, offset: 1503 }
+          }
+        },
+        {
+          type: 'link',
+          title: null,
+          url: 'https://bun.com/',
+          children: [
+            {
+              type: 'text',
+              value: 'bun',
+              position: {
+                start: { line: 43, column: 7, offset: 1504 },
+                end: { line: 43, column: 10, offset: 1507 }
+              }
+            }
+          ],
+          position: {
+            start: { line: 43, column: 6, offset: 1503 },
             end: { line: 43, column: 29, offset: 1526 }
+          }
+        }
+      ],
+      position: {
+        start: { line: 43, column: 1, offset: 1498 },
+        end: { line: 43, column: 29, offset: 1526 }
+      }
+    },
+    {
+      type: 'code',
+      lang: 'bash',
+      meta: null,
+      value: 'npm i bun',
+      position: {
+        start: { line: 44, column: 1, offset: 1527 },
+        end: { line: 46, column: 4, offset: 1548 }
+      }
+    },
+    {
+      type: 'paragraph',
+      children: [
+        {
+          type: 'text',
+          value: 'require Rubico with Node.js ',
+          position: {
+            start: { line: 48, column: 1, offset: 1550 },
+            end: { line: 48, column: 29, offset: 1578 }
           }
         },
         {
@@ -499,28 +545,28 @@ export default {
               type: 'text',
               value: 'CommonJS modules',
               position: {
-                start: { line: 43, column: 30, offset: 1527 },
-                end: { line: 43, column: 46, offset: 1543 }
+                start: { line: 48, column: 30, offset: 1579 },
+                end: { line: 48, column: 46, offset: 1595 }
               }
             }
           ],
           position: {
-            start: { line: 43, column: 29, offset: 1526 },
-            end: { line: 43, column: 121, offset: 1618 }
+            start: { line: 48, column: 29, offset: 1578 },
+            end: { line: 48, column: 121, offset: 1670 }
           }
         },
         {
           type: 'text',
           value: ':',
           position: {
-            start: { line: 43, column: 121, offset: 1618 },
-            end: { line: 43, column: 122, offset: 1619 }
+            start: { line: 48, column: 121, offset: 1670 },
+            end: { line: 48, column: 122, offset: 1671 }
           }
         }
       ],
       position: {
-        start: { line: 43, column: 1, offset: 1498 },
-        end: { line: 43, column: 122, offset: 1619 }
+        start: { line: 48, column: 1, offset: 1550 },
+        end: { line: 48, column: 122, offset: 1671 }
       }
     },
     {
@@ -545,8 +591,8 @@ export default {
         "// import rubico's Transducer module\n" +
         "const Transducer = require('rubico/Transducer')",
       position: {
-        start: { line: 44, column: 1, offset: 1620 },
-        end: { line: 62, column: 4, offset: 2067 }
+        start: { line: 49, column: 1, offset: 1672 },
+        end: { line: 67, column: 4, offset: 2119 }
       }
     },
     {
@@ -556,14 +602,14 @@ export default {
           type: 'text',
           value: 'import Rubico in the browser:',
           position: {
-            start: { line: 64, column: 1, offset: 2069 },
-            end: { line: 64, column: 30, offset: 2098 }
+            start: { line: 69, column: 1, offset: 2121 },
+            end: { line: 69, column: 30, offset: 2150 }
           }
         }
       ],
       position: {
-        start: { line: 64, column: 1, offset: 2069 },
-        end: { line: 64, column: 30, offset: 2098 }
+        start: { line: 69, column: 1, offset: 2121 },
+        end: { line: 69, column: 30, offset: 2150 }
       }
     },
     {
@@ -585,8 +631,8 @@ export default {
         "<!-- import rubico's Transducer module -->\n" +
         '<script src="https://cdn.jsdelivr.net/npm/rubico/dist/Transducer.min.js"></script>',
       position: {
-        start: { line: 65, column: 1, offset: 2099 },
-        end: { line: 80, column: 4, offset: 2736 }
+        start: { line: 70, column: 1, offset: 2151 },
+        end: { line: 85, column: 4, offset: 2788 }
       }
     },
     {
@@ -596,8 +642,8 @@ export default {
           type: 'text',
           value: 'import Rubico with Node.js ',
           position: {
-            start: { line: 82, column: 1, offset: 2738 },
-            end: { line: 82, column: 28, offset: 2765 }
+            start: { line: 87, column: 1, offset: 2790 },
+            end: { line: 87, column: 28, offset: 2817 }
           }
         },
         {
@@ -609,28 +655,28 @@ export default {
               type: 'text',
               value: 'ECMAScript modules',
               position: {
-                start: { line: 82, column: 29, offset: 2766 },
-                end: { line: 82, column: 47, offset: 2784 }
+                start: { line: 87, column: 29, offset: 2818 },
+                end: { line: 87, column: 47, offset: 2836 }
               }
             }
           ],
           position: {
-            start: { line: 82, column: 28, offset: 2765 },
-            end: { line: 82, column: 81, offset: 2818 }
+            start: { line: 87, column: 28, offset: 2817 },
+            end: { line: 87, column: 81, offset: 2870 }
           }
         },
         {
           type: 'text',
           value: ':',
           position: {
-            start: { line: 82, column: 81, offset: 2818 },
-            end: { line: 82, column: 82, offset: 2819 }
+            start: { line: 87, column: 81, offset: 2870 },
+            end: { line: 87, column: 82, offset: 2871 }
           }
         }
       ],
       position: {
-        start: { line: 82, column: 1, offset: 2738 },
-        end: { line: 82, column: 82, offset: 2819 }
+        start: { line: 87, column: 1, offset: 2790 },
+        end: { line: 87, column: 82, offset: 2871 }
       }
     },
     {
@@ -655,8 +701,8 @@ export default {
         "// import rubico's Transducer module\n" +
         'import Transducer from "rubico/Transducer.mjs"',
       position: {
-        start: { line: 83, column: 1, offset: 2820 },
-        end: { line: 101, column: 4, offset: 3266 }
+        start: { line: 88, column: 1, offset: 2872 },
+        end: { line: 106, column: 4, offset: 3318 }
       }
     },
     {
@@ -667,14 +713,14 @@ export default {
           type: 'text',
           value: 'Motivation',
           position: {
-            start: { line: 103, column: 4, offset: 3271 },
-            end: { line: 103, column: 14, offset: 3281 }
+            start: { line: 108, column: 4, offset: 3323 },
+            end: { line: 108, column: 14, offset: 3333 }
           }
         }
       ],
       position: {
-        start: { line: 103, column: 1, offset: 3268 },
-        end: { line: 103, column: 14, offset: 3281 }
+        start: { line: 108, column: 1, offset: 3320 },
+        end: { line: 108, column: 14, offset: 3333 }
       }
     },
     {
@@ -684,14 +730,14 @@ export default {
           type: 'text',
           value: 'A note from the author:',
           position: {
-            start: { line: 105, column: 1, offset: 3283 },
-            end: { line: 105, column: 24, offset: 3306 }
+            start: { line: 110, column: 1, offset: 3335 },
+            end: { line: 110, column: 24, offset: 3358 }
           }
         }
       ],
       position: {
-        start: { line: 105, column: 1, offset: 3283 },
-        end: { line: 105, column: 24, offset: 3306 }
+        start: { line: 110, column: 1, offset: 3335 },
+        end: { line: 110, column: 24, offset: 3358 }
       }
     },
     {
@@ -704,20 +750,20 @@ export default {
               type: 'text',
               value: 'At a certain point in my career, I grew frustrated with the entanglement of my own code. While looking for something better, I found functional programming. I was excited by the idea of functional composition, but disillusioned by the redundancy of effectful types. I started Rubico to capitalize on the prior while rebuking the latter.',
               position: {
-                start: { line: 106, column: 3, offset: 3309 },
-                end: { line: 106, column: 339, offset: 3645 }
+                start: { line: 111, column: 3, offset: 3361 },
+                end: { line: 111, column: 339, offset: 3697 }
               }
             }
           ],
           position: {
-            start: { line: 106, column: 3, offset: 3309 },
-            end: { line: 106, column: 339, offset: 3645 }
+            start: { line: 111, column: 3, offset: 3361 },
+            end: { line: 111, column: 339, offset: 3697 }
           }
         }
       ],
       position: {
-        start: { line: 106, column: 1, offset: 3307 },
-        end: { line: 106, column: 339, offset: 3645 }
+        start: { line: 111, column: 1, offset: 3359 },
+        end: { line: 111, column: 339, offset: 3697 }
       }
     },
     {
@@ -727,14 +773,14 @@ export default {
           type: 'text',
           value: '[A]synchronous functional programming is founded on the following principles:',
           position: {
-            start: { line: 108, column: 1, offset: 3647 },
-            end: { line: 108, column: 78, offset: 3724 }
+            start: { line: 113, column: 1, offset: 3699 },
+            end: { line: 113, column: 78, offset: 3776 }
           }
         }
       ],
       position: {
-        start: { line: 108, column: 1, offset: 3647 },
-        end: { line: 108, column: 78, offset: 3724 }
+        start: { line: 113, column: 1, offset: 3699 },
+        end: { line: 113, column: 78, offset: 3776 }
       }
     },
     {
@@ -755,20 +801,20 @@ export default {
                   type: 'text',
                   value: 'Asynchronous code should be simple.',
                   position: {
-                    start: { line: 109, column: 4, offset: 3728 },
-                    end: { line: 109, column: 39, offset: 3763 }
+                    start: { line: 114, column: 4, offset: 3780 },
+                    end: { line: 114, column: 39, offset: 3815 }
                   }
                 }
               ],
               position: {
-                start: { line: 109, column: 4, offset: 3728 },
-                end: { line: 109, column: 39, offset: 3763 }
+                start: { line: 114, column: 4, offset: 3780 },
+                end: { line: 114, column: 39, offset: 3815 }
               }
             }
           ],
           position: {
-            start: { line: 109, column: 2, offset: 3726 },
-            end: { line: 109, column: 39, offset: 3763 }
+            start: { line: 114, column: 2, offset: 3778 },
+            end: { line: 114, column: 39, offset: 3815 }
           }
         },
         {
@@ -783,20 +829,20 @@ export default {
                   type: 'text',
                   value: 'Functional style should not care about async.',
                   position: {
-                    start: { line: 110, column: 4, offset: 3767 },
-                    end: { line: 110, column: 49, offset: 3812 }
+                    start: { line: 115, column: 4, offset: 3819 },
+                    end: { line: 115, column: 49, offset: 3864 }
                   }
                 }
               ],
               position: {
-                start: { line: 110, column: 4, offset: 3767 },
-                end: { line: 110, column: 49, offset: 3812 }
+                start: { line: 115, column: 4, offset: 3819 },
+                end: { line: 115, column: 49, offset: 3864 }
               }
             }
           ],
           position: {
-            start: { line: 110, column: 2, offset: 3765 },
-            end: { line: 110, column: 49, offset: 3812 }
+            start: { line: 115, column: 2, offset: 3817 },
+            end: { line: 115, column: 49, offset: 3864 }
           }
         },
         {
@@ -811,26 +857,26 @@ export default {
                   type: 'text',
                   value: 'Functional transformations should be composable, performant, and simple to express.',
                   position: {
-                    start: { line: 111, column: 4, offset: 3816 },
-                    end: { line: 111, column: 87, offset: 3899 }
+                    start: { line: 116, column: 4, offset: 3868 },
+                    end: { line: 116, column: 87, offset: 3951 }
                   }
                 }
               ],
               position: {
-                start: { line: 111, column: 4, offset: 3816 },
-                end: { line: 111, column: 87, offset: 3899 }
+                start: { line: 116, column: 4, offset: 3868 },
+                end: { line: 116, column: 87, offset: 3951 }
               }
             }
           ],
           position: {
-            start: { line: 111, column: 2, offset: 3814 },
-            end: { line: 111, column: 87, offset: 3899 }
+            start: { line: 116, column: 2, offset: 3866 },
+            end: { line: 116, column: 87, offset: 3951 }
           }
         }
       ],
       position: {
-        start: { line: 109, column: 2, offset: 3726 },
-        end: { line: 111, column: 87, offset: 3899 }
+        start: { line: 114, column: 2, offset: 3778 },
+        end: { line: 116, column: 87, offset: 3951 }
       }
     },
     {
@@ -840,14 +886,14 @@ export default {
           type: 'text',
           value: 'When you import this library, you obtain the freedom that comes from having those three points fulfilled. The result is something you may enjoy.',
           position: {
-            start: { line: 113, column: 1, offset: 3901 },
-            end: { line: 113, column: 145, offset: 4045 }
+            start: { line: 118, column: 1, offset: 3953 },
+            end: { line: 118, column: 145, offset: 4097 }
           }
         }
       ],
       position: {
-        start: { line: 113, column: 1, offset: 3901 },
-        end: { line: 113, column: 145, offset: 4045 }
+        start: { line: 118, column: 1, offset: 3953 },
+        end: { line: 118, column: 145, offset: 4097 }
       }
     },
     {
@@ -858,14 +904,14 @@ export default {
           type: 'text',
           value: 'Introduction',
           position: {
-            start: { line: 115, column: 4, offset: 4050 },
-            end: { line: 115, column: 16, offset: 4062 }
+            start: { line: 120, column: 4, offset: 4102 },
+            end: { line: 120, column: 16, offset: 4114 }
           }
         }
       ],
       position: {
-        start: { line: 115, column: 1, offset: 4047 },
-        end: { line: 115, column: 16, offset: 4062 }
+        start: { line: 120, column: 1, offset: 4099 },
+        end: { line: 120, column: 16, offset: 4114 }
       }
     },
     {
@@ -875,14 +921,14 @@ export default {
           type: 'text',
           value: 'Rubico is a library for [A]synchronous Functional Programming in JavaScript. The library supports a simple and composable functional style in asynchronous environments.',
           position: {
-            start: { line: 117, column: 1, offset: 4064 },
-            end: { line: 117, column: 169, offset: 4232 }
+            start: { line: 122, column: 1, offset: 4116 },
+            end: { line: 122, column: 169, offset: 4284 }
           }
         }
       ],
       position: {
-        start: { line: 117, column: 1, offset: 4064 },
-        end: { line: 117, column: 169, offset: 4232 }
+        start: { line: 122, column: 1, offset: 4116 },
+        end: { line: 122, column: 169, offset: 4284 }
       }
     },
     {
@@ -923,8 +969,8 @@ export default {
         '\n' +
         '} = rubico',
       position: {
-        start: { line: 119, column: 1, offset: 4234 },
-        end: { line: 153, column: 4, offset: 4729 }
+        start: { line: 124, column: 1, offset: 4286 },
+        end: { line: 158, column: 4, offset: 4781 }
       }
     },
     {
@@ -934,14 +980,14 @@ export default {
           type: 'text',
           value: 'With [A]synchronous Functional Programming, any function may be asynchronous and return a promise, and arguments may be promises as well. If a promise is provided to a Rubico operator in argument position, the Rubico operator will resolve the promise.',
           position: {
-            start: { line: 155, column: 1, offset: 4731 },
-            end: { line: 155, column: 252, offset: 4982 }
+            start: { line: 160, column: 1, offset: 4783 },
+            end: { line: 160, column: 252, offset: 5034 }
           }
         }
       ],
       position: {
-        start: { line: 155, column: 1, offset: 4731 },
-        end: { line: 155, column: 252, offset: 4982 }
+        start: { line: 160, column: 1, offset: 4783 },
+        end: { line: 160, column: 252, offset: 5034 }
       }
     },
     {
@@ -960,8 +1006,8 @@ export default {
         '  console.log,\n' +
         ')',
       position: {
-        start: { line: 157, column: 1, offset: 4984 },
-        end: { line: 169, column: 4, offset: 5298 }
+        start: { line: 162, column: 1, offset: 5036 },
+        end: { line: 174, column: 4, offset: 5350 }
       }
     },
     {
@@ -971,14 +1017,14 @@ export default {
           type: 'text',
           value: 'All Rubico operators support both immediate and lazy interfaces. The immediate interface takes all required arguments and executes at once, while the lazy interface takes only the setup arguments and returns a function that only expects the data arguments. This dual interface supports a natural and composable code style.',
           position: {
-            start: { line: 171, column: 1, offset: 5300 },
-            end: { line: 171, column: 323, offset: 5622 }
+            start: { line: 176, column: 1, offset: 5352 },
+            end: { line: 176, column: 323, offset: 5674 }
           }
         }
       ],
       position: {
-        start: { line: 171, column: 1, offset: 5300 },
-        end: { line: 171, column: 323, offset: 5622 }
+        start: { line: 176, column: 1, offset: 5352 },
+        end: { line: 176, column: 323, offset: 5674 }
       }
     },
     {
@@ -997,8 +1043,8 @@ export default {
         '\n' +
         'console.log(myDuplicatedSquaredObject)',
       position: {
-        start: { line: 173, column: 1, offset: 5624 },
-        end: { line: 185, column: 4, offset: 5913 }
+        start: { line: 178, column: 1, offset: 5676 },
+        end: { line: 190, column: 4, offset: 5965 }
       }
     },
     {
@@ -1008,46 +1054,46 @@ export default {
           type: 'text',
           value: 'The Rubico operators are versatile and act on a wide range of vanilla JavaScript types to create declarative, extensible, and async-enabled function compositions. The same operator ',
           position: {
-            start: { line: 187, column: 1, offset: 5915 },
-            end: { line: 187, column: 182, offset: 6096 }
+            start: { line: 192, column: 1, offset: 5967 },
+            end: { line: 192, column: 182, offset: 6148 }
           }
         },
         {
           type: 'inlineCode',
           value: 'map',
           position: {
-            start: { line: 187, column: 182, offset: 6096 },
-            end: { line: 187, column: 187, offset: 6101 }
+            start: { line: 192, column: 182, offset: 6148 },
+            end: { line: 192, column: 187, offset: 6153 }
           }
         },
         {
           type: 'text',
           value: ' can act on an array and also a ',
           position: {
-            start: { line: 187, column: 187, offset: 6101 },
-            end: { line: 187, column: 219, offset: 6133 }
+            start: { line: 192, column: 187, offset: 6153 },
+            end: { line: 192, column: 219, offset: 6185 }
           }
         },
         {
           type: 'inlineCode',
           value: 'Map',
           position: {
-            start: { line: 187, column: 219, offset: 6133 },
-            end: { line: 187, column: 224, offset: 6138 }
+            start: { line: 192, column: 219, offset: 6185 },
+            end: { line: 192, column: 224, offset: 6190 }
           }
         },
         {
           type: 'text',
           value: ' data structure.',
           position: {
-            start: { line: 187, column: 224, offset: 6138 },
-            end: { line: 187, column: 240, offset: 6154 }
+            start: { line: 192, column: 224, offset: 6190 },
+            end: { line: 192, column: 240, offset: 6206 }
           }
         }
       ],
       position: {
-        start: { line: 187, column: 1, offset: 5915 },
-        end: { line: 187, column: 240, offset: 6154 }
+        start: { line: 192, column: 1, offset: 5967 },
+        end: { line: 192, column: 240, offset: 6206 }
       }
     },
     {
@@ -1095,8 +1141,8 @@ export default {
         '  tap(console.log),\n' +
         '])',
       position: {
-        start: { line: 189, column: 1, offset: 6156 },
-        end: { line: 230, column: 4, offset: 7082 }
+        start: { line: 194, column: 1, offset: 6208 },
+        end: { line: 235, column: 4, offset: 7134 }
       }
     },
     {
@@ -1106,110 +1152,110 @@ export default {
           type: 'text',
           value: 'Rubico offers transducers via the ',
           position: {
-            start: { line: 232, column: 1, offset: 7084 },
-            end: { line: 232, column: 35, offset: 7118 }
+            start: { line: 237, column: 1, offset: 7136 },
+            end: { line: 237, column: 35, offset: 7170 }
           }
         },
         {
           type: 'inlineCode',
           value: 'Transducer',
           position: {
-            start: { line: 232, column: 35, offset: 7118 },
-            end: { line: 232, column: 47, offset: 7130 }
+            start: { line: 237, column: 35, offset: 7170 },
+            end: { line: 237, column: 47, offset: 7182 }
           }
         },
         {
           type: 'text',
           value: " module, which is combined with Rubico's ",
           position: {
-            start: { line: 232, column: 47, offset: 7130 },
-            end: { line: 232, column: 88, offset: 7171 }
+            start: { line: 237, column: 47, offset: 7182 },
+            end: { line: 237, column: 88, offset: 7223 }
           }
         },
         {
           type: 'inlineCode',
           value: 'transform',
           position: {
-            start: { line: 232, column: 88, offset: 7171 },
-            end: { line: 232, column: 99, offset: 7182 }
+            start: { line: 237, column: 88, offset: 7223 },
+            end: { line: 237, column: 99, offset: 7234 }
           }
         },
         {
           type: 'text',
           value: ' and ',
           position: {
-            start: { line: 232, column: 99, offset: 7182 },
-            end: { line: 232, column: 104, offset: 7187 }
+            start: { line: 237, column: 99, offset: 7234 },
+            end: { line: 237, column: 104, offset: 7239 }
           }
         },
         {
           type: 'inlineCode',
           value: 'compose',
           position: {
-            start: { line: 232, column: 104, offset: 7187 },
-            end: { line: 232, column: 113, offset: 7196 }
+            start: { line: 237, column: 104, offset: 7239 },
+            end: { line: 237, column: 113, offset: 7248 }
           }
         },
         {
           type: 'text',
           value: ' operators. The ',
           position: {
-            start: { line: 232, column: 113, offset: 7196 },
-            end: { line: 232, column: 129, offset: 7212 }
+            start: { line: 237, column: 113, offset: 7248 },
+            end: { line: 237, column: 129, offset: 7264 }
           }
         },
         {
           type: 'inlineCode',
           value: 'transform',
           position: {
-            start: { line: 232, column: 129, offset: 7212 },
-            end: { line: 232, column: 140, offset: 7223 }
+            start: { line: 237, column: 129, offset: 7264 },
+            end: { line: 237, column: 140, offset: 7275 }
           }
         },
         {
           type: 'text',
           value: ' operator executes a ',
           position: {
-            start: { line: 232, column: 140, offset: 7223 },
-            end: { line: 232, column: 161, offset: 7244 }
+            start: { line: 237, column: 140, offset: 7275 },
+            end: { line: 237, column: 161, offset: 7296 }
           }
         },
         {
           type: 'inlineCode',
           value: 'Transducer',
           position: {
-            start: { line: 232, column: 161, offset: 7244 },
-            end: { line: 232, column: 173, offset: 7256 }
+            start: { line: 237, column: 161, offset: 7296 },
+            end: { line: 237, column: 173, offset: 7308 }
           }
         },
         {
           type: 'text',
           value: ' with a variety of data types, and the ',
           position: {
-            start: { line: 232, column: 173, offset: 7256 },
-            end: { line: 232, column: 212, offset: 7295 }
+            start: { line: 237, column: 173, offset: 7308 },
+            end: { line: 237, column: 212, offset: 7347 }
           }
         },
         {
           type: 'inlineCode',
           value: 'compose',
           position: {
-            start: { line: 232, column: 212, offset: 7295 },
-            end: { line: 232, column: 221, offset: 7304 }
+            start: { line: 237, column: 212, offset: 7347 },
+            end: { line: 237, column: 221, offset: 7356 }
           }
         },
         {
           type: 'text',
           value: ' operator chains a left-to-right composition of transducers.',
           position: {
-            start: { line: 232, column: 221, offset: 7304 },
-            end: { line: 232, column: 281, offset: 7364 }
+            start: { line: 237, column: 221, offset: 7356 },
+            end: { line: 237, column: 281, offset: 7416 }
           }
         }
       ],
       position: {
-        start: { line: 232, column: 1, offset: 7084 },
-        end: { line: 232, column: 281, offset: 7364 }
+        start: { line: 237, column: 1, offset: 7136 },
+        end: { line: 237, column: 281, offset: 7416 }
       }
     },
     {
@@ -1237,8 +1283,8 @@ export default {
         '  console.log,\n' +
         ')',
       position: {
-        start: { line: 234, column: 1, offset: 7366 },
-        end: { line: 255, column: 4, offset: 7716 }
+        start: { line: 239, column: 1, offset: 7418 },
+        end: { line: 260, column: 4, offset: 7768 }
       }
     },
     {
@@ -1248,14 +1294,14 @@ export default {
           type: 'text',
           value: "For advanced asynchronous expressions, some of Rubico's operators have property operators that support varied asynchronous behavior, e.g.",
           position: {
-            start: { line: 257, column: 1, offset: 7718 },
-            end: { line: 257, column: 138, offset: 7855 }
+            start: { line: 262, column: 1, offset: 7770 },
+            end: { line: 262, column: 138, offset: 7907 }
           }
         }
       ],
       position: {
-        start: { line: 257, column: 1, offset: 7718 },
-        end: { line: 257, column: 138, offset: 7855 }
+        start: { line: 262, column: 1, offset: 7770 },
+        end: { line: 262, column: 138, offset: 7907 }
       }
     },
     {
@@ -1276,28 +1322,28 @@ export default {
                   type: 'inlineCode',
                   value: 'map',
                   position: {
-                    start: { line: 258, column: 4, offset: 7859 },
-                    end: { line: 258, column: 9, offset: 7864 }
+                    start: { line: 263, column: 4, offset: 7911 },
+                    end: { line: 263, column: 9, offset: 7916 }
                   }
                 },
                 {
                   type: 'text',
                   value: ' - applies a mapper function concurrently',
                   position: {
-                    start: { line: 258, column: 9, offset: 7864 },
-                    end: { line: 258, column: 50, offset: 7905 }
+                    start: { line: 263, column: 9, offset: 7916 },
+                    end: { line: 263, column: 50, offset: 7957 }
                   }
                 }
               ],
               position: {
-                start: { line: 258, column: 4, offset: 7859 },
-                end: { line: 258, column: 50, offset: 7905 }
+                start: { line: 263, column: 4, offset: 7911 },
+                end: { line: 263, column: 50, offset: 7957 }
               }
             }
           ],
           position: {
-            start: { line: 258, column: 2, offset: 7857 },
-            end: { line: 258, column: 50, offset: 7905 }
+            start: { line: 263, column: 2, offset: 7909 },
+            end: { line: 263, column: 50, offset: 7957 }
           }
         },
         {
@@ -1312,28 +1358,28 @@ export default {
                   type: 'inlineCode',
                   value: 'map.pool',
                   position: {
-                    start: { line: 259, column: 4, offset: 7909 },
-                    end: { line: 259, column: 14, offset: 7919 }
+                    start: { line: 264, column: 4, offset: 7961 },
+                    end: { line: 264, column: 14, offset: 7971 }
                   }
                 },
                 {
                   type: 'text',
                   value: ' - applies a mapper function concurrently with a concurrency limit',
                   position: {
-                    start: { line: 259, column: 14, offset: 7919 },
-                    end: { line: 259, column: 80, offset: 7985 }
+                    start: { line: 264, column: 14, offset: 7971 },
+                    end: { line: 264, column: 80, offset: 8037 }
                   }
                 }
               ],
               position: {
-                start: { line: 259, column: 4, offset: 7909 },
-                end: { line: 259, column: 80, offset: 7985 }
+                start: { line: 264, column: 4, offset: 7961 },
+                end: { line: 264, column: 80, offset: 8037 }
               }
             }
           ],
           position: {
-            start: { line: 259, column: 2, offset: 7907 },
-            end: { line: 259, column: 80, offset: 7985 }
+            start: { line: 264, column: 2, offset: 7959 },
+            end: { line: 264, column: 80, offset: 8037 }
           }
         },
         {
@@ -1348,34 +1394,34 @@ export default {
                   type: 'inlineCode',
                   value: 'map.series',
                   position: {
-                    start: { line: 260, column: 4, offset: 7989 },
-                    end: { line: 260, column: 16, offset: 8001 }
+                    start: { line: 265, column: 4, offset: 8041 },
+                    end: { line: 265, column: 16, offset: 8053 }
                   }
                 },
                 {
                   type: 'text',
                   value: ' - applies a mapper function serially',
                   position: {
-                    start: { line: 260, column: 16, offset: 8001 },
-                    end: { line: 260, column: 53, offset: 8038 }
+                    start: { line: 265, column: 16, offset: 8053 },
+                    end: { line: 265, column: 53, offset: 8090 }
                   }
                 }
               ],
               position: {
-                start: { line: 260, column: 4, offset: 7989 },
-                end: { line: 260, column: 53, offset: 8038 }
+                start: { line: 265, column: 4, offset: 8041 },
+                end: { line: 265, column: 53, offset: 8090 }
               }
             }
           ],
           position: {
-            start: { line: 260, column: 2, offset: 7987 },
-            end: { line: 260, column: 53, offset: 8038 }
+            start: { line: 265, column: 2, offset: 8039 },
+            end: { line: 265, column: 53, offset: 8090 }
           }
         }
       ],
       position: {
-        start: { line: 258, column: 2, offset: 7857 },
-        end: { line: 260, column: 53, offset: 8038 }
+        start: { line: 263, column: 2, offset: 7909 },
+        end: { line: 265, column: 53, offset: 8090 }
       }
     },
     {
@@ -1385,24 +1431,24 @@ export default {
           type: 'text',
           value: 'For more functions beyond the core operators, please visit ',
           position: {
-            start: { line: 262, column: 1, offset: 8040 },
-            end: { line: 262, column: 60, offset: 8099 }
+            start: { line: 267, column: 1, offset: 8092 },
+            end: { line: 267, column: 60, offset: 8151 }
           }
         },
         {
           type: 'inlineCode',
           value: 'rubico/x',
           position: {
-            start: { line: 262, column: 60, offset: 8099 },
-            end: { line: 262, column: 70, offset: 8109 }
+            start: { line: 267, column: 60, offset: 8151 },
+            end: { line: 267, column: 70, offset: 8161 }
           }
         },
         {
           type: 'text',
           value: '. You can find the full documentation at ',
           position: {
-            start: { line: 262, column: 70, offset: 8109 },
-            end: { line: 262, column: 111, offset: 8150 }
+            start: { line: 267, column: 70, offset: 8161 },
+            end: { line: 267, column: 111, offset: 8202 }
           }
         },
         {
@@ -1414,28 +1460,28 @@ export default {
               type: 'text',
               value: 'rubico.land/docs',
               position: {
-                start: { line: 262, column: 112, offset: 8151 },
-                end: { line: 262, column: 128, offset: 8167 }
+                start: { line: 267, column: 112, offset: 8203 },
+                end: { line: 267, column: 128, offset: 8219 }
               }
             }
           ],
           position: {
-            start: { line: 262, column: 111, offset: 8150 },
-            end: { line: 262, column: 155, offset: 8194 }
+            start: { line: 267, column: 111, offset: 8202 },
+            end: { line: 267, column: 155, offset: 8246 }
           }
         },
         {
           type: 'text',
           value: '.',
           position: {
-            start: { line: 262, column: 155, offset: 8194 },
-            end: { line: 262, column: 156, offset: 8195 }
+            start: { line: 267, column: 155, offset: 8246 },
+            end: { line: 267, column: 156, offset: 8247 }
           }
         }
       ],
       position: {
-        start: { line: 262, column: 1, offset: 8040 },
-        end: { line: 262, column: 156, offset: 8195 }
+        start: { line: 267, column: 1, offset: 8092 },
+        end: { line: 267, column: 156, offset: 8247 }
       }
     },
     {
@@ -1446,14 +1492,14 @@ export default {
           type: 'text',
           value: 'Benchmarks',
           position: {
-            start: { line: 264, column: 4, offset: 8200 },
-            end: { line: 264, column: 14, offset: 8210 }
+            start: { line: 269, column: 4, offset: 8252 },
+            end: { line: 269, column: 14, offset: 8262 }
           }
         }
       ],
       position: {
-        start: { line: 264, column: 1, offset: 8197 },
-        end: { line: 264, column: 14, offset: 8210 }
+        start: { line: 269, column: 1, offset: 8249 },
+        end: { line: 269, column: 14, offset: 8262 }
       }
     },
     {
@@ -1463,8 +1509,8 @@ export default {
           type: 'text',
           value: 'Please find the published benchmark output inside the ',
           position: {
-            start: { line: 265, column: 1, offset: 8211 },
-            end: { line: 265, column: 55, offset: 8265 }
+            start: { line: 270, column: 1, offset: 8263 },
+            end: { line: 270, column: 55, offset: 8317 }
           }
         },
         {
@@ -1476,28 +1522,28 @@ export default {
               type: 'text',
               value: 'benchmark-output',
               position: {
-                start: { line: 265, column: 56, offset: 8266 },
-                end: { line: 265, column: 72, offset: 8282 }
+                start: { line: 270, column: 56, offset: 8318 },
+                end: { line: 270, column: 72, offset: 8334 }
               }
             }
           ],
           position: {
-            start: { line: 265, column: 55, offset: 8265 },
-            end: { line: 265, column: 143, offset: 8353 }
+            start: { line: 270, column: 55, offset: 8317 },
+            end: { line: 270, column: 143, offset: 8405 }
           }
         },
         {
           type: 'text',
           value: ' folder. You can run the benchmarks on your own system with the following command:',
           position: {
-            start: { line: 265, column: 143, offset: 8353 },
-            end: { line: 265, column: 225, offset: 8435 }
+            start: { line: 270, column: 143, offset: 8405 },
+            end: { line: 270, column: 225, offset: 8487 }
           }
         }
       ],
       position: {
-        start: { line: 265, column: 1, offset: 8211 },
-        end: { line: 265, column: 225, offset: 8435 }
+        start: { line: 270, column: 1, offset: 8263 },
+        end: { line: 270, column: 225, offset: 8487 }
       }
     },
     {
@@ -1506,8 +1552,8 @@ export default {
       meta: null,
       value: 'npm run bench',
       position: {
-        start: { line: 266, column: 1, offset: 8436 },
-        end: { line: 268, column: 4, offset: 8457 }
+        start: { line: 271, column: 1, offset: 8488 },
+        end: { line: 273, column: 4, offset: 8509 }
       }
     },
     {
@@ -1518,14 +1564,14 @@ export default {
           type: 'text',
           value: 'Contributing',
           position: {
-            start: { line: 270, column: 4, offset: 8462 },
-            end: { line: 270, column: 16, offset: 8474 }
+            start: { line: 275, column: 4, offset: 8514 },
+            end: { line: 275, column: 16, offset: 8526 }
           }
         }
       ],
       position: {
-        start: { line: 270, column: 1, offset: 8459 },
-        end: { line: 270, column: 16, offset: 8474 }
+        start: { line: 275, column: 1, offset: 8511 },
+        end: { line: 275, column: 16, offset: 8526 }
       }
     },
     {
@@ -1535,14 +1581,14 @@ export default {
           type: 'text',
           value: 'Your feedback and contributions are welcome. If you have a suggestion, please raise an issue. Prior to that, please search through the issues first in case your suggestion has been made already. If you decide to work on an issue, please create a pull request.',
           position: {
-            start: { line: 271, column: 1, offset: 8475 },
-            end: { line: 271, column: 260, offset: 8734 }
+            start: { line: 276, column: 1, offset: 8527 },
+            end: { line: 276, column: 260, offset: 8786 }
           }
         }
       ],
       position: {
-        start: { line: 271, column: 1, offset: 8475 },
-        end: { line: 271, column: 260, offset: 8734 }
+        start: { line: 276, column: 1, offset: 8527 },
+        end: { line: 276, column: 260, offset: 8786 }
       }
     },
     {
@@ -1552,8 +1598,8 @@ export default {
           type: 'text',
           value: 'Pull requests should provide some basic context and link the relevant issue. Here is an ',
           position: {
-            start: { line: 273, column: 1, offset: 8736 },
-            end: { line: 273, column: 89, offset: 8824 }
+            start: { line: 278, column: 1, offset: 8788 },
+            end: { line: 278, column: 89, offset: 8876 }
           }
         },
         {
@@ -1565,22 +1611,22 @@ export default {
               type: 'text',
               value: 'example pull request',
               position: {
-                start: { line: 273, column: 90, offset: 8825 },
-                end: { line: 273, column: 110, offset: 8845 }
+                start: { line: 278, column: 90, offset: 8877 },
+                end: { line: 278, column: 110, offset: 8897 }
               }
             }
           ],
           position: {
-            start: { line: 273, column: 89, offset: 8824 },
-            end: { line: 273, column: 160, offset: 8895 }
+            start: { line: 278, column: 89, offset: 8876 },
+            end: { line: 278, column: 160, offset: 8947 }
           }
         },
         {
           type: 'text',
           value: '. If you are interested in contributing, the ',
           position: {
-            start: { line: 273, column: 160, offset: 8895 },
-            end: { line: 273, column: 205, offset: 8940 }
+            start: { line: 278, column: 160, offset: 8947 },
+            end: { line: 278, column: 205, offset: 8992 }
           }
         },
         {
@@ -1592,28 +1638,28 @@ export default {
               type: 'text',
               value: 'help wanted',
               position: {
-                start: { line: 273, column: 206, offset: 8941 },
-                end: { line: 273, column: 217, offset: 8952 }
+                start: { line: 278, column: 206, offset: 8993 },
+                end: { line: 278, column: 217, offset: 9004 }
               }
             }
           ],
           position: {
-            start: { line: 273, column: 205, offset: 8940 },
-            end: { line: 273, column: 315, offset: 9050 }
+            start: { line: 278, column: 205, offset: 8992 },
+            end: { line: 278, column: 315, offset: 9102 }
           }
         },
         {
           type: 'text',
           value: ' tag is a good place to start.',
           position: {
-            start: { line: 273, column: 315, offset: 9050 },
-            end: { line: 273, column: 345, offset: 9080 }
+            start: { line: 278, column: 315, offset: 9102 },
+            end: { line: 278, column: 345, offset: 9132 }
           }
         }
       ],
       position: {
-        start: { line: 273, column: 1, offset: 8736 },
-        end: { line: 273, column: 345, offset: 9080 }
+        start: { line: 278, column: 1, offset: 8788 },
+        end: { line: 278, column: 345, offset: 9132 }
       }
     },
     {
@@ -1623,8 +1669,8 @@ export default {
           type: 'text',
           value: 'For more information please see ',
           position: {
-            start: { line: 275, column: 1, offset: 9082 },
-            end: { line: 275, column: 33, offset: 9114 }
+            start: { line: 280, column: 1, offset: 9134 },
+            end: { line: 280, column: 33, offset: 9166 }
           }
         },
         {
@@ -1636,20 +1682,20 @@ export default {
               type: 'text',
               value: 'CONTRIBUTING.md',
               position: {
-                start: { line: 275, column: 34, offset: 9115 },
-                end: { line: 275, column: 49, offset: 9130 }
+                start: { line: 280, column: 34, offset: 9167 },
+                end: { line: 280, column: 49, offset: 9182 }
               }
             }
           ],
           position: {
-            start: { line: 275, column: 33, offset: 9114 },
-            end: { line: 275, column: 119, offset: 9200 }
+            start: { line: 280, column: 33, offset: 9166 },
+            end: { line: 280, column: 119, offset: 9252 }
           }
         }
       ],
       position: {
-        start: { line: 275, column: 1, offset: 9082 },
-        end: { line: 275, column: 119, offset: 9200 }
+        start: { line: 280, column: 1, offset: 9134 },
+        end: { line: 280, column: 119, offset: 9252 }
       }
     },
     {
@@ -1660,14 +1706,14 @@ export default {
           type: 'text',
           value: 'License',
           position: {
-            start: { line: 277, column: 4, offset: 9205 },
-            end: { line: 277, column: 11, offset: 9212 }
+            start: { line: 282, column: 4, offset: 9257 },
+            end: { line: 282, column: 11, offset: 9264 }
           }
         }
       ],
       position: {
-        start: { line: 277, column: 1, offset: 9202 },
-        end: { line: 277, column: 11, offset: 9212 }
+        start: { line: 282, column: 1, offset: 9254 },
+        end: { line: 282, column: 11, offset: 9264 }
       }
     },
     {
@@ -1677,8 +1723,8 @@ export default {
           type: 'text',
           value: 'Rubico is distributed under the ',
           position: {
-            start: { line: 278, column: 1, offset: 9213 },
-            end: { line: 278, column: 33, offset: 9245 }
+            start: { line: 283, column: 1, offset: 9265 },
+            end: { line: 283, column: 33, offset: 9297 }
           }
         },
         {
@@ -1690,28 +1736,28 @@ export default {
               type: 'text',
               value: 'CFOSS License',
               position: {
-                start: { line: 278, column: 34, offset: 9246 },
-                end: { line: 278, column: 47, offset: 9259 }
+                start: { line: 283, column: 34, offset: 9298 },
+                end: { line: 283, column: 47, offset: 9311 }
               }
             }
           ],
           position: {
-            start: { line: 278, column: 33, offset: 9245 },
-            end: { line: 278, column: 99, offset: 9311 }
+            start: { line: 283, column: 33, offset: 9297 },
+            end: { line: 283, column: 99, offset: 9363 }
           }
         },
         {
           type: 'text',
           value: '.',
           position: {
-            start: { line: 278, column: 99, offset: 9311 },
-            end: { line: 278, column: 100, offset: 9312 }
+            start: { line: 283, column: 99, offset: 9363 },
+            end: { line: 283, column: 100, offset: 9364 }
           }
         }
       ],
       position: {
-        start: { line: 278, column: 1, offset: 9213 },
-        end: { line: 278, column: 100, offset: 9312 }
+        start: { line: 283, column: 1, offset: 9265 },
+        end: { line: 283, column: 100, offset: 9364 }
       }
     },
     {
@@ -1722,14 +1768,14 @@ export default {
           type: 'text',
           value: 'Support',
           position: {
-            start: { line: 280, column: 4, offset: 9317 },
-            end: { line: 280, column: 11, offset: 9324 }
+            start: { line: 285, column: 4, offset: 9369 },
+            end: { line: 285, column: 11, offset: 9376 }
           }
         }
       ],
       position: {
-        start: { line: 280, column: 1, offset: 9314 },
-        end: { line: 280, column: 11, offset: 9324 }
+        start: { line: 285, column: 1, offset: 9366 },
+        end: { line: 285, column: 11, offset: 9376 }
       }
     },
     {
@@ -1750,20 +1796,20 @@ export default {
                   type: 'text',
                   value: 'minimum Node.js version: 16',
                   position: {
-                    start: { line: 281, column: 4, offset: 9328 },
-                    end: { line: 281, column: 31, offset: 9355 }
+                    start: { line: 286, column: 4, offset: 9380 },
+                    end: { line: 286, column: 31, offset: 9407 }
                   }
                 }
               ],
               position: {
-                start: { line: 281, column: 4, offset: 9328 },
-                end: { line: 281, column: 31, offset: 9355 }
+                start: { line: 286, column: 4, offset: 9380 },
+                end: { line: 286, column: 31, offset: 9407 }
               }
             }
           ],
           position: {
-            start: { line: 281, column: 2, offset: 9326 },
-            end: { line: 281, column: 31, offset: 9355 }
+            start: { line: 286, column: 2, offset: 9378 },
+            end: { line: 286, column: 31, offset: 9407 }
           }
         },
         {
@@ -1778,20 +1824,20 @@ export default {
                   type: 'text',
                   value: 'minimum Chrome version: 63',
                   position: {
-                    start: { line: 282, column: 4, offset: 9359 },
-                    end: { line: 282, column: 30, offset: 9385 }
+                    start: { line: 287, column: 4, offset: 9411 },
+                    end: { line: 287, column: 30, offset: 9437 }
                   }
                 }
               ],
               position: {
-                start: { line: 282, column: 4, offset: 9359 },
-                end: { line: 282, column: 30, offset: 9385 }
+                start: { line: 287, column: 4, offset: 9411 },
+                end: { line: 287, column: 30, offset: 9437 }
               }
             }
           ],
           position: {
-            start: { line: 282, column: 2, offset: 9357 },
-            end: { line: 282, column: 30, offset: 9385 }
+            start: { line: 287, column: 2, offset: 9409 },
+            end: { line: 287, column: 30, offset: 9437 }
           }
         },
         {
@@ -1806,20 +1852,20 @@ export default {
                   type: 'text',
                   value: 'minimum Firefox version: 57',
                   position: {
-                    start: { line: 283, column: 4, offset: 9389 },
-                    end: { line: 283, column: 31, offset: 9416 }
+                    start: { line: 288, column: 4, offset: 9441 },
+                    end: { line: 288, column: 31, offset: 9468 }
                   }
                 }
               ],
               position: {
-                start: { line: 283, column: 4, offset: 9389 },
-                end: { line: 283, column: 31, offset: 9416 }
+                start: { line: 288, column: 4, offset: 9441 },
+                end: { line: 288, column: 31, offset: 9468 }
               }
             }
           ],
           position: {
-            start: { line: 283, column: 2, offset: 9387 },
-            end: { line: 283, column: 31, offset: 9416 }
+            start: { line: 288, column: 2, offset: 9439 },
+            end: { line: 288, column: 31, offset: 9468 }
           }
         },
         {
@@ -1834,20 +1880,20 @@ export default {
                   type: 'text',
                   value: 'minimum Edge version: 79',
                   position: {
-                    start: { line: 284, column: 4, offset: 9420 },
-                    end: { line: 284, column: 28, offset: 9444 }
+                    start: { line: 289, column: 4, offset: 9472 },
+                    end: { line: 289, column: 28, offset: 9496 }
                   }
                 }
               ],
               position: {
-                start: { line: 284, column: 4, offset: 9420 },
-                end: { line: 284, column: 28, offset: 9444 }
+                start: { line: 289, column: 4, offset: 9472 },
+                end: { line: 289, column: 28, offset: 9496 }
               }
             }
           ],
           position: {
-            start: { line: 284, column: 2, offset: 9418 },
-            end: { line: 284, column: 28, offset: 9444 }
+            start: { line: 289, column: 2, offset: 9470 },
+            end: { line: 289, column: 28, offset: 9496 }
           }
         },
         {
@@ -1862,26 +1908,26 @@ export default {
                   type: 'text',
                   value: 'minimum Safari version: 11.1',
                   position: {
-                    start: { line: 285, column: 4, offset: 9448 },
-                    end: { line: 285, column: 32, offset: 9476 }
+                    start: { line: 290, column: 4, offset: 9500 },
+                    end: { line: 290, column: 32, offset: 9528 }
                   }
                 }
               ],
               position: {
-                start: { line: 285, column: 4, offset: 9448 },
-                end: { line: 285, column: 32, offset: 9476 }
+                start: { line: 290, column: 4, offset: 9500 },
+                end: { line: 290, column: 32, offset: 9528 }
               }
             }
           ],
           position: {
-            start: { line: 285, column: 2, offset: 9446 },
-            end: { line: 285, column: 32, offset: 9476 }
+            start: { line: 290, column: 2, offset: 9498 },
+            end: { line: 290, column: 32, offset: 9528 }
           }
         }
       ],
       position: {
-        start: { line: 281, column: 2, offset: 9326 },
-        end: { line: 285, column: 32, offset: 9476 }
+        start: { line: 286, column: 2, offset: 9378 },
+        end: { line: 290, column: 32, offset: 9528 }
       }
     },
     {
@@ -1892,14 +1938,14 @@ export default {
           type: 'text',
           value: 'Blog',
           position: {
-            start: { line: 287, column: 4, offset: 9481 },
-            end: { line: 287, column: 8, offset: 9485 }
+            start: { line: 292, column: 4, offset: 9533 },
+            end: { line: 292, column: 8, offset: 9537 }
           }
         }
       ],
       position: {
-        start: { line: 287, column: 1, offset: 9478 },
-        end: { line: 287, column: 8, offset: 9485 }
+        start: { line: 292, column: 1, offset: 9530 },
+        end: { line: 292, column: 8, offset: 9537 }
       }
     },
     {
@@ -1909,8 +1955,8 @@ export default {
           type: 'text',
           value: 'Learn more about Rubico and [A]synchronous Functional Programming at ',
           position: {
-            start: { line: 288, column: 1, offset: 9486 },
-            end: { line: 288, column: 70, offset: 9555 }
+            start: { line: 293, column: 1, offset: 9538 },
+            end: { line: 293, column: 70, offset: 9607 }
           }
         },
         {
@@ -1922,33 +1968,33 @@ export default {
               type: 'text',
               value: 'https://rubico.land/blog',
               position: {
-                start: { line: 288, column: 71, offset: 9556 },
-                end: { line: 288, column: 95, offset: 9580 }
+                start: { line: 293, column: 71, offset: 9608 },
+                end: { line: 293, column: 95, offset: 9632 }
               }
             }
           ],
           position: {
-            start: { line: 288, column: 70, offset: 9555 },
-            end: { line: 288, column: 122, offset: 9607 }
+            start: { line: 293, column: 70, offset: 9607 },
+            end: { line: 293, column: 122, offset: 9659 }
           }
         },
         {
           type: 'text',
           value: '.',
           position: {
-            start: { line: 288, column: 122, offset: 9607 },
-            end: { line: 288, column: 123, offset: 9608 }
+            start: { line: 293, column: 122, offset: 9659 },
+            end: { line: 293, column: 123, offset: 9660 }
           }
         }
       ],
       position: {
-        start: { line: 288, column: 1, offset: 9486 },
-        end: { line: 288, column: 123, offset: 9608 }
+        start: { line: 293, column: 1, offset: 9538 },
+        end: { line: 293, column: 123, offset: 9660 }
       }
     }
   ],
   position: {
     start: { line: 1, column: 1, offset: 0 },
-    end: { line: 289, column: 1, offset: 9609 }
+    end: { line: 294, column: 1, offset: 9661 }
   }
 }

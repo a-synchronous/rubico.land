@@ -25083,6 +25083,494 @@ export default [
     fileName: '/home/richard/code/rubico.land/../rubico/and.js'
   },
   {
+    name: '_toSorted',
+    synopsis: '```coffeescript [specscript]\n' +
+      '_toSorted(\n' +
+      '  array Array,\n' +
+      '  comparator? (a any, b any)=>number,\n' +
+      ') -> sorted Array\n' +
+      '```',
+    description: 'Sort a copy of an array. Does not mutate the original array.\n' +
+      '\n' +
+      'Uses a copy + `Array.prototype.sort` so it works in runtimes without `Array.prototype.toSorted` (Node.js < 20). Like `Array.prototype.toSorted`, empty slots are treated as `undefined` and sorted to the end.',
+    mdast: {
+      name: {
+        type: 'root',
+        children: [
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: '_toSorted',
+                position: {
+                  start: { line: 1, column: 1, offset: 0 },
+                  end: { line: 1, column: 10, offset: 9 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 1, column: 1, offset: 0 },
+              end: { line: 1, column: 10, offset: 9 }
+            }
+          }
+        ],
+        position: {
+          start: { line: 1, column: 1, offset: 0 },
+          end: { line: 1, column: 10, offset: 9 }
+        }
+      },
+      synopsis: {
+        type: 'root',
+        children: [
+          {
+            type: 'code',
+            lang: 'coffeescript',
+            meta: '[specscript]',
+            value: '_toSorted(\n' +
+              '  array Array,\n' +
+              '  comparator? (a any, b any)=>number,\n' +
+              ') -> sorted Array',
+            position: {
+              start: { line: 1, column: 1, offset: 0 },
+              end: { line: 6, column: 4, offset: 114 }
+            }
+          }
+        ],
+        position: {
+          start: { line: 1, column: 1, offset: 0 },
+          end: { line: 6, column: 4, offset: 114 }
+        }
+      },
+      description: {
+        type: 'root',
+        children: [
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: 'Sort a copy of an array. Does not mutate the original array.',
+                position: {
+                  start: { line: 1, column: 1, offset: 0 },
+                  end: { line: 1, column: 61, offset: 60 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 1, column: 1, offset: 0 },
+              end: { line: 1, column: 61, offset: 60 }
+            }
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: 'Uses a copy + ',
+                position: {
+                  start: { line: 3, column: 1, offset: 62 },
+                  end: { line: 3, column: 15, offset: 76 }
+                }
+              },
+              {
+                type: 'inlineCode',
+                value: 'Array.prototype.sort',
+                position: {
+                  start: { line: 3, column: 15, offset: 76 },
+                  end: { line: 3, column: 37, offset: 98 }
+                }
+              },
+              {
+                type: 'text',
+                value: ' so it works in runtimes without ',
+                position: {
+                  start: { line: 3, column: 37, offset: 98 },
+                  end: { line: 3, column: 70, offset: 131 }
+                }
+              },
+              {
+                type: 'inlineCode',
+                value: 'Array.prototype.toSorted',
+                position: {
+                  start: { line: 3, column: 70, offset: 131 },
+                  end: { line: 3, column: 96, offset: 157 }
+                }
+              },
+              {
+                type: 'text',
+                value: ' (Node.js < 20). Like ',
+                position: {
+                  start: { line: 3, column: 96, offset: 157 },
+                  end: { line: 3, column: 118, offset: 179 }
+                }
+              },
+              {
+                type: 'inlineCode',
+                value: 'Array.prototype.toSorted',
+                position: {
+                  start: { line: 3, column: 118, offset: 179 },
+                  end: { line: 3, column: 144, offset: 205 }
+                }
+              },
+              {
+                type: 'text',
+                value: ', empty slots are treated as ',
+                position: {
+                  start: { line: 3, column: 144, offset: 205 },
+                  end: { line: 3, column: 173, offset: 234 }
+                }
+              },
+              {
+                type: 'inlineCode',
+                value: 'undefined',
+                position: {
+                  start: { line: 3, column: 173, offset: 234 },
+                  end: { line: 3, column: 184, offset: 245 }
+                }
+              },
+              {
+                type: 'text',
+                value: ' and sorted to the end.',
+                position: {
+                  start: { line: 3, column: 184, offset: 245 },
+                  end: { line: 3, column: 207, offset: 268 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 3, column: 1, offset: 62 },
+              end: { line: 3, column: 207, offset: 268 }
+            }
+          }
+        ],
+        position: {
+          start: { line: 1, column: 1, offset: 0 },
+          end: { line: 3, column: 207, offset: 268 }
+        }
+      }
+    },
+    fileName: '/home/richard/code/rubico.land/../rubico/array/toSorted.js'
+  },
+  {
+    name: 'toSorted',
+    synopsis: '```coffeescript [specscript]\n' +
+      'type Comparator = (a any, b any)=>number\n' +
+      '\n' +
+      'toSorted(array Promise|Array, comparator? Comparator) -> sorted Promise|Array\n' +
+      '\n' +
+      'toSorted(comparator? Comparator)(array Array) -> sorted Array\n' +
+      '```',
+    description: 'Returns a new array with the elements of the input array sorted. The input array is not mutated.\n' +
+      '\n' +
+      '`toSorted` follows the semantics of [Array.prototype.toSorted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/toSorted), and works in runtimes that do not have it natively.\n' +
+      '\n' +
+      '```javascript [playground]\n' +
+      "import toSorted from 'https://cdn.jsdelivr.net/npm/rubico/dist/array/toSorted.es.js'\n" +
+      '\n' +
+      'const array = [3, 1, 2]\n' +
+      '\n' +
+      'const sorted = toSorted(array, (a, b) => a - b)\n' +
+      '\n' +
+      'console.log(sorted) // [1, 2, 3]\n' +
+      'console.log(array) // [3, 1, 2]\n' +
+      '```\n' +
+      '\n' +
+      'If the comparator is omitted, elements are converted to strings and sorted by UTF-16 code unit order, same as `Array.prototype.toSorted`.\n' +
+      '\n' +
+      '```javascript [playground]\n' +
+      "import toSorted from 'https://cdn.jsdelivr.net/npm/rubico/dist/array/toSorted.es.js'\n" +
+      '\n' +
+      'console.log(toSorted([10, 1, 2])) // [1, 10, 2]\n' +
+      "console.log(toSorted(['c', 'a', 'b'])) // ['a', 'b', 'c']\n" +
+      '```\n' +
+      '\n' +
+      '`toSorted` composes in a lazy way.\n' +
+      '\n' +
+      '```javascript [playground]\n' +
+      "import toSorted from 'https://cdn.jsdelivr.net/npm/rubico/dist/array/toSorted.es.js'\n" +
+      '\n' +
+      'const sorted = pipe([3, 1, 2], [\n' +
+      '  map(number => number ** 2),\n' +
+      '  toSorted((a, b) => b - a),\n' +
+      '])\n' +
+      '\n' +
+      'console.log(sorted) // [9, 4, 1]\n' +
+      '```\n' +
+      '\n' +
+      'Any promises passed in argument position are resolved for their values before further execution. Asynchronous comparators are not supported; the comparator must return a number synchronously.\n' +
+      '\n' +
+      '```javascript [playground]\n' +
+      "import toSorted from 'https://cdn.jsdelivr.net/npm/rubico/dist/array/toSorted.es.js'\n" +
+      '\n' +
+      'toSorted(Promise.resolve([3, 1, 2]), (a, b) => a - b).then(console.log) // [1, 2, 3]\n' +
+      '```',
+    mdast: {
+      name: {
+        type: 'root',
+        children: [
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: 'toSorted',
+                position: {
+                  start: { line: 1, column: 1, offset: 0 },
+                  end: { line: 1, column: 9, offset: 8 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 1, column: 1, offset: 0 },
+              end: { line: 1, column: 9, offset: 8 }
+            }
+          }
+        ],
+        position: {
+          start: { line: 1, column: 1, offset: 0 },
+          end: { line: 1, column: 9, offset: 8 }
+        }
+      },
+      synopsis: {
+        type: 'root',
+        children: [
+          {
+            type: 'code',
+            lang: 'coffeescript',
+            meta: '[specscript]',
+            value: 'type Comparator = (a any, b any)=>number\n' +
+              '\n' +
+              'toSorted(array Promise|Array, comparator? Comparator) -> sorted Promise|Array\n' +
+              '\n' +
+              'toSorted(comparator? Comparator)(array Array) -> sorted Array',
+            position: {
+              start: { line: 1, column: 1, offset: 0 },
+              end: { line: 7, column: 4, offset: 215 }
+            }
+          }
+        ],
+        position: {
+          start: { line: 1, column: 1, offset: 0 },
+          end: { line: 7, column: 4, offset: 215 }
+        }
+      },
+      description: {
+        type: 'root',
+        children: [
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: 'Returns a new array with the elements of the input array sorted. The input array is not mutated.',
+                position: {
+                  start: { line: 1, column: 1, offset: 0 },
+                  end: { line: 1, column: 97, offset: 96 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 1, column: 1, offset: 0 },
+              end: { line: 1, column: 97, offset: 96 }
+            }
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'inlineCode',
+                value: 'toSorted',
+                position: {
+                  start: { line: 3, column: 1, offset: 98 },
+                  end: { line: 3, column: 11, offset: 108 }
+                }
+              },
+              {
+                type: 'text',
+                value: ' follows the semantics of ',
+                position: {
+                  start: { line: 3, column: 11, offset: 108 },
+                  end: { line: 3, column: 37, offset: 134 }
+                }
+              },
+              {
+                type: 'link',
+                title: null,
+                url: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/toSorted',
+                children: [
+                  {
+                    type: 'text',
+                    value: 'Array.prototype.toSorted',
+                    position: {
+                      start: { line: 3, column: 38, offset: 135 },
+                      end: { line: 3, column: 62, offset: 159 }
+                    }
+                  }
+                ],
+                position: {
+                  start: { line: 3, column: 37, offset: 134 },
+                  end: { line: 3, column: 160, offset: 257 }
+                }
+              },
+              {
+                type: 'text',
+                value: ', and works in runtimes that do not have it natively.',
+                position: {
+                  start: { line: 3, column: 160, offset: 257 },
+                  end: { line: 3, column: 213, offset: 310 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 3, column: 1, offset: 98 },
+              end: { line: 3, column: 213, offset: 310 }
+            }
+          },
+          {
+            type: 'code',
+            lang: 'javascript',
+            meta: '[playground]',
+            value: "import toSorted from 'https://cdn.jsdelivr.net/npm/rubico/dist/array/toSorted.es.js'\n" +
+              '\n' +
+              'const array = [3, 1, 2]\n' +
+              '\n' +
+              'const sorted = toSorted(array, (a, b) => a - b)\n' +
+              '\n' +
+              'console.log(sorted) // [1, 2, 3]\n' +
+              'console.log(array) // [3, 1, 2]',
+            position: {
+              start: { line: 5, column: 1, offset: 312 },
+              end: { line: 14, column: 4, offset: 567 }
+            }
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: 'If the comparator is omitted, elements are converted to strings and sorted by UTF-16 code unit order, same as ',
+                position: {
+                  start: { line: 16, column: 1, offset: 569 },
+                  end: { line: 16, column: 111, offset: 679 }
+                }
+              },
+              {
+                type: 'inlineCode',
+                value: 'Array.prototype.toSorted',
+                position: {
+                  start: { line: 16, column: 111, offset: 679 },
+                  end: { line: 16, column: 137, offset: 705 }
+                }
+              },
+              {
+                type: 'text',
+                value: '.',
+                position: {
+                  start: { line: 16, column: 137, offset: 705 },
+                  end: { line: 16, column: 138, offset: 706 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 16, column: 1, offset: 569 },
+              end: { line: 16, column: 138, offset: 706 }
+            }
+          },
+          {
+            type: 'code',
+            lang: 'javascript',
+            meta: '[playground]',
+            value: "import toSorted from 'https://cdn.jsdelivr.net/npm/rubico/dist/array/toSorted.es.js'\n" +
+              '\n' +
+              'console.log(toSorted([10, 1, 2])) // [1, 10, 2]\n' +
+              "console.log(toSorted(['c', 'a', 'b'])) // ['a', 'b', 'c']",
+            position: {
+              start: { line: 18, column: 1, offset: 708 },
+              end: { line: 23, column: 4, offset: 930 }
+            }
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'inlineCode',
+                value: 'toSorted',
+                position: {
+                  start: { line: 25, column: 1, offset: 932 },
+                  end: { line: 25, column: 11, offset: 942 }
+                }
+              },
+              {
+                type: 'text',
+                value: ' composes in a lazy way.',
+                position: {
+                  start: { line: 25, column: 11, offset: 942 },
+                  end: { line: 25, column: 35, offset: 966 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 25, column: 1, offset: 932 },
+              end: { line: 25, column: 35, offset: 966 }
+            }
+          },
+          {
+            type: 'code',
+            lang: 'javascript',
+            meta: '[playground]',
+            value: "import toSorted from 'https://cdn.jsdelivr.net/npm/rubico/dist/array/toSorted.es.js'\n" +
+              '\n' +
+              'const sorted = pipe([3, 1, 2], [\n' +
+              '  map(number => number ** 2),\n' +
+              '  toSorted((a, b) => b - a),\n' +
+              '])\n' +
+              '\n' +
+              'console.log(sorted) // [9, 4, 1]',
+            position: {
+              start: { line: 27, column: 1, offset: 968 },
+              end: { line: 36, column: 4, offset: 1213 }
+            }
+          },
+          {
+            type: 'paragraph',
+            children: [
+              {
+                type: 'text',
+                value: 'Any promises passed in argument position are resolved for their values before further execution. Asynchronous comparators are not supported; the comparator must return a number synchronously.',
+                position: {
+                  start: { line: 38, column: 1, offset: 1215 },
+                  end: { line: 38, column: 192, offset: 1406 }
+                }
+              }
+            ],
+            position: {
+              start: { line: 38, column: 1, offset: 1215 },
+              end: { line: 38, column: 192, offset: 1406 }
+            }
+          },
+          {
+            type: 'code',
+            lang: 'javascript',
+            meta: '[playground]',
+            value: "import toSorted from 'https://cdn.jsdelivr.net/npm/rubico/dist/array/toSorted.es.js'\n" +
+              '\n' +
+              'toSorted(Promise.resolve([3, 1, 2]), (a, b) => a - b).then(console.log) // [1, 2, 3]',
+            position: {
+              start: { line: 40, column: 1, offset: 1408 },
+              end: { line: 44, column: 4, offset: 1609 }
+            }
+          }
+        ],
+        position: {
+          start: { line: 1, column: 1, offset: 0 },
+          end: { line: 44, column: 4, offset: 1609 }
+        }
+      }
+    },
+    fileName: '/home/richard/code/rubico.land/../rubico/array/toSorted.js'
+  },
+  {
     name: 'assign',
     synopsis: '```coffeescript [specscript]\n' +
       'type Resolver = any=>Promise|any\n' +
@@ -35179,24 +35667,26 @@ export default [
     description: 'Comparison operator. Tests if a value is greater than (`>`) another value.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      'const age = 40\n' +
+      'const array = [{ value: 3 }, { value: 1 }, { value: 5 }, { value: 4 }, { value: 2 }]\n' +
       '\n' +
-      'const isAgeGreaterThan21 = gt(age, 21)\n' +
+      'const comparator = gt(get("value"), get("value"))\n' +
       '\n' +
-      'console.log(isAgeGreaterThan21)\n' +
+      'array.sort(switchCase(comparator, 1, -1))\n' +
+      '\n' +
+      'console.log(array)\n' +
       '```\n' +
       '\n' +
-      'If either of the two values are resolver functions, `gt` returns a function that resolves the values to compare.\n' +
+      'One of the arguments to `gt` may be a resolver.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "const isOfLegalAge = gt(get('age'), 21)\n" +
+      'const isOfLegalAge = gt(get("age"), 21)\n' +
       '\n' +
       'const juvenile = { age: 16 }\n' +
       '\n' +
       'console.log(isOfLegalAge(juvenile))\n' +
       '```\n' +
       '\n' +
-      'If either of the resolver functions is asynchronous, `gt` returns an asynchronous function.\n' +
+      'A function passed to `gt` can be asynchronous.\n' +
       '\n' +
       '```javascript [playground]\n' +
       'const asyncIsOfLegalAge = gt(async person => person.age, 21)\n' +
@@ -35214,15 +35704,15 @@ export default [
       '\n' +
       'pipe(\n' +
       '  { value: 1 },\n' +
-      "  gt(5, get('value')),\n" +
-      '  console.log,\n' +
+      '  gt(5, get("value")),\n' +
+      '  console.log\n' +
       ')\n' +
       '```\n' +
       '\n' +
-      'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
+      'Promises are resolved before comparing their values.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "gt(Promise.resolve({ a: 2, b: 1 }), get('a'), get('b')).then(console.log)\n" +
+      'gt(Promise.resolve(2), Promise.resolve(1)).then(console.log)\n' +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -35328,14 +35818,16 @@ export default [
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: 'const age = 40\n' +
+            value: 'const array = [{ value: 3 }, { value: 1 }, { value: 5 }, { value: 4 }, { value: 2 }]\n' +
               '\n' +
-              'const isAgeGreaterThan21 = gt(age, 21)\n' +
+              'const comparator = gt(get("value"), get("value"))\n' +
               '\n' +
-              'console.log(isAgeGreaterThan21)',
+              'array.sort(switchCase(comparator, 1, -1))\n' +
+              '\n' +
+              'console.log(array)',
             position: {
               start: { line: 3, column: 1, offset: 76 },
-              end: { line: 9, column: 4, offset: 194 }
+              end: { line: 11, column: 4, offset: 305 }
             }
           },
           {
@@ -35343,46 +35835,46 @@ export default [
             children: [
               {
                 type: 'text',
-                value: 'If either of the two values are resolver functions, ',
+                value: 'One of the arguments to ',
                 position: {
-                  start: { line: 11, column: 1, offset: 196 },
-                  end: { line: 11, column: 53, offset: 248 }
+                  start: { line: 13, column: 1, offset: 307 },
+                  end: { line: 13, column: 25, offset: 331 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'gt',
                 position: {
-                  start: { line: 11, column: 53, offset: 248 },
-                  end: { line: 11, column: 57, offset: 252 }
+                  start: { line: 13, column: 25, offset: 331 },
+                  end: { line: 13, column: 29, offset: 335 }
                 }
               },
               {
                 type: 'text',
-                value: ' returns a function that resolves the values to compare.',
+                value: ' may be a resolver.',
                 position: {
-                  start: { line: 11, column: 57, offset: 252 },
-                  end: { line: 11, column: 113, offset: 308 }
+                  start: { line: 13, column: 29, offset: 335 },
+                  end: { line: 13, column: 48, offset: 354 }
                 }
               }
             ],
             position: {
-              start: { line: 11, column: 1, offset: 196 },
-              end: { line: 11, column: 113, offset: 308 }
+              start: { line: 13, column: 1, offset: 307 },
+              end: { line: 13, column: 48, offset: 354 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "const isOfLegalAge = gt(get('age'), 21)\n" +
+            value: 'const isOfLegalAge = gt(get("age"), 21)\n' +
               '\n' +
               'const juvenile = { age: 16 }\n' +
               '\n' +
               'console.log(isOfLegalAge(juvenile))',
             position: {
-              start: { line: 13, column: 1, offset: 310 },
-              end: { line: 19, column: 4, offset: 447 }
+              start: { line: 15, column: 1, offset: 356 },
+              end: { line: 21, column: 4, offset: 493 }
             }
           },
           {
@@ -35390,32 +35882,32 @@ export default [
             children: [
               {
                 type: 'text',
-                value: 'If either of the resolver functions is asynchronous, ',
+                value: 'A function passed to ',
                 position: {
-                  start: { line: 21, column: 1, offset: 449 },
-                  end: { line: 21, column: 54, offset: 502 }
+                  start: { line: 23, column: 1, offset: 495 },
+                  end: { line: 23, column: 22, offset: 516 }
                 }
               },
               {
                 type: 'inlineCode',
                 value: 'gt',
                 position: {
-                  start: { line: 21, column: 54, offset: 502 },
-                  end: { line: 21, column: 58, offset: 506 }
+                  start: { line: 23, column: 22, offset: 516 },
+                  end: { line: 23, column: 26, offset: 520 }
                 }
               },
               {
                 type: 'text',
-                value: ' returns an asynchronous function.',
+                value: ' can be asynchronous.',
                 position: {
-                  start: { line: 21, column: 58, offset: 506 },
-                  end: { line: 21, column: 92, offset: 540 }
+                  start: { line: 23, column: 26, offset: 520 },
+                  end: { line: 23, column: 47, offset: 541 }
                 }
               }
             ],
             position: {
-              start: { line: 21, column: 1, offset: 449 },
-              end: { line: 21, column: 92, offset: 540 }
+              start: { line: 23, column: 1, offset: 495 },
+              end: { line: 23, column: 47, offset: 541 }
             }
           },
           {
@@ -35428,8 +35920,8 @@ export default [
               '\n' +
               'asyncIsOfLegalAge(juvenile).then(console.log)',
             position: {
-              start: { line: 23, column: 1, offset: 542 },
-              end: { line: 29, column: 4, offset: 710 }
+              start: { line: 25, column: 1, offset: 543 },
+              end: { line: 31, column: 4, offset: 711 }
             }
           },
           {
@@ -35439,22 +35931,22 @@ export default [
                 type: 'inlineCode',
                 value: 'gt',
                 position: {
-                  start: { line: 31, column: 1, offset: 712 },
-                  end: { line: 31, column: 5, offset: 716 }
+                  start: { line: 33, column: 1, offset: 713 },
+                  end: { line: 33, column: 5, offset: 717 }
                 }
               },
               {
                 type: 'text',
                 value: ' supports a lazy interface for composability.',
                 position: {
-                  start: { line: 31, column: 5, offset: 716 },
-                  end: { line: 31, column: 50, offset: 761 }
+                  start: { line: 33, column: 5, offset: 717 },
+                  end: { line: 33, column: 50, offset: 762 }
                 }
               }
             ],
             position: {
-              start: { line: 31, column: 1, offset: 712 },
-              end: { line: 31, column: 50, offset: 761 }
+              start: { line: 33, column: 1, offset: 713 },
+              end: { line: 33, column: 50, offset: 762 }
             }
           },
           {
@@ -35466,12 +35958,12 @@ export default [
               '\n' +
               'pipe(\n' +
               '  { value: 1 },\n' +
-              "  gt(5, get('value')),\n" +
-              '  console.log,\n' +
+              '  gt(5, get("value")),\n' +
+              '  console.log\n' +
               ')',
             position: {
-              start: { line: 33, column: 1, offset: 763 },
-              end: { line: 42, column: 4, offset: 896 }
+              start: { line: 35, column: 1, offset: 764 },
+              end: { line: 44, column: 4, offset: 896 }
             }
           },
           {
@@ -35479,42 +35971,26 @@ export default [
             children: [
               {
                 type: 'text',
-                value: 'Any promises in ',
+                value: 'Promises are resolved before comparing their values.',
                 position: {
-                  start: { line: 44, column: 1, offset: 898 },
-                  end: { line: 44, column: 17, offset: 914 }
-                }
-              },
-              {
-                type: 'inlineCode',
-                value: 'arguments',
-                position: {
-                  start: { line: 44, column: 17, offset: 914 },
-                  end: { line: 44, column: 28, offset: 925 }
-                }
-              },
-              {
-                type: 'text',
-                value: ' are resolved for their values before further execution for the immediate interface only.',
-                position: {
-                  start: { line: 44, column: 28, offset: 925 },
-                  end: { line: 44, column: 117, offset: 1014 }
+                  start: { line: 46, column: 1, offset: 898 },
+                  end: { line: 46, column: 53, offset: 950 }
                 }
               }
             ],
             position: {
-              start: { line: 44, column: 1, offset: 898 },
-              end: { line: 44, column: 117, offset: 1014 }
+              start: { line: 46, column: 1, offset: 898 },
+              end: { line: 46, column: 53, offset: 950 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "gt(Promise.resolve({ a: 2, b: 1 }), get('a'), get('b')).then(console.log)",
+            value: 'gt(Promise.resolve(2), Promise.resolve(1)).then(console.log)',
             position: {
-              start: { line: 46, column: 1, offset: 1016 },
-              end: { line: 48, column: 4, offset: 1120 }
+              start: { line: 48, column: 1, offset: 952 },
+              end: { line: 50, column: 4, offset: 1043 }
             }
           },
           {
@@ -35524,14 +36000,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 50, column: 1, offset: 1122 },
-                  end: { line: 50, column: 10, offset: 1131 }
+                  start: { line: 52, column: 1, offset: 1045 },
+                  end: { line: 52, column: 10, offset: 1054 }
                 }
               }
             ],
             position: {
-              start: { line: 50, column: 1, offset: 1122 },
-              end: { line: 50, column: 10, offset: 1131 }
+              start: { line: 52, column: 1, offset: 1045 },
+              end: { line: 52, column: 10, offset: 1054 }
             }
           },
           {
@@ -35557,26 +36033,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 51, column: 5, offset: 1136 },
-                              end: { line: 51, column: 8, offset: 1139 }
+                              start: { line: 53, column: 5, offset: 1059 },
+                              end: { line: 53, column: 8, offset: 1062 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 51, column: 4, offset: 1135 },
-                          end: { line: 51, column: 20, offset: 1151 }
+                          start: { line: 53, column: 4, offset: 1058 },
+                          end: { line: 53, column: 20, offset: 1074 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 51, column: 4, offset: 1135 },
-                      end: { line: 51, column: 20, offset: 1151 }
+                      start: { line: 53, column: 4, offset: 1058 },
+                      end: { line: 53, column: 20, offset: 1074 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 51, column: 2, offset: 1133 },
-                  end: { line: 51, column: 20, offset: 1151 }
+                  start: { line: 53, column: 2, offset: 1056 },
+                  end: { line: 53, column: 20, offset: 1074 }
                 }
               },
               {
@@ -35596,26 +36072,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 52, column: 5, offset: 1156 },
-                              end: { line: 52, column: 7, offset: 1158 }
+                              start: { line: 54, column: 5, offset: 1079 },
+                              end: { line: 54, column: 7, offset: 1081 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 52, column: 4, offset: 1155 },
-                          end: { line: 52, column: 18, offset: 1169 }
+                          start: { line: 54, column: 4, offset: 1078 },
+                          end: { line: 54, column: 18, offset: 1092 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 52, column: 4, offset: 1155 },
-                      end: { line: 52, column: 18, offset: 1169 }
+                      start: { line: 54, column: 4, offset: 1078 },
+                      end: { line: 54, column: 18, offset: 1092 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 52, column: 2, offset: 1153 },
-                  end: { line: 52, column: 18, offset: 1169 }
+                  start: { line: 54, column: 2, offset: 1076 },
+                  end: { line: 54, column: 18, offset: 1092 }
                 }
               },
               {
@@ -35635,26 +36111,26 @@ export default [
                             type: 'text',
                             value: 'lt',
                             position: {
-                              start: { line: 53, column: 5, offset: 1174 },
-                              end: { line: 53, column: 7, offset: 1176 }
+                              start: { line: 55, column: 5, offset: 1097 },
+                              end: { line: 55, column: 7, offset: 1099 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 53, column: 4, offset: 1173 },
-                          end: { line: 53, column: 18, offset: 1187 }
+                          start: { line: 55, column: 4, offset: 1096 },
+                          end: { line: 55, column: 18, offset: 1110 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 53, column: 4, offset: 1173 },
-                      end: { line: 53, column: 18, offset: 1187 }
+                      start: { line: 55, column: 4, offset: 1096 },
+                      end: { line: 55, column: 18, offset: 1110 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 53, column: 2, offset: 1171 },
-                  end: { line: 53, column: 18, offset: 1187 }
+                  start: { line: 55, column: 2, offset: 1094 },
+                  end: { line: 55, column: 18, offset: 1110 }
                 }
               },
               {
@@ -35674,26 +36150,26 @@ export default [
                             type: 'text',
                             value: 'gte',
                             position: {
-                              start: { line: 54, column: 5, offset: 1192 },
-                              end: { line: 54, column: 8, offset: 1195 }
+                              start: { line: 56, column: 5, offset: 1115 },
+                              end: { line: 56, column: 8, offset: 1118 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 54, column: 4, offset: 1191 },
-                          end: { line: 54, column: 20, offset: 1207 }
+                          start: { line: 56, column: 4, offset: 1114 },
+                          end: { line: 56, column: 20, offset: 1130 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 54, column: 4, offset: 1191 },
-                      end: { line: 54, column: 20, offset: 1207 }
+                      start: { line: 56, column: 4, offset: 1114 },
+                      end: { line: 56, column: 20, offset: 1130 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 54, column: 2, offset: 1189 },
-                  end: { line: 54, column: 20, offset: 1207 }
+                  start: { line: 56, column: 2, offset: 1112 },
+                  end: { line: 56, column: 20, offset: 1130 }
                 }
               },
               {
@@ -35713,26 +36189,26 @@ export default [
                             type: 'text',
                             value: 'lte',
                             position: {
-                              start: { line: 55, column: 5, offset: 1212 },
-                              end: { line: 55, column: 8, offset: 1215 }
+                              start: { line: 57, column: 5, offset: 1135 },
+                              end: { line: 57, column: 8, offset: 1138 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1211 },
-                          end: { line: 55, column: 20, offset: 1227 }
+                          start: { line: 57, column: 4, offset: 1134 },
+                          end: { line: 57, column: 20, offset: 1150 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1211 },
-                      end: { line: 55, column: 20, offset: 1227 }
+                      start: { line: 57, column: 4, offset: 1134 },
+                      end: { line: 57, column: 20, offset: 1150 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1209 },
-                  end: { line: 55, column: 20, offset: 1227 }
+                  start: { line: 57, column: 2, offset: 1132 },
+                  end: { line: 57, column: 20, offset: 1150 }
                 }
               },
               {
@@ -35752,38 +36228,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 56, column: 5, offset: 1232 },
-                              end: { line: 56, column: 13, offset: 1240 }
+                              start: { line: 58, column: 5, offset: 1155 },
+                              end: { line: 58, column: 13, offset: 1163 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 56, column: 4, offset: 1231 },
-                          end: { line: 56, column: 30, offset: 1257 }
+                          start: { line: 58, column: 4, offset: 1154 },
+                          end: { line: 58, column: 30, offset: 1180 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1231 },
-                      end: { line: 56, column: 30, offset: 1257 }
+                      start: { line: 58, column: 4, offset: 1154 },
+                      end: { line: 58, column: 30, offset: 1180 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1229 },
-                  end: { line: 56, column: 30, offset: 1257 }
+                  start: { line: 58, column: 2, offset: 1152 },
+                  end: { line: 58, column: 30, offset: 1180 }
                 }
               }
             ],
             position: {
-              start: { line: 51, column: 2, offset: 1133 },
-              end: { line: 56, column: 30, offset: 1257 }
+              start: { line: 53, column: 2, offset: 1056 },
+              end: { line: 58, column: 30, offset: 1180 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 56, column: 30, offset: 1257 }
+          end: { line: 58, column: 30, offset: 1180 }
         }
       }
     },
@@ -35851,10 +36327,10 @@ export default [
       ')\n' +
       '```\n' +
       '\n' +
-      'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
+      'Promises are resolved before comparing their values.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "gte(Promise.resolve({ a: 1, b: 1 }), get('a'), get('b')).then(console.log)\n" +
+      'gte(Promise.resolve(2), Promise.resolve(1)).then(console.log)\n' +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -36115,42 +36591,26 @@ export default [
             children: [
               {
                 type: 'text',
-                value: 'Any promises in ',
+                value: 'Promises are resolved before comparing their values.',
                 position: {
                   start: { line: 48, column: 1, offset: 1042 },
-                  end: { line: 48, column: 17, offset: 1058 }
-                }
-              },
-              {
-                type: 'inlineCode',
-                value: 'arguments',
-                position: {
-                  start: { line: 48, column: 17, offset: 1058 },
-                  end: { line: 48, column: 28, offset: 1069 }
-                }
-              },
-              {
-                type: 'text',
-                value: ' are resolved for their values before further execution for the immediate interface only.',
-                position: {
-                  start: { line: 48, column: 28, offset: 1069 },
-                  end: { line: 48, column: 117, offset: 1158 }
+                  end: { line: 48, column: 53, offset: 1094 }
                 }
               }
             ],
             position: {
               start: { line: 48, column: 1, offset: 1042 },
-              end: { line: 48, column: 117, offset: 1158 }
+              end: { line: 48, column: 53, offset: 1094 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "gte(Promise.resolve({ a: 1, b: 1 }), get('a'), get('b')).then(console.log)",
+            value: 'gte(Promise.resolve(2), Promise.resolve(1)).then(console.log)',
             position: {
-              start: { line: 50, column: 1, offset: 1160 },
-              end: { line: 52, column: 4, offset: 1265 }
+              start: { line: 50, column: 1, offset: 1096 },
+              end: { line: 52, column: 4, offset: 1188 }
             }
           },
           {
@@ -36160,14 +36620,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 54, column: 1, offset: 1267 },
-                  end: { line: 54, column: 10, offset: 1276 }
+                  start: { line: 54, column: 1, offset: 1190 },
+                  end: { line: 54, column: 10, offset: 1199 }
                 }
               }
             ],
             position: {
-              start: { line: 54, column: 1, offset: 1267 },
-              end: { line: 54, column: 10, offset: 1276 }
+              start: { line: 54, column: 1, offset: 1190 },
+              end: { line: 54, column: 10, offset: 1199 }
             }
           },
           {
@@ -36193,26 +36653,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 55, column: 5, offset: 1281 },
-                              end: { line: 55, column: 8, offset: 1284 }
+                              start: { line: 55, column: 5, offset: 1204 },
+                              end: { line: 55, column: 8, offset: 1207 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1280 },
-                          end: { line: 55, column: 20, offset: 1296 }
+                          start: { line: 55, column: 4, offset: 1203 },
+                          end: { line: 55, column: 20, offset: 1219 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1280 },
-                      end: { line: 55, column: 20, offset: 1296 }
+                      start: { line: 55, column: 4, offset: 1203 },
+                      end: { line: 55, column: 20, offset: 1219 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1278 },
-                  end: { line: 55, column: 20, offset: 1296 }
+                  start: { line: 55, column: 2, offset: 1201 },
+                  end: { line: 55, column: 20, offset: 1219 }
                 }
               },
               {
@@ -36232,26 +36692,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 56, column: 5, offset: 1301 },
-                              end: { line: 56, column: 7, offset: 1303 }
+                              start: { line: 56, column: 5, offset: 1224 },
+                              end: { line: 56, column: 7, offset: 1226 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 56, column: 4, offset: 1300 },
-                          end: { line: 56, column: 18, offset: 1314 }
+                          start: { line: 56, column: 4, offset: 1223 },
+                          end: { line: 56, column: 18, offset: 1237 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1300 },
-                      end: { line: 56, column: 18, offset: 1314 }
+                      start: { line: 56, column: 4, offset: 1223 },
+                      end: { line: 56, column: 18, offset: 1237 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1298 },
-                  end: { line: 56, column: 18, offset: 1314 }
+                  start: { line: 56, column: 2, offset: 1221 },
+                  end: { line: 56, column: 18, offset: 1237 }
                 }
               },
               {
@@ -36271,26 +36731,26 @@ export default [
                             type: 'text',
                             value: 'lt',
                             position: {
-                              start: { line: 57, column: 5, offset: 1319 },
-                              end: { line: 57, column: 7, offset: 1321 }
+                              start: { line: 57, column: 5, offset: 1242 },
+                              end: { line: 57, column: 7, offset: 1244 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 57, column: 4, offset: 1318 },
-                          end: { line: 57, column: 18, offset: 1332 }
+                          start: { line: 57, column: 4, offset: 1241 },
+                          end: { line: 57, column: 18, offset: 1255 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 57, column: 4, offset: 1318 },
-                      end: { line: 57, column: 18, offset: 1332 }
+                      start: { line: 57, column: 4, offset: 1241 },
+                      end: { line: 57, column: 18, offset: 1255 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 57, column: 2, offset: 1316 },
-                  end: { line: 57, column: 18, offset: 1332 }
+                  start: { line: 57, column: 2, offset: 1239 },
+                  end: { line: 57, column: 18, offset: 1255 }
                 }
               },
               {
@@ -36310,26 +36770,26 @@ export default [
                             type: 'text',
                             value: 'gt',
                             position: {
-                              start: { line: 58, column: 5, offset: 1337 },
-                              end: { line: 58, column: 7, offset: 1339 }
+                              start: { line: 58, column: 5, offset: 1260 },
+                              end: { line: 58, column: 7, offset: 1262 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 58, column: 4, offset: 1336 },
-                          end: { line: 58, column: 18, offset: 1350 }
+                          start: { line: 58, column: 4, offset: 1259 },
+                          end: { line: 58, column: 18, offset: 1273 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 58, column: 4, offset: 1336 },
-                      end: { line: 58, column: 18, offset: 1350 }
+                      start: { line: 58, column: 4, offset: 1259 },
+                      end: { line: 58, column: 18, offset: 1273 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 58, column: 2, offset: 1334 },
-                  end: { line: 58, column: 18, offset: 1350 }
+                  start: { line: 58, column: 2, offset: 1257 },
+                  end: { line: 58, column: 18, offset: 1273 }
                 }
               },
               {
@@ -36349,26 +36809,26 @@ export default [
                             type: 'text',
                             value: 'lte',
                             position: {
-                              start: { line: 59, column: 5, offset: 1355 },
-                              end: { line: 59, column: 8, offset: 1358 }
+                              start: { line: 59, column: 5, offset: 1278 },
+                              end: { line: 59, column: 8, offset: 1281 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 59, column: 4, offset: 1354 },
-                          end: { line: 59, column: 20, offset: 1370 }
+                          start: { line: 59, column: 4, offset: 1277 },
+                          end: { line: 59, column: 20, offset: 1293 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 59, column: 4, offset: 1354 },
-                      end: { line: 59, column: 20, offset: 1370 }
+                      start: { line: 59, column: 4, offset: 1277 },
+                      end: { line: 59, column: 20, offset: 1293 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 59, column: 2, offset: 1352 },
-                  end: { line: 59, column: 20, offset: 1370 }
+                  start: { line: 59, column: 2, offset: 1275 },
+                  end: { line: 59, column: 20, offset: 1293 }
                 }
               },
               {
@@ -36388,38 +36848,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 60, column: 5, offset: 1375 },
-                              end: { line: 60, column: 13, offset: 1383 }
+                              start: { line: 60, column: 5, offset: 1298 },
+                              end: { line: 60, column: 13, offset: 1306 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 60, column: 4, offset: 1374 },
-                          end: { line: 60, column: 30, offset: 1400 }
+                          start: { line: 60, column: 4, offset: 1297 },
+                          end: { line: 60, column: 30, offset: 1323 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 60, column: 4, offset: 1374 },
-                      end: { line: 60, column: 30, offset: 1400 }
+                      start: { line: 60, column: 4, offset: 1297 },
+                      end: { line: 60, column: 30, offset: 1323 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 60, column: 2, offset: 1372 },
-                  end: { line: 60, column: 30, offset: 1400 }
+                  start: { line: 60, column: 2, offset: 1295 },
+                  end: { line: 60, column: 30, offset: 1323 }
                 }
               }
             ],
             position: {
-              start: { line: 55, column: 2, offset: 1278 },
-              end: { line: 60, column: 30, offset: 1400 }
+              start: { line: 55, column: 2, offset: 1201 },
+              end: { line: 60, column: 30, offset: 1323 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 60, column: 30, offset: 1400 }
+          end: { line: 60, column: 30, offset: 1323 }
         }
       }
     },
@@ -36489,10 +36949,10 @@ export default [
       ')\n' +
       '```\n' +
       '\n' +
-      'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
+      'Promises are resolved before comparing their values.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "lt(Promise.resolve({ a: 1, b: 2 }), get('a'), get('b')).then(console.log)\n" +
+      'lt(Promise.resolve(2), Promise.resolve(1)).then(console.log)\n' +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -36751,42 +37211,26 @@ export default [
             children: [
               {
                 type: 'text',
-                value: 'Any promises in ',
+                value: 'Promises are resolved before comparing their values.',
                 position: {
                   start: { line: 46, column: 1, offset: 986 },
-                  end: { line: 46, column: 17, offset: 1002 }
-                }
-              },
-              {
-                type: 'inlineCode',
-                value: 'arguments',
-                position: {
-                  start: { line: 46, column: 17, offset: 1002 },
-                  end: { line: 46, column: 28, offset: 1013 }
-                }
-              },
-              {
-                type: 'text',
-                value: ' are resolved for their values before further execution for the immediate interface only.',
-                position: {
-                  start: { line: 46, column: 28, offset: 1013 },
-                  end: { line: 46, column: 117, offset: 1102 }
+                  end: { line: 46, column: 53, offset: 1038 }
                 }
               }
             ],
             position: {
               start: { line: 46, column: 1, offset: 986 },
-              end: { line: 46, column: 117, offset: 1102 }
+              end: { line: 46, column: 53, offset: 1038 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "lt(Promise.resolve({ a: 1, b: 2 }), get('a'), get('b')).then(console.log)",
+            value: 'lt(Promise.resolve(2), Promise.resolve(1)).then(console.log)',
             position: {
-              start: { line: 48, column: 1, offset: 1104 },
-              end: { line: 50, column: 4, offset: 1208 }
+              start: { line: 48, column: 1, offset: 1040 },
+              end: { line: 50, column: 4, offset: 1131 }
             }
           },
           {
@@ -36796,14 +37240,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 52, column: 1, offset: 1210 },
-                  end: { line: 52, column: 10, offset: 1219 }
+                  start: { line: 52, column: 1, offset: 1133 },
+                  end: { line: 52, column: 10, offset: 1142 }
                 }
               }
             ],
             position: {
-              start: { line: 52, column: 1, offset: 1210 },
-              end: { line: 52, column: 10, offset: 1219 }
+              start: { line: 52, column: 1, offset: 1133 },
+              end: { line: 52, column: 10, offset: 1142 }
             }
           },
           {
@@ -36829,26 +37273,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 53, column: 5, offset: 1224 },
-                              end: { line: 53, column: 8, offset: 1227 }
+                              start: { line: 53, column: 5, offset: 1147 },
+                              end: { line: 53, column: 8, offset: 1150 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 53, column: 4, offset: 1223 },
-                          end: { line: 53, column: 20, offset: 1239 }
+                          start: { line: 53, column: 4, offset: 1146 },
+                          end: { line: 53, column: 20, offset: 1162 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 53, column: 4, offset: 1223 },
-                      end: { line: 53, column: 20, offset: 1239 }
+                      start: { line: 53, column: 4, offset: 1146 },
+                      end: { line: 53, column: 20, offset: 1162 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 53, column: 2, offset: 1221 },
-                  end: { line: 53, column: 20, offset: 1239 }
+                  start: { line: 53, column: 2, offset: 1144 },
+                  end: { line: 53, column: 20, offset: 1162 }
                 }
               },
               {
@@ -36868,26 +37312,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 54, column: 5, offset: 1244 },
-                              end: { line: 54, column: 7, offset: 1246 }
+                              start: { line: 54, column: 5, offset: 1167 },
+                              end: { line: 54, column: 7, offset: 1169 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 54, column: 4, offset: 1243 },
-                          end: { line: 54, column: 18, offset: 1257 }
+                          start: { line: 54, column: 4, offset: 1166 },
+                          end: { line: 54, column: 18, offset: 1180 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 54, column: 4, offset: 1243 },
-                      end: { line: 54, column: 18, offset: 1257 }
+                      start: { line: 54, column: 4, offset: 1166 },
+                      end: { line: 54, column: 18, offset: 1180 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 54, column: 2, offset: 1241 },
-                  end: { line: 54, column: 18, offset: 1257 }
+                  start: { line: 54, column: 2, offset: 1164 },
+                  end: { line: 54, column: 18, offset: 1180 }
                 }
               },
               {
@@ -36907,26 +37351,26 @@ export default [
                             type: 'text',
                             value: 'gt',
                             position: {
-                              start: { line: 55, column: 5, offset: 1262 },
-                              end: { line: 55, column: 7, offset: 1264 }
+                              start: { line: 55, column: 5, offset: 1185 },
+                              end: { line: 55, column: 7, offset: 1187 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1261 },
-                          end: { line: 55, column: 18, offset: 1275 }
+                          start: { line: 55, column: 4, offset: 1184 },
+                          end: { line: 55, column: 18, offset: 1198 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1261 },
-                      end: { line: 55, column: 18, offset: 1275 }
+                      start: { line: 55, column: 4, offset: 1184 },
+                      end: { line: 55, column: 18, offset: 1198 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1259 },
-                  end: { line: 55, column: 18, offset: 1275 }
+                  start: { line: 55, column: 2, offset: 1182 },
+                  end: { line: 55, column: 18, offset: 1198 }
                 }
               },
               {
@@ -36946,26 +37390,26 @@ export default [
                             type: 'text',
                             value: 'gte',
                             position: {
-                              start: { line: 56, column: 5, offset: 1280 },
-                              end: { line: 56, column: 8, offset: 1283 }
+                              start: { line: 56, column: 5, offset: 1203 },
+                              end: { line: 56, column: 8, offset: 1206 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 56, column: 4, offset: 1279 },
-                          end: { line: 56, column: 20, offset: 1295 }
+                          start: { line: 56, column: 4, offset: 1202 },
+                          end: { line: 56, column: 20, offset: 1218 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1279 },
-                      end: { line: 56, column: 20, offset: 1295 }
+                      start: { line: 56, column: 4, offset: 1202 },
+                      end: { line: 56, column: 20, offset: 1218 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1277 },
-                  end: { line: 56, column: 20, offset: 1295 }
+                  start: { line: 56, column: 2, offset: 1200 },
+                  end: { line: 56, column: 20, offset: 1218 }
                 }
               },
               {
@@ -36985,26 +37429,26 @@ export default [
                             type: 'text',
                             value: 'lte',
                             position: {
-                              start: { line: 57, column: 5, offset: 1300 },
-                              end: { line: 57, column: 8, offset: 1303 }
+                              start: { line: 57, column: 5, offset: 1223 },
+                              end: { line: 57, column: 8, offset: 1226 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 57, column: 4, offset: 1299 },
-                          end: { line: 57, column: 20, offset: 1315 }
+                          start: { line: 57, column: 4, offset: 1222 },
+                          end: { line: 57, column: 20, offset: 1238 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 57, column: 4, offset: 1299 },
-                      end: { line: 57, column: 20, offset: 1315 }
+                      start: { line: 57, column: 4, offset: 1222 },
+                      end: { line: 57, column: 20, offset: 1238 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 57, column: 2, offset: 1297 },
-                  end: { line: 57, column: 20, offset: 1315 }
+                  start: { line: 57, column: 2, offset: 1220 },
+                  end: { line: 57, column: 20, offset: 1238 }
                 }
               },
               {
@@ -37024,38 +37468,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 58, column: 5, offset: 1320 },
-                              end: { line: 58, column: 13, offset: 1328 }
+                              start: { line: 58, column: 5, offset: 1243 },
+                              end: { line: 58, column: 13, offset: 1251 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 58, column: 4, offset: 1319 },
-                          end: { line: 58, column: 30, offset: 1345 }
+                          start: { line: 58, column: 4, offset: 1242 },
+                          end: { line: 58, column: 30, offset: 1268 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 58, column: 4, offset: 1319 },
-                      end: { line: 58, column: 30, offset: 1345 }
+                      start: { line: 58, column: 4, offset: 1242 },
+                      end: { line: 58, column: 30, offset: 1268 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 58, column: 2, offset: 1317 },
-                  end: { line: 58, column: 30, offset: 1345 }
+                  start: { line: 58, column: 2, offset: 1240 },
+                  end: { line: 58, column: 30, offset: 1268 }
                 }
               }
             ],
             position: {
-              start: { line: 53, column: 2, offset: 1221 },
-              end: { line: 58, column: 30, offset: 1345 }
+              start: { line: 53, column: 2, offset: 1144 },
+              end: { line: 58, column: 30, offset: 1268 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 58, column: 30, offset: 1345 }
+          end: { line: 58, column: 30, offset: 1268 }
         }
       }
     },
@@ -37121,10 +37565,10 @@ export default [
       ')\n' +
       '```\n' +
       '\n' +
-      'Any promises in `arguments` are resolved for their values before further execution for the immediate interface only.\n' +
+      'Promises are resolved before comparing their values.\n' +
       '\n' +
       '```javascript [playground]\n' +
-      "lte(Promise.resolve({ a: 1, b: 1 }), get('a'), get('b')).then(console.log)\n" +
+      'gte(Promise.resolve(2), Promise.resolve(1)).then(console.log)\n' +
       '```\n' +
       '\n' +
       'See also:\n' +
@@ -37383,42 +37827,26 @@ export default [
             children: [
               {
                 type: 'text',
-                value: 'Any promises in ',
+                value: 'Promises are resolved before comparing their values.',
                 position: {
                   start: { line: 46, column: 1, offset: 1085 },
-                  end: { line: 46, column: 17, offset: 1101 }
-                }
-              },
-              {
-                type: 'inlineCode',
-                value: 'arguments',
-                position: {
-                  start: { line: 46, column: 17, offset: 1101 },
-                  end: { line: 46, column: 28, offset: 1112 }
-                }
-              },
-              {
-                type: 'text',
-                value: ' are resolved for their values before further execution for the immediate interface only.',
-                position: {
-                  start: { line: 46, column: 28, offset: 1112 },
-                  end: { line: 46, column: 117, offset: 1201 }
+                  end: { line: 46, column: 53, offset: 1137 }
                 }
               }
             ],
             position: {
               start: { line: 46, column: 1, offset: 1085 },
-              end: { line: 46, column: 117, offset: 1201 }
+              end: { line: 46, column: 53, offset: 1137 }
             }
           },
           {
             type: 'code',
             lang: 'javascript',
             meta: '[playground]',
-            value: "lte(Promise.resolve({ a: 1, b: 1 }), get('a'), get('b')).then(console.log)",
+            value: 'gte(Promise.resolve(2), Promise.resolve(1)).then(console.log)',
             position: {
-              start: { line: 48, column: 1, offset: 1203 },
-              end: { line: 50, column: 4, offset: 1308 }
+              start: { line: 48, column: 1, offset: 1139 },
+              end: { line: 50, column: 4, offset: 1231 }
             }
           },
           {
@@ -37428,14 +37856,14 @@ export default [
                 type: 'text',
                 value: 'See also:',
                 position: {
-                  start: { line: 52, column: 1, offset: 1310 },
-                  end: { line: 52, column: 10, offset: 1319 }
+                  start: { line: 52, column: 1, offset: 1233 },
+                  end: { line: 52, column: 10, offset: 1242 }
                 }
               }
             ],
             position: {
-              start: { line: 52, column: 1, offset: 1310 },
-              end: { line: 52, column: 10, offset: 1319 }
+              start: { line: 52, column: 1, offset: 1233 },
+              end: { line: 52, column: 10, offset: 1242 }
             }
           },
           {
@@ -37461,26 +37889,26 @@ export default [
                             type: 'text',
                             value: 'and',
                             position: {
-                              start: { line: 53, column: 5, offset: 1324 },
-                              end: { line: 53, column: 8, offset: 1327 }
+                              start: { line: 53, column: 5, offset: 1247 },
+                              end: { line: 53, column: 8, offset: 1250 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 53, column: 4, offset: 1323 },
-                          end: { line: 53, column: 20, offset: 1339 }
+                          start: { line: 53, column: 4, offset: 1246 },
+                          end: { line: 53, column: 20, offset: 1262 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 53, column: 4, offset: 1323 },
-                      end: { line: 53, column: 20, offset: 1339 }
+                      start: { line: 53, column: 4, offset: 1246 },
+                      end: { line: 53, column: 20, offset: 1262 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 53, column: 2, offset: 1321 },
-                  end: { line: 53, column: 20, offset: 1339 }
+                  start: { line: 53, column: 2, offset: 1244 },
+                  end: { line: 53, column: 20, offset: 1262 }
                 }
               },
               {
@@ -37500,26 +37928,26 @@ export default [
                             type: 'text',
                             value: 'eq',
                             position: {
-                              start: { line: 54, column: 5, offset: 1344 },
-                              end: { line: 54, column: 7, offset: 1346 }
+                              start: { line: 54, column: 5, offset: 1267 },
+                              end: { line: 54, column: 7, offset: 1269 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 54, column: 4, offset: 1343 },
-                          end: { line: 54, column: 18, offset: 1357 }
+                          start: { line: 54, column: 4, offset: 1266 },
+                          end: { line: 54, column: 18, offset: 1280 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 54, column: 4, offset: 1343 },
-                      end: { line: 54, column: 18, offset: 1357 }
+                      start: { line: 54, column: 4, offset: 1266 },
+                      end: { line: 54, column: 18, offset: 1280 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 54, column: 2, offset: 1341 },
-                  end: { line: 54, column: 18, offset: 1357 }
+                  start: { line: 54, column: 2, offset: 1264 },
+                  end: { line: 54, column: 18, offset: 1280 }
                 }
               },
               {
@@ -37539,26 +37967,26 @@ export default [
                             type: 'text',
                             value: 'lt',
                             position: {
-                              start: { line: 55, column: 5, offset: 1362 },
-                              end: { line: 55, column: 7, offset: 1364 }
+                              start: { line: 55, column: 5, offset: 1285 },
+                              end: { line: 55, column: 7, offset: 1287 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 55, column: 4, offset: 1361 },
-                          end: { line: 55, column: 18, offset: 1375 }
+                          start: { line: 55, column: 4, offset: 1284 },
+                          end: { line: 55, column: 18, offset: 1298 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 55, column: 4, offset: 1361 },
-                      end: { line: 55, column: 18, offset: 1375 }
+                      start: { line: 55, column: 4, offset: 1284 },
+                      end: { line: 55, column: 18, offset: 1298 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 55, column: 2, offset: 1359 },
-                  end: { line: 55, column: 18, offset: 1375 }
+                  start: { line: 55, column: 2, offset: 1282 },
+                  end: { line: 55, column: 18, offset: 1298 }
                 }
               },
               {
@@ -37578,26 +38006,26 @@ export default [
                             type: 'text',
                             value: 'gt',
                             position: {
-                              start: { line: 56, column: 5, offset: 1380 },
-                              end: { line: 56, column: 7, offset: 1382 }
+                              start: { line: 56, column: 5, offset: 1303 },
+                              end: { line: 56, column: 7, offset: 1305 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 56, column: 4, offset: 1379 },
-                          end: { line: 56, column: 18, offset: 1393 }
+                          start: { line: 56, column: 4, offset: 1302 },
+                          end: { line: 56, column: 18, offset: 1316 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 56, column: 4, offset: 1379 },
-                      end: { line: 56, column: 18, offset: 1393 }
+                      start: { line: 56, column: 4, offset: 1302 },
+                      end: { line: 56, column: 18, offset: 1316 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 56, column: 2, offset: 1377 },
-                  end: { line: 56, column: 18, offset: 1393 }
+                  start: { line: 56, column: 2, offset: 1300 },
+                  end: { line: 56, column: 18, offset: 1316 }
                 }
               },
               {
@@ -37617,26 +38045,26 @@ export default [
                             type: 'text',
                             value: 'gte',
                             position: {
-                              start: { line: 57, column: 5, offset: 1398 },
-                              end: { line: 57, column: 8, offset: 1401 }
+                              start: { line: 57, column: 5, offset: 1321 },
+                              end: { line: 57, column: 8, offset: 1324 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 57, column: 4, offset: 1397 },
-                          end: { line: 57, column: 20, offset: 1413 }
+                          start: { line: 57, column: 4, offset: 1320 },
+                          end: { line: 57, column: 20, offset: 1336 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 57, column: 4, offset: 1397 },
-                      end: { line: 57, column: 20, offset: 1413 }
+                      start: { line: 57, column: 4, offset: 1320 },
+                      end: { line: 57, column: 20, offset: 1336 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 57, column: 2, offset: 1395 },
-                  end: { line: 57, column: 20, offset: 1413 }
+                  start: { line: 57, column: 2, offset: 1318 },
+                  end: { line: 57, column: 20, offset: 1336 }
                 }
               },
               {
@@ -37656,38 +38084,38 @@ export default [
                             type: 'text',
                             value: 'thunkify',
                             position: {
-                              start: { line: 58, column: 5, offset: 1418 },
-                              end: { line: 58, column: 13, offset: 1426 }
+                              start: { line: 58, column: 5, offset: 1341 },
+                              end: { line: 58, column: 13, offset: 1349 }
                             }
                           }
                         ],
                         position: {
-                          start: { line: 58, column: 4, offset: 1417 },
-                          end: { line: 58, column: 30, offset: 1443 }
+                          start: { line: 58, column: 4, offset: 1340 },
+                          end: { line: 58, column: 30, offset: 1366 }
                         }
                       }
                     ],
                     position: {
-                      start: { line: 58, column: 4, offset: 1417 },
-                      end: { line: 58, column: 30, offset: 1443 }
+                      start: { line: 58, column: 4, offset: 1340 },
+                      end: { line: 58, column: 30, offset: 1366 }
                     }
                   }
                 ],
                 position: {
-                  start: { line: 58, column: 2, offset: 1415 },
-                  end: { line: 58, column: 30, offset: 1443 }
+                  start: { line: 58, column: 2, offset: 1338 },
+                  end: { line: 58, column: 30, offset: 1366 }
                 }
               }
             ],
             position: {
-              start: { line: 53, column: 2, offset: 1321 },
-              end: { line: 58, column: 30, offset: 1443 }
+              start: { line: 53, column: 2, offset: 1244 },
+              end: { line: 58, column: 30, offset: 1366 }
             }
           }
         ],
         position: {
           start: { line: 1, column: 1, offset: 0 },
-          end: { line: 58, column: 30, offset: 1443 }
+          end: { line: 58, column: 30, offset: 1366 }
         }
       }
     },
