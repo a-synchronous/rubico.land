@@ -1,10 +1,42 @@
 import useRubicoVersion from './useRubicoVersion.js'
 import inspect from './inspect.js'
 
+// Share the download, not the module instance. Each data: iframe still runs
+// its own copy, without access to the parent page or other examples.
+const moduleURLs = new Map()
+
+const fetchModuleURL = async url => {
+  const response = await fetch(url)
+  const type = response.headers.get('content-type')
+  if (!response.ok || !/^(application|text)\/javascript\s*(;|$)/i.test(type)) {
+    throw new Error(`Cannot load ${url}`)
+  }
+  return `data:text/javascript,${encodeURIComponent(await response.text())}`
+}
+
+const loadModuleURL = url => {
+  if (!moduleURLs.has(url)) {
+    const loading = fetchModuleURL(url).catch(() => {
+      // Fall back to the original import for this run and retry next time.
+      moduleURLs.delete(url)
+      return url
+    })
+    moduleURLs.set(url, loading)
+  }
+  return moduleURLs.get(url)
+}
+
+const rubicoImports = version => version == 'v1' ? {
+  rubico: 'https://cdn.jsdelivr.net/npm/rubico@v1/dist/rubico.es.min.js',
+} : {
+  rubico: 'https://cdn.jsdelivr.net/npm/rubico@v2.24.0/dist/rubico.es.min.js',
+  Transducer: 'https://cdn.jsdelivr.net/npm/rubico@v2.24.0/dist/Transducer.es.min.js',
+}
+
 const templateCodeSandbox = ({ code, imports }) => `
 ${
   Object.entries(imports)
-    .map(([name, url]) => `import ${name} from '${url}'`)
+    .map(([name, url]) => `import ${name} from ${JSON.stringify(url)}`)
     .join('\n')
 }
 
@@ -85,7 +117,7 @@ const transformCodeToIFrameSrc = pipe([
   generateHTMLScript,
   renderIntoNewHTMLDoc,
   htmlToString,
-  encodeURI,
+  encodeURIComponent,
   encodedHtmlString => `data:text/html;charset=utf-8,${encodedHtmlString}`,
 ])
 
@@ -100,13 +132,13 @@ const CodeRunner = ReactElement(({
   lineNumbers = true,
 }) => {
   const codeAreaRef = useRef(null)
-  const outputAreaRef = useRef(null)
-  const [outputAreaSrc, setOutputAreaSrc] = useState(null)
+  const runId = useRef(0)
+  const [output, setOutput] = useState(null)
+  const [rubicoVersion] = useRubicoVersion()
 
   useEffect(() => {
     if (!codeMirrors.has(codeAreaRef)) return
     codeMirrors.get(codeAreaRef).getDoc().setValue(code)
-    setOutputAreaSrc(null)
   }, [code])
 
   useEffect(() => {
@@ -123,22 +155,24 @@ const CodeRunner = ReactElement(({
     }
   }, [])
 
-  const [rubicoVersion] = useRubicoVersion()
+  // Markdown creates a new imports object on every render. Invalidate a
+  // pending run only when the example, its imports or the version changes.
+  useEffect(() => {
+    setOutput(null)
+    return () => { runId.current++ }
+  }, [code, rubicoVersion, JSON.stringify(propsImports)])
 
-  const createImports = rubicoVersion => rubicoVersion == 'v1' ? ({
-    ...propsImports,
-    rubico: `https://cdn.jsdelivr.net/npm/rubico@${rubicoVersion}/dist/rubico.es.min.js`,
-  }) : ({
-    ...propsImports,
-    rubico: `https://cdn.jsdelivr.net/npm/rubico@${rubicoVersion}.24.0/dist/rubico.es.min.js`,
-    Transducer: `https://cdn.jsdelivr.net/npm/rubico@${rubicoVersion}.24.0/dist/Transducer.es.min.js`,
-  })
-
-  const [imports, setImports] = useState(createImports(rubicoVersion))
-
-  useEffect(function updateImports() {
-    setImports(createImports(rubicoVersion))
-  }, [rubicoVersion, propsImports])
+  const run = async () => {
+    const id = ++runId.current
+    const source = codeMirrors.get(codeAreaRef).getValue()
+    const modules = await map(rubicoImports(rubicoVersion), loadModuleURL)
+    if (id != runId.current) return
+    const src = transformCodeToIFrameSrc({
+      code: source,
+      imports: { ...propsImports, ...modules },
+    })
+    setOutput({ id, src })
+  }
 
   return Div({ class: 'code-runner' }, [
     Div({ ref: codeAreaRef }),
@@ -160,20 +194,11 @@ const CodeRunner = ReactElement(({
           outline: 'none',
           boxShadow: '1px 1px grey',
         },
-        onClick: pipe([
-          all({
-            code: () => codeMirrors.get(codeAreaRef).getValue(),
-            imports: always(imports),
-          }),
-          transformCodeToIFrameSrc,
-          iframeSrc => {
-            setOutputAreaSrc(iframeSrc)
-          },
-        ]),
+        onClick: run,
       }, ['run']),
       Span({
         style: {
-          visibility: outputAreaSrc ? 'visible' : 'hidden',
+          visibility: output ? 'visible' : 'hidden',
           color: '#3f72fc',
           fontSize: '.80em',
           fontWeight: '625',
@@ -183,14 +208,15 @@ const CodeRunner = ReactElement(({
         },
       }, [' >']),
       Iframe({
+        key: output == null ? 0 : output.id,
         style: {
-          visibility: outputAreaSrc ? 'visible' : 'hidden',
+          visibility: output ? 'visible' : 'hidden',
           height: '6em',
           position: 'relative',
           bottom: '-0.05em',
           width: '99%',
         },
-        src: outputAreaSrc,
+        src: output == null ? null : output.src,
       }),
     ]),
   ])
